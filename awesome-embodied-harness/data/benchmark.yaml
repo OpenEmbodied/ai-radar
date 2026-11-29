@@ -3802,3 +3802,22 @@
   tags: [benchmark, world-model, reward-model]
   note: Promoted from the queue.
   added: 2026-11-28
+
+- id: roam-bench
+  name: ROAM-Bench
+  title: >-
+    ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence
+    Verification
+  date: 2026-11
+  summary: >-
+    250 validated active spatial-intelligence tasks of 11 types in 27 indoor scenes under
+    motion and collision constraints, with independent checks that outcomes also met task
+    requirements; across seven frontier VLMs it finds correct answers with unmet
+    requirements and the reverse, while humans reach 84% strict success.
+  links:
+    paper: https://arxiv.org/abs/2611.33143
+    code: https://github.com/rxjfighting/ROAM-Bench
+    project: https://rxjfighting.github.io/ROAM-Bench/
+  access: open
+  tags: [benchmark, spatial-reasoning, navigation, success-detection]
+  added: 2026-11-29

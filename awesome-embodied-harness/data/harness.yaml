@@ -4807,3 +4807,21 @@
   tags: [planning, skill-library, pointing, failure-recovery]
   note: Promoted from the queue.
   added: 2026-11-28
+
+- id: pyrua-dex
+  name: PyRUA-Dex
+  title: >-
+    PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with
+    Coding Agents
+  date: 2026-11
+  summary: >-
+    Coding agents explore dexterous skills in parallel, a distilling agent condenses
+    successes into a task library and one program, and refinement on randomized layouts
+    hardens it; 72.9 on Bench2Dex and 81.0% on DexJoCo, and on two 22-DoF hands it learns a
+    piano piece from sheet music in about 30 minutes (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.33144
+    project: https://vme0522.github.io/PyRUA-Dex/
+  access: closed
+  tags: [code-as-policy, dexterous, self-improving, real-world]
+  added: 2026-11-29

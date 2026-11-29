@@ -1871,3 +1871,22 @@
   tags: [data-generation, sim2real, self-improving, skill-library]
   note: Promoted from the queue.
   added: 2026-11-28
+
+- id: demofoundry
+  name: DemoFoundry
+  title: >-
+    DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative
+    Rendering
+  date: 2026-11
+  summary: >-
+    Coding agents rebuild task geometry and write executable interaction programs whose
+    simulated proxy videos a trained renderer turns into photorealistic, action-aligned
+    demonstrations, with execution checks; policies trained on them beat raw-simulation
+    training and approach equal-size real data (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.34671
+    code: https://github.com/RobbinW/DemoFoundry
+    project: https://robbinw.github.io/DemoFoundry-Web/
+  access: open
+  tags: [data-generation, code-as-policy, sim2real]
+  added: 2026-11-29

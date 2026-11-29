@@ -1497,3 +1497,37 @@
   tags: [world-model, uncertainty, legged, humanoid]
   note: Promoted from the queue.
   added: 2026-11-28
+
+- id: worldreforge
+  name: WorldReforge
+  title: 'Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures'
+  date: 2026-11
+  summary: >-
+    Finds pretrained action-conditioned world models barely beat a copy-first-frame baseline
+    on failed grasps, then trains them on 62k simulated perturbed-grasp trajectories with
+    contact-focused losses; on Cosmos3 Nano object trajectory error falls 28.2% overall and
+    35.0% on unseen objects (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.33925
+    code: https://github.com/aim-uofa/WorldReforge
+    project: https://aim-uofa.github.io/WorldReforge/
+  access: open
+  tags: [world-model, failure-recovery, dataset]
+  added: 2026-11-29
+
+- id: simpwm
+  name: SimPWM
+  title: Simulator-as-Proxy World Model for Robot Manipulation
+  date: 2026-11
+  summary: >-
+    Video world model conditioned on an explicit, perturbable simulated proxy, the robot's
+    3D model plus object points moved by a parameter-free simulator, used to test whether
+    generated video follows the proxy; arms follow it closely, but whether objects do
+    depends on the base video model (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.32786
+    code: https://github.com/TingtingLiao/SimPWM
+    project: https://sim-pwm.pages.dev
+  access: open
+  tags: [world-model, video, manipulation]
+  added: 2026-11-29
