@@ -126,11 +126,12 @@
   links:
     paper: https://arxiv.org/abs/2607.04988
     code: https://github.com/InternRobotics/InternVLA-A-series
-    project: https://internrobotics.github.io/internvla-a15.github.io/
+    project: https://sage-physicalai.github.io/internvla-a15.github.io/
     weights: https://huggingface.co/InternRobotics/InternVLA-A1.5-base
   access: open
   tags: [vla, world-model, long-horizon, manipulation]
   added: 2026-09-29
+  updated: 2026-11-30
 
 - id: gemini-robotics-2
   name: Gemini Robotics 2
@@ -460,11 +461,12 @@
   links:
     paper: https://arxiv.org/abs/2601.02456
     code: https://github.com/InternRobotics/InternVLA-A1
-    project: https://internrobotics.github.io/internvla-a1.github.io/
+    project: https://sage-physicalai.github.io/internvla-a1.github.io/
     weights: https://huggingface.co/InternRobotics/InternVLA-A1-3B
   access: open
   tags: [vla, world-model, manipulation]
   added: 2026-09-29
+  updated: 2026-11-30
 
 - id: helix-02
   name: Helix 02
@@ -636,7 +638,7 @@
   links:
     paper: https://arxiv.org/abs/2510.13778
     code: https://github.com/InternRobotics/InternVLA-M1
-    project: https://internrobotics.github.io/internvla-m1.github.io/
+    project: https://sage-physicalai.github.io/internvla-m1.github.io/
     weights: https://huggingface.co/InternRobotics/InternVLA-M1
   access: open
   tags: [vla, spatial-reasoning, manipulation]
@@ -644,6 +646,7 @@
     Follow-ups InternVLA-A1 (arXiv 2601.02456) and A1.5 (arXiv 2607.04988) add
     visual-foresight experts.
   added: 2026-09-29
+  updated: 2026-11-30
 
 - id: gigabrain-0
   name: GigaBrain-0

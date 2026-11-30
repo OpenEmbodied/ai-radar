@@ -273,7 +273,7 @@ Counts by category and year of first release, generated from `data/`.
 | Category | Layer | Total | ≤2021 | 2022 | 2023 | 2024 | 2025 | 2026 | open |
 |---|---|---|---|---|---|---|---|---|---|
 | [Surveys & Position Papers](categories/survey.md) | meta | 103 | 1 | 1 | 8 | 10 | 30 | 53 | 27 |
-| [Embodied Harnesses](categories/harness.md) | L4 | 280 | 0 | 10 | 30 | 23 | 14 | 203 | 94 |
+| [Embodied Harnesses](categories/harness.md) | L4 | 280 | 0 | 10 | 30 | 23 | 14 | 203 | 95 |
 | [Open-Source Frameworks & Runtimes](categories/framework.md) | L0-L4 | 33 | 0 | 1 | 5 | 11 | 5 | 11 | 27 |
 | [Action Interfaces, Skills & Tool Protocols](categories/interface.md) | L2 | 48 | 0 | 0 | 5 | 10 | 11 | 22 | 21 |
 | [World State, Memory & Spatial Context](categories/memory.md) | L3 | 86 | 0 | 4 | 6 | 15 | 10 | 51 | 35 |
@@ -286,7 +286,7 @@ Counts by category and year of first release, generated from `data/`.
 | [Simulators & Environments](categories/sim.md) | L6 | 64 | 12 | 1 | 6 | 5 | 10 | 30 | 46 |
 | [Benchmarks & Evaluation](categories/benchmark.md) | L6 | 215 | 5 | 1 | 4 | 19 | 31 | 155 | 110 |
 | [Data, Teleoperation & Training Infrastructure](categories/data.md) | L6 | 110 | 5 | 0 | 9 | 18 | 35 | 43 | 70 |
-| **Total** |  | **1434** | 23 | 20 | 96 | 153 | 274 | 868 | 645 |
+| **Total** |  | **1434** | 23 | 20 | 96 | 153 | 274 | 868 | 646 |
 <!-- END GENERATED: stats -->
 
 ---

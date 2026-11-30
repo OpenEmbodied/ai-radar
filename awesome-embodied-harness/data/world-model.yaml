@@ -29,11 +29,12 @@
     pretrains on a 20K+ hour open corpus of robot, UMI and egocentric human data.
   links:
     paper: https://arxiv.org/abs/2609.31394
-    project: https://internrobotics.github.io/InternW0-Delta/
+    project: https://sage-physicalai.github.io/InternW0-Delta/
   access: closed
   tags: [world-model, vla, dataset, cross-embodiment]
   note: Authors state code, weights and processed data will be open-sourced.
   added: 2026-09-29
+  updated: 2026-11-30
 
 - id: ge-act-2
   name: GE-Act 2.0

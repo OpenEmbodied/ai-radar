@@ -2800,10 +2800,11 @@
   links:
     paper: https://arxiv.org/abs/2610.35832
     code: https://github.com/InternRobotics/EBench
-    project: https://internrobotics.github.io/EBench-Astra-Tech-Report/
+    project: https://sage-physicalai.github.io/EBench-Astra-Tech-Report/
   access: open
   tags: [benchmark, agentic-loop, mobile-manipulation, dual-system]
   added: 2026-10-28
+  updated: 2026-11-30
 
 - id: physladder
   name: LLM4Robot-Bench

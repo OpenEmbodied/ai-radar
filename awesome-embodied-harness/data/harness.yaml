@@ -693,11 +693,12 @@
   links:
     paper: https://arxiv.org/abs/2607.13653
     code: https://github.com/InternRobotics/REAL
-    project: https://internrobotics.github.io/REAL/
+    project: https://sage-physicalai.github.io/REAL/
   access: open
   tags: [mobile-manipulation, tool-use, mcp, hitl, rl, benchmark, sim2real]
   note: ECCV 2026.
   added: 2026-09-29
+  updated: 2026-11-30
 
 - id: pigey
   name: Pigey
@@ -2876,7 +2877,7 @@
 
 - id: preact-nav
   name: PreAct-Nav
-  title: 'PreAct-Nav: Agentic Reasoning Before Action for Urban Navigation'
+  title: Visual Foresight for Agentic Reasoning Before Action in Urban Navigation
   date: 2026-10
   summary: >-
     Agentic urban navigation framework that adds anticipatory reasoning to frozen policies:
@@ -2888,6 +2889,7 @@
   access: closed
   tags: [agentic-loop, navigation, memory, planning]
   added: 2026-10-07
+  updated: 2026-11-30
 
 - id: arise-social
   name: ARISE
@@ -3579,13 +3581,14 @@
     paper: https://arxiv.org/abs/2610.36077
     code: https://github.com/InfRec-Cardinal/The-Trinity
     project: https://trinity-rsi.github.io/
-  access: partial
+  access: open
   tags: [self-improving, agentic-loop, data-generation]
   note: >-
-    Code released 2026-10-30 (pipeline, Creator-Explorer training, harness routing); the
-    simulation environments, trained harnesses and router are not yet released.
+    v2 full open-source release (2026-11-24) adds Trinity Studio, the runnable iter4
+    harness, the Capability-Aware Harness Router, 34 benchmark integrations and 44
+    simulation instances; v1 code was released 2026-10-30.
   added: 2026-10-30
-  updated: 2026-11-01
+  updated: 2026-11-30
 
 - id: evolife
   name: EvoLife (Ask to Evolve)
