@@ -3822,3 +3822,35 @@
   access: open
   tags: [benchmark, spatial-reasoning, navigation, success-detection]
   added: 2026-11-29
+
+- id: leaf-benchmark
+  name: LEAF
+  title: 'LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?'
+  date: 2026-11
+  summary: >-
+    40 manipulation tasks with hidden traps that blind retries cannot solve, behind one MCP
+    interface, separating clean success, in-attempt repair and cross-attempt recovery;
+    causal diagnosis is the main bottleneck for frontier agents, and the derived LEAF-Lite
+    harness raises success with fewer tokens (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.36670
+  access: closed
+  tags: [benchmark, failure-recovery, mcp, agentic-loop]
+  added: 2026-12-01
+
+- id: robomite
+  name: RoboMite
+  title: >-
+    RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task
+    Dependencies
+  date: 2026-11
+  summary: >-
+    17 multi-turn manipulation suites in which later tasks depend on interaction history,
+    incidental observations, evidence or inferred preferences from earlier ones, with 1,700
+    demonstrations; giving code-as-policy agents privileged object poses raises
+    full-sequence success by 21.1 points (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.37041
+  access: closed
+  tags: [benchmark, memory, long-horizon, agentic-loop]
+  added: 2026-12-01

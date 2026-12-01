@@ -1555,3 +1555,20 @@
   access: open
   tags: [code-as-policy, awesome-list, self-improving]
   added: 2026-11-19
+
+- id: embodied-progress-meta-analysis
+  name: How Much Has Embodied AI Progressed?
+  title: >-
+    How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks
+    vs. VLA, WAM, and LLM Agents
+  date: 2026-11
+  summary: >-
+    Links LIBERO, SimplerEnv, RoboTwin 2.0 and RoboDojo on one Elo scale through shared
+    policies (44 policies, 395,092 trials); capability doubled about every 8.5 months, the
+    best policy is about 18x RT-1, and RoboDojo is projected to saturate around September
+    2027 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.37509
+  access: open
+  tags: [benchmark, leaderboard, vla]
+  added: 2026-12-01

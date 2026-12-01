@@ -1461,3 +1461,35 @@
   access: closed
   tags: [success-detection, self-improving, driving]
   added: 2026-11-27
+
+- id: leap-lean-policy
+  name: LEAP
+  title: 'LEAP: Lean as Policy for Verifiable Robot Control'
+  date: 2026-11
+  summary: >-
+    An agent writes a task's feasible actions as a Lean 4 action family, then samples joint
+    commands checked against that specification with exact interval arithmetic and
+    optionally the Lean kernel before the robot moves; validated on RoboDojo, RoboCasa365
+    and LIBERO-Pro.
+  links:
+    paper: https://arxiv.org/abs/2611.36564
+    code: https://github.com/WeichenFan/LEAP
+    project: https://lean-as-policy.github.io/
+  access: open
+  tags: [safety, code-as-policy, success-detection]
+  added: 2026-12-01
+
+- id: embodiedmonitor
+  name: EmbodiedMonitor
+  title: 'EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?'
+  date: 2026-11
+  summary: >-
+    Self-monitoring benchmark of 41,321 task instances in 39 scenes aligning progress
+    judgments, change detection, outcome forecasts and retrospective assessments with ground
+    truth under injected failures; eight models show widespread overconfidence, false
+    progress reports and missed regressions.
+  links:
+    paper: https://arxiv.org/abs/2611.37053
+  access: closed
+  tags: [benchmark, success-detection, uncertainty]
+  added: 2026-12-01

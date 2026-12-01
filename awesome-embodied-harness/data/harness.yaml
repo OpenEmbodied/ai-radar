@@ -4828,3 +4828,86 @@
   access: closed
   tags: [code-as-policy, dexterous, self-improving, real-world]
   added: 2026-11-29
+
+- id: rally
+  name: RALLY
+  title: Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+  date: 2026-11
+  summary: >-
+    Harness-agnostic refinement game in which a second agent reads a code policy and
+    proposes variations that break it or related tasks to extend it; raises zero-shot
+    success of ASPIRE, RHO and GaP by 13.7 to 19.9 points on LIBERO variants and lifts
+    cross-task transfer from 11.7% to 62.8% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.37676
+    project: https://rally-robot.github.io/
+  access: closed
+  tags: [code-as-policy, self-improving, agentic-loop]
+  added: 2026-12-01
+
+- id: compass-fields
+  name: COMPASS
+  title: >-
+    COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+  date: 2026-11
+  summary: >-
+    Compiles a VLM agent's decisions into task fields that steer a dexterous visuomotor
+    policy toward the right targets without agent queries in the control loop, leaving the
+    policy in full control near each target; average success on four real bimanual tasks
+    rises from 6.7% to 76.7% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.37941
+    project: https://compass-field.github.io
+  access: closed
+  tags: [dual-system, dexterous, manipulation, real-world]
+  added: 2026-12-01
+
+- id: predictive-code-worlds
+  name: Predictive Code Worlds
+  title: >-
+    Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
+  aliases: [PCW]
+  date: 2026-11
+  summary: >-
+    Code-as-policy agents first write an executable code world that tracks measured facts
+    and predicts each action's effect, then certify those predictions with injected faults
+    before trusting them to roll programs back; Qwen3.8-Flash reaches 89.4% on 80 LIBERO-Pro
+    tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.36808
+  access: closed
+  tags: [code-as-policy, world-model, failure-recovery, self-improving]
+  added: 2026-12-01
+
+- id: gated-rsi
+  name: Gated RSI
+  title: >-
+    Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program
+    Adaptation
+  date: 2026-11
+  summary: >-
+    Recursive self-improvement for robot policies that gates each retained update and adapts
+    the training program itself when practice stalls; after six rounds the gate keeps
+    success 8.4 to 15.5 points above an ungated loop and beats tuned GRPO on LIBERO-Goal at
+    about half the GPU-hours (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.36868
+    project: https://gated-rsi.pages.dev
+  access: closed
+  tags: [self-improving, rl, vla]
+  added: 2026-12-01
+
+- id: holonav-0
+  name: HoloNav-0
+  title: 'HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation'
+  date: 2026-11
+  summary: >-
+    Generalist navigation decision model that calls independently pretrained specialist
+    models as perception and reasoning tools, so capabilities improve without retraining and
+    one checkpoint spans sensor setups; 71.6% on R2R-CE and 56.7% on HM3D-OVON val-unseen
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.36834
+  access: closed
+  tags: [navigation, tool-use, agentic-loop]
+  added: 2026-12-01

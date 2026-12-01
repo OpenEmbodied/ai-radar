@@ -1148,3 +1148,20 @@
   access: open
   tags: [benchmark, code-as-policy, data-generation, rl]
   added: 2026-11-25
+
+- id: robohome
+  name: RoboHome
+  title: >-
+    RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon
+    Loco-Manipulation
+  date: 2026-11
+  summary: >-
+    Generates whole-home scenes on real floorplans under loco-manipulation affordance
+    constraints, then has a coding agent write each long-horizon task as a program for
+    feasible trajectories without human demonstrations; saves a scene in 91.7% of attempts
+    and costs about $70 of API fees per generated hour (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.37700
+  access: closed
+  tags: [data-generation, mobile-manipulation, humanoid, code-as-policy]
+  added: 2026-12-01

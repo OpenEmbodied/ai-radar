@@ -1490,3 +1490,20 @@
   access: closed
   tags: [memory, manipulation, long-horizon, benchmark]
   added: 2026-11-24
+
+- id: mem-ttt
+  name: Mem-TTT
+  title: >-
+    Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training
+  date: 2026-11
+  summary: >-
+    Plug-in multimodal memory bank for pretrained VLAs that writes frozen-VLM tokens and
+    executed action chunks into short-window fast-weight encoders with recall supervision;
+    lifts GR00T N1.7 on RMBench from 23.4% to 79.9% and real bimanual dexterous success from
+    33.5% to 77.8% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.35793
+    project: https://mem-ttt.github.io/
+  access: closed
+  tags: [memory, vla, dexterous]
+  added: 2026-12-01

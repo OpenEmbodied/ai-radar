@@ -6,8 +6,48 @@
   url: https://roboticsandautomationnews.com/2026/11/05/agibot-unveils-go-3-preview-and-takes-top-spot-on-three-embodied-ai-benchmarks/106711/
   title: GO-3 Preview embodied foundation model (WRAM architecture)
   first_seen: 2026-11-13
-  last_checked: 2026-11-29
+  last_checked: 2026-12-01
   suggested_category: policy
   reason: >-
     News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
     full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
+
+- name: CogACT2
+  url: https://arxiv.org/abs/2611.37948
+  title: 'CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-01
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: RL for VLAs, Single Layer
+  url: https://arxiv.org/abs/2611.37735
+  title: 'Reinforcement Learning for VLAs Requires Updating Only a Single Layer'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-01
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: SciGenesis
+  url: https://arxiv.org/abs/2611.36784
+  title: 'SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-01
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: RoboExpand
+  url: https://arxiv.org/abs/2611.36418
+  title: 'RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-01
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: PACE-Bench
+  url: https://arxiv.org/abs/2611.36256
+  title: 'PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-01
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-01.
