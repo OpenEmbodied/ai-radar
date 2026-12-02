@@ -1493,3 +1493,20 @@
   access: closed
   tags: [benchmark, success-detection, uncertainty]
   added: 2026-12-01
+
+- id: roboverify
+  name: RoboVerify
+  title: 'RoboVerify: A Self-Verification Framework for Agentic Robotics'
+  aliases: [TakeOver-520]
+  date: 2026-11
+  summary: >-
+    Training-free self-verification for System-2 takeover: a cheaper model samples candidate
+    recovery actions and verifies them against code-computed geometric evidence; on
+    TakeOver-520 it closes 83% of the gap to GPT-6 Astra at 7.4-10.3x lower cost, and
+    real-robot success rises from 20.8% to 75.0% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.40769
+    project: https://roboverify.github.io/
+  access: closed
+  tags: [success-detection, dual-system, failure-recovery]
+  added: 2026-12-02

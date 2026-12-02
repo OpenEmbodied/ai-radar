@@ -6,7 +6,7 @@
   url: https://roboticsandautomationnews.com/2026/11/05/agibot-unveils-go-3-preview-and-takes-top-spot-on-three-embodied-ai-benchmarks/106711/
   title: GO-3 Preview embodied foundation model (WRAM architecture)
   first_seen: 2026-11-13
-  last_checked: 2026-12-01
+  last_checked: 2026-12-02
   suggested_category: policy
   reason: >-
     News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
@@ -16,7 +16,7 @@
   url: https://arxiv.org/abs/2611.37948
   title: 'CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation'
   first_seen: 2026-12-01
-  last_checked: 2026-12-01
+  last_checked: 2026-12-02
   suggested_category: policy
   reason: Verified; over the daily cap on 2026-12-01.
 
@@ -24,7 +24,7 @@
   url: https://arxiv.org/abs/2611.37735
   title: 'Reinforcement Learning for VLAs Requires Updating Only a Single Layer'
   first_seen: 2026-12-01
-  last_checked: 2026-12-01
+  last_checked: 2026-12-02
   suggested_category: policy
   reason: Verified; over the daily cap on 2026-12-01.
 
@@ -32,7 +32,7 @@
   url: https://arxiv.org/abs/2611.36784
   title: 'SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence'
   first_seen: 2026-12-01
-  last_checked: 2026-12-01
+  last_checked: 2026-12-02
   suggested_category: sim
   reason: Verified; over the daily cap on 2026-12-01.
 
@@ -40,7 +40,7 @@
   url: https://arxiv.org/abs/2611.36418
   title: 'RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation'
   first_seen: 2026-12-01
-  last_checked: 2026-12-01
+  last_checked: 2026-12-02
   suggested_category: data
   reason: Verified; over the daily cap on 2026-12-01.
 
@@ -48,6 +48,70 @@
   url: https://arxiv.org/abs/2611.36256
   title: 'PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies'
   first_seen: 2026-12-01
-  last_checked: 2026-12-01
+  last_checked: 2026-12-02
   suggested_category: benchmark
   reason: Verified; over the daily cap on 2026-12-01.
+
+- name: ATLAS (humanoid)
+  url: https://arxiv.org/abs/2611.39194
+  title: 'ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: ReflexMem
+  url: https://arxiv.org/abs/2611.38435
+  title: 'ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: memory
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: WorldOlympiad 2.0
+  url: https://arxiv.org/abs/2611.41757
+  title: 'WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: EmbodiedBrain
+  url: https://arxiv.org/abs/2611.39655
+  title: 'EmbodiedBrain: 3D Visual Harness for Embodied Agents'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: MIKASA-Robo-MMM
+  url: https://arxiv.org/abs/2611.41642
+  title: 'MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: SimScale
+  url: https://arxiv.org/abs/2611.41502
+  title: 'SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: RecurNav
+  url: https://arxiv.org/abs/2611.39306
+  title: 'RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: 'Agentic Robotics: A Functional Perspective'
+  url: https://arxiv.org/abs/2611.39572
+  title: 'Agentic Robotics: A Functional Perspective'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-02
+  suggested_category: survey
+  reason: Verified; over the daily cap on 2026-12-02.

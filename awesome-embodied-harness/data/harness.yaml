@@ -4911,3 +4911,100 @@
   access: closed
   tags: [navigation, tool-use, agentic-loop]
   added: 2026-12-01
+
+- id: harness-squared
+  name: Harness²
+  title: >-
+    Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
+  aliases: [Harness2]
+  date: 2026-11
+  summary: >-
+    A VLM agent builds the fine-grained harness itself, adding perception and RL-trained
+    control experts that prompts and skill rewrites cannot supply, using one method note for
+    every task; on eight fine-grained RoboDojo tasks average success rises to 69.0% from
+    38.5% for the best prior result per task (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.41846
+    project: https://galaxygeneralrobotics.github.io/Harness-2/
+  access: closed
+  tags: [agentic-loop, self-improving, manipulation, real-world]
+  added: 2026-12-02
+
+- id: robot-harness-rsi-limits
+  name: How Far Can a Robot Agent Improve Its Own Harness?
+  title: How Far Can a Robot Agent Recursively Improve Its Own Harness?
+  date: 2026-11
+  summary: >-
+    Grades harness-only self-improvement on a six-level scale: a proposer edits rules and
+    facts, a gate and paired validation decide what to keep, and kept harnesses pass 18 to
+    42 more of 99 held-out episodes, yet verified safe recursive gain is not shown and new
+    table contacts came from improved harnesses (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.39595
+  access: closed
+  tags: [self-improving, safety, agentic-loop]
+  added: 2026-12-02
+
+- id: hardware-rsi
+  name: HardwareRSI
+  title: Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware
+  date: 2026-11
+  summary: >-
+    Hardware self-improvement: a manipulation agent redesigns its own mechanisms and sensors
+    from execution feedback, with HardwareRSI-Bench; it completes 33 of 36 tasks, 30 of them
+    only after redesign, and on a real robot designs gripper sleeves to lift a box it had
+    failed to lift (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.39816
+  access: closed
+  tags: [self-improving, code-as-policy, manipulation, benchmark]
+  added: 2026-12-02
+
+- id: wb-rsi
+  name: WB-RSI
+  title: >-
+    WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through
+    World-Model Planning and Active Perception
+  date: 2026-11
+  summary: >-
+    Evolving humanoid harness unifying experience memory, reusable skills, world-model
+    planning and active perception, consolidating verified successes and failure guards
+    between deployments without weight updates; 90% mean success on five whole-body tasks on
+    a real Unitree G1 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.41697
+  access: closed
+  tags: [self-improving, humanoid, world-model, memory]
+  added: 2026-12-02
+
+- id: string-schema-agent
+  name: STRING
+  title: >-
+    STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a
+    Multiphysics World
+  date: 2026-11
+  summary: >-
+    Robot agent that abstracts physical schemas from experience in STRING World, a
+    multiphysics engine spanning solids to liquids and air, then acts from live 3D
+    reconstruction with no teleoperation data; 50.0% over ten real dexterous tasks versus
+    2.5% for the best general agent (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.39251
+  access: closed
+  tags: [agentic-loop, dexterous, sim2real, real-world]
+  added: 2026-12-02
+
+- id: caap
+  name: CaAP
+  title: 'CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation'
+  date: 2026-11
+  summary: >-
+    Code-as-policy with self-adaptive monitoring, a handoff that suspends programs when
+    their assumptions break, and LoreCraft, which turns successes and failures into lessons
+    and reusable tools; 53.9% zero-shot on LIBERO-PRO and 73.1% after 15 adaptation trials,
+    at about a tenth of ASPIRE's cost (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.40563
+  access: closed
+  tags: [code-as-policy, self-improving, failure-recovery, skill-library]
+  added: 2026-12-02

@@ -1404,3 +1404,39 @@
   tags: [safety, humanoid, teleop]
   note: Promoted from the queue.
   added: 2026-11-28
+
+- id: vla-arena-evaluator-audit
+  name: Rewarding Success as Risk
+  title: >-
+    Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety
+    Leaderboard
+  date: 2026-11
+  summary: >-
+    Audit of the VLA-Arena safety leaderboard finding a Fall-predicate bug in its released
+    evaluator that charges risk for succeeding: under a policy that never moves, it flags
+    86.7% of teapot trials and all static-object trials as fallen; 26 of 30 leaderboard
+    entries are compatible with the buggy evaluator (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.39445
+  access: closed
+  tags: [safety, benchmark, leaderboard]
+  note: Audit kit promised for release.
+  added: 2026-12-02
+
+- id: lbj-bench
+  name: LBJ-Bench
+  title: >-
+    Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and
+    VLAs
+  date: 2026-11
+  summary: >-
+    Closed-loop benchmark of 91 hazardous and 12 safe household scenes; ten of twelve VLM
+    agents judge over 87% of hazardous instructions risky when asked, yet only two refuse in
+    over 70% of episodes when controlling the robot, and VLAs almost never refuse
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.41406
+    code: https://github.com/TrustAIRLab/LBJ-Bench
+  access: open
+  tags: [safety, benchmark, agentic-loop]
+  added: 2026-12-02

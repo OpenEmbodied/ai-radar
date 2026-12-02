@@ -1572,3 +1572,21 @@
   access: open
   tags: [benchmark, leaderboard, vla]
   added: 2026-12-01
+
+- id: roboagentlab
+  name: RoboAgentLab
+  title: >-
+    RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting,
+    Building, and Evolving
+  date: 2026-11
+  summary: >-
+    Taxonomy of agentic robotics, coding agents that write and refine robot code, across
+    acting, building and evolving, with an open platform that records robot execution,
+    memory reuse and feedback-driven software revision, plus an awesome list.
+  links:
+    paper: https://arxiv.org/abs/2611.39431
+    code: https://github.com/RoboAgentLab/awesome-agentic-robotics
+    project: https://roboagentlab.github.io/
+  access: open
+  tags: [awesome-list, code-as-policy, self-improving]
+  added: 2026-12-02

@@ -1154,3 +1154,19 @@
   tags: [agentic-loop, tool-use, rl]
   note: Promoted from the queue.
   added: 2026-11-28
+
+- id: roma-vlm-policy
+  name: RoMA
+  title: 'RoMA: VLM as Universal Robot Policy via Environment Scaling'
+  date: 2026-11
+  summary: >-
+    A VLM coding agent synthesizes 5,000 executable simulation environments with verified
+    success checks, and Qwen3.8-27B post-trained in them becomes a closed-loop robot policy
+    with no external robot data; zero-shot it reaches 76.7% over 30 real high-precision
+    trials (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.41797
+  access: closed
+  tags: [rl, code-as-policy, sim2real, manipulation]
+  note: The project page named in the paper did not resolve on 2026-12-02.
+  added: 2026-12-02
