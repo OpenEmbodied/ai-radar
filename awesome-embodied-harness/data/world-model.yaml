@@ -1532,3 +1532,20 @@
   access: open
   tags: [world-model, video, manipulation]
   added: 2026-11-29
+
+- id: kairos-3-2
+  name: Kairos3.2
+  title: >-
+    Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable
+    Embodied Agents
+  date: 2026-12
+  summary: >-
+    World-action model pretrained for steerability, executing the current instruction across
+    granularities and mid-task updates so an agent can drive it; paired with an agent
+    averaging 1.09 calls per episode it reports 96.5% on LIBERO-Plus, 90.6% on RoboTwin 2.0
+    and 84.2% on RoboCasa50 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.00978
+  access: closed
+  tags: [world-model, dual-system, vla]
+  added: 2026-12-03

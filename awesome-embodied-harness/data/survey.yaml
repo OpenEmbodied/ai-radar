@@ -1590,3 +1590,19 @@
   access: open
   tags: [awesome-list, code-as-policy, self-improving]
   added: 2026-12-02
+
+- id: agentic-robotics-functional
+  name: 'Agentic Robotics: A Functional Perspective'
+  title: 'Agentic Robotics: A Functional Perspective'
+  date: 2026-11
+  summary: >-
+    Survey of agentic robotics organized by four functions, perception and state, action
+    interfaces, decision-making and coordination, and closed-loop feedback and capability
+    improvement, reviewing how benchmarks measure agentic execution and how feedback changes
+    skills, programs and models.
+  links:
+    paper: https://arxiv.org/abs/2611.39572
+  access: open
+  tags: [agentic-loop, awesome-list, self-improving]
+  note: Promoted from the queue.
+  added: 2026-12-03

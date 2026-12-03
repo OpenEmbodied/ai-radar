@@ -1507,3 +1507,34 @@
   access: closed
   tags: [memory, vla, dexterous]
   added: 2026-12-01
+
+- id: touchmem
+  name: TouchMem
+  title: 'TouchMem: Improving Embodied Coding Agents with Tactile Memory'
+  date: 2026-12
+  summary: >-
+    Lets VLM coding agents on CaP-X acquire, store and reuse tactile records and skills
+    verified against online sensor feedback for contact-rich manipulation, with the
+    eight-task TouchMem-Bench; 86.3% and 77.5% average success in representation and memory
+    evaluations (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.01109
+  access: closed
+  tags: [memory, code-as-policy, manipulation, benchmark]
+  added: 2026-12-03
+
+- id: reflexmem
+  name: ReflexMem
+  title: 'ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies'
+  date: 2026-11
+  summary: >-
+    Memory layer for agentic VLA systems in which CPU perception programs detect events, a
+    verifier confirms robot-caused ones before writing an explicit task state, and the
+    planner is called only when that state changes; with pi0.5 it completes 60 of 60 real
+    trials and 92.9% on RoboMME (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.38435
+  access: closed
+  tags: [memory, vla, success-detection]
+  note: Promoted from the queue.
+  added: 2026-12-03

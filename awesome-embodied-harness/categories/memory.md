@@ -3,14 +3,16 @@
 # World State, Memory & Spatial Context
 
 > Scene graphs, semantic maps, spatial and episodic memory; the harness's context window onto the world.  
-> Layer: L3 · 87 entries · [overview](../README.md#memory) · [survey](../SURVEY.md)
+> Layer: L3 · 89 entries · [overview](../README.md#memory) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**TouchMem**](https://arxiv.org/abs/2612.01109 "TouchMem: Improving Embodied Coding Agents with Tactile Memory") · 2026-12 — Lets VLM coding agents on CaP-X acquire, store and reuse tactile records and skills verified against online sensor feedback for contact-rich manipulation, with the eight-task TouchMem-Bench; 86.3% and 77.5% average success in representation and memory evaluations (first-party).
 - ⚪ [**SimplEvo**](https://arxiv.org/abs/2611.11509 "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents") · 2026-11 — Tests how far an MLLM improves under direct control with only self-written text memories, a task memory from one demonstration and a working memory refined after each training episode; lifts GPT-6 Astra on EBench from 46.7% to 81.7% and tops RoboDojo (first-party).
 - ⚪ [**ReuseMem**](https://arxiv.org/abs/2611.21115 "ReuseMem: One Memory, Multiple Goals in Robot Manipulation") · 2026-11 — Records goal-independent visual memory once and retrieves complementary evidence for each later manipulation request, with retrieval supervised by how well evidence supports expert-action prediction; improves joint goal completion by 24.5 points over uniform memory on four simulation tasks (first-party).
+- ⚪ [**ReflexMem**](https://arxiv.org/abs/2611.38435 "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies") · 2026-11 — Memory layer for agentic VLA systems in which CPU perception programs detect events, a verifier confirms robot-caused ones before writing an explicit task state, and the planner is called only when that state changes; with pi0.5 it completes 60 of 60 real trials and 92.9% on RoboMME (first-party). _Note: Promoted from the queue._
 - ⚪ [**MomentMem**](https://arxiv.org/abs/2611.26745 "MomentMem: Memorizing Key Moments for Robot Manipulation") · 2026-11 — Hierarchical visual moment memory in which a VLM memorizer selects keyframes and an executor acts on them, with the VMBench suite of memory-dependent manipulation tasks; 49.9% average success on VMBench, 31.7 points above the strongest baseline (first-party).
 - ⚪ [**Mem-TTT**](https://arxiv.org/abs/2611.35793 "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training") · 2026-11 — Plug-in multimodal memory bank for pretrained VLAs that writes frozen-VLM tokens and executed action chunks into short-window fast-weight encoders with recall supervision; lifts GR00T N1.7 on RMBench from 23.4% to 79.9% and real bimanual dexterous success from 33.5% to 77.8% (first-party). [project](https://mem-ttt.github.io/)
 - 🟢 [**Is Your Robots Memory Just a Clock?**](https://arxiv.org/abs/2611.14488 "Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies") · 2026-11 — Shows memory VLAs that sample frames by time treat a brief pause or wrist fidget as work done (phantom progress), cutting RoboMME counting success from 47 to 16 of 50, and traces the failure to a temporal shortcut learned from steadily paced demonstrations. [code](https://github.com/bennidict23/memory-clock)

@@ -1440,3 +1440,18 @@
   access: open
   tags: [safety, benchmark, agentic-loop]
   added: 2026-12-02
+
+- id: vesper
+  name: VESPER
+  title: Can VLMs Reason When to Stop for Human Safety?
+  date: 2026-12
+  summary: >-
+    NeurIPS 2026 benchmark of 458 matched safe and dangerous videos in which a robot is
+    mid-task when a person moves into harm's way, testing whether VLMs predict the potential
+    harm and decide to continue or stop; 20 evaluated VLMs fail to decide properly.
+  links:
+    paper: https://arxiv.org/abs/2612.00917
+    project: https://ryohachiuma.github.io/VESPER/
+  access: closed
+  tags: [safety, benchmark, video]
+  added: 2026-12-03

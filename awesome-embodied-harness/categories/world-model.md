@@ -3,12 +3,13 @@
 # World Models
 
 > Learned world models and simulators used for planning, policy evaluation and data generation.  
-> Layer: L6 · 86 entries · [overview](../README.md#world-model) · [survey](../SURVEY.md)
+> Layer: L6 · 87 entries · [overview](../README.md#world-model) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**Kairos3.2**](https://arxiv.org/abs/2612.00978 "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents") · 2026-12 — World-action model pretrained for steerability, executing the current instruction across granularities and mid-task updates so an agent can drive it; paired with an agent averaging 1.09 calls per episode it reports 96.5% on LIBERO-Plus, 90.6% on RoboTwin 2.0 and 84.2% on RoboCasa50 (first-party).
 - 🟢 [**WorldReforge**](https://arxiv.org/abs/2611.33925 "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures") · 2026-11 — Finds pretrained action-conditioned world models barely beat a copy-first-frame baseline on failed grasps, then trains them on 62k simulated perturbed-grasp trajectories with contact-focused losses; on Cosmos3 Nano object trajectory error falls 28.2% overall and 35.0% on unseen objects (first-party). [code](https://github.com/aim-uofa/WorldReforge) · [project](https://aim-uofa.github.io/WorldReforge/)
 - 🟢 [**SimPWM**](https://arxiv.org/abs/2611.32786 "Simulator-as-Proxy World Model for Robot Manipulation") · 2026-11 — Video world model conditioned on an explicit, perturbable simulated proxy, the robot's 3D model plus object points moved by a parameter-free simulator, used to test whether generated video follows the proxy; arms follow it closely, but whether objects do depends on the base video model (first-party). [code](https://github.com/TingtingLiao/SimPWM) · [project](https://sim-pwm.pages.dev)
 - 🟢 [**Robotic World Model Audit**](https://arxiv.org/abs/2611.23118 "Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D") · 2026-11 — End-to-end audit of a published learned simulator for ANYmal D: one-step checks misjudge design choices (30% pruning keeps 90% of one-step skill but 39% at 2 s), and ensemble disagreement ranks rollout error well yet covers only 4.6% of outcomes at one sigma. [code](https://github.com/joyjeet-singh/rwm)

@@ -3854,3 +3854,60 @@
   access: closed
   tags: [benchmark, memory, long-horizon, agentic-loop]
   added: 2026-12-01
+
+- id: roboescape
+  name: RoboEscape
+  title: 'RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Generates verifiable escape rooms in Isaac Sim from reusable mechanisms, in which
+    robot-use agents must explore, combine clues, operate mechanisms and avoid irreversible
+    mistakes; across 11 models the best escape rate is 60% on single-room levels and 18.8%
+    on multi-room levels (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.02012
+    code: https://github.com/FudanCVL/RoboEscape
+    project: https://fudancvl.github.io/robotics/roboescape/
+    data: https://huggingface.co/FudanCVL/roboescape
+  access: open
+  tags: [benchmark, long-horizon, agentic-loop]
+  added: 2026-12-03
+
+- id: robosimready
+  name: RoboSimReady
+  title: >-
+    RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot
+    Interaction?
+  date: 2026-12
+  summary: >-
+    Benchmark of simulation-ready real-to-sim across three tracks in two engines, checking
+    whether coding agents turn real observations into physically valid environments robots
+    can act in; the best of six coding agents scores 43 of 100, and robots can rarely
+    operate the rooms agents build (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.00957
+    project: https://robosimready.github.io
+  access: closed
+  tags: [benchmark, code-as-policy, data-generation]
+  added: 2026-12-03
+
+- id: worldolympiad-2
+  name: WorldOlympiad 2.0
+  title: >-
+    WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness
+    and Continuous Action Evaluation
+  date: 2026-11
+  summary: >-
+    Evaluates embodied world models with a self-evolving evaluation harness that synthesizes
+    physics-checked references, adapts them to each model's interface and turns diagnosed
+    failures into regression-tested updates, plus continuous action evaluation; visual
+    ratings can mask severe trajectory errors (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.41757
+    code: https://github.com/alibaba-damo-academy/WorldOlympiad
+    project: https://alibaba-damo-academy.github.io/WorldOlympiad/
+    data: https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0
+  access: open
+  tags: [benchmark, world-model, self-improving, leaderboard]
+  note: Promoted from the queue.
+  added: 2026-12-03
