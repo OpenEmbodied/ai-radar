@@ -3911,3 +3911,40 @@
   tags: [benchmark, world-model, self-improving, leaderboard]
   note: Promoted from the queue.
   added: 2026-12-03
+
+- id: embodiverse
+  name: EmbodiVerse
+  title: >-
+    EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
+  date: 2026-12
+  summary: >-
+    1,000 tasks across 143 embodiments built from real-world scenarios through a real-to-sim
+    pipeline, adding deployment disruptions such as missing configuration, sensor faults and
+    actuator faults; frontier models show emerging embodiment awareness but struggle with
+    precise contact control and dynamic stabilization.
+  links:
+    paper: https://arxiv.org/abs/2612.04362
+    code: https://github.com/MirroS-Lab/EmbodiVerse
+    project: https://embodiverse.github.io
+  access: open
+  tags: [benchmark, cross-embodiment, agentic-loop]
+  added: 2026-12-04
+
+- id: opencap-audit
+  name: What Does the Success Rate Hide?
+  title: >-
+    What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for
+    Deployment
+  aliases: [OpenCaP]
+  date: 2026-12
+  summary: >-
+    Re-runs a published code-as-policy benchmark with 21 open-weight models (0.6B-32B),
+    finding larger models fail mostly silently, 17 pipeline bugs produced plausible scores
+    instead of errors, and success falls from 26.5% with a privileged API to 2.8% with
+    sensor-only inputs (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.02930
+    project: https://forall-labs.github.io/OpenCaP/
+  access: closed
+  tags: [benchmark, code-as-policy, success-detection]
+  added: 2026-12-04

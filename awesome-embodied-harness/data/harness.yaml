@@ -5075,3 +5075,68 @@
   tags: [memory, navigation, pointing, agentic-loop]
   note: Code promised. Promoted from the queue.
   added: 2026-12-03
+
+- id: anchor-runtime
+  name: ANCHOR
+  title: >-
+    ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile
+    Manipulation
+  date: 2026-12
+  summary: >-
+    Executive runtime harness that moves task-state tracking and dispatch of irreversible
+    motions out of the model's transcript, with visual gates screening groundings before
+    motion and auditing trajectories after; R2R-CE success rises from 48.0% to 63.0% over a
+    matched tool-calling agent, zero-shot (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.02981
+  access: closed
+  tags: [agentic-loop, navigation, mobile-manipulation, success-detection]
+  added: 2026-12-04
+
+- id: activemoma
+  name: ActiveMoMa
+  title: >-
+    ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile
+    Manipulation
+  date: 2026-12
+  summary: >-
+    Distills a mobile-manipulation agent into an 8B student using recoveries verified by
+    executing retries from saved simulator states, rather than trusting the teacher's
+    untested replies; 72.4% on unseen household instances, within a point of its teacher and
+    over 8x faster (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.03729
+    project: https://activemoma.github.io/
+  access: closed
+  tags: [failure-recovery, mobile-manipulation, on-device]
+  added: 2026-12-04
+
+- id: embodievo
+  name: EmbodiEvo
+  title: 'EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents'
+  date: 2026-12
+  summary: >-
+    Self-improvement framework that evolves stored experiences and the relations between
+    them together from execution trajectories and usage feedback, so revising one experience
+    accounts for its dependents; beats the strongest baselines by 9.0, 5.7 and 10.0 points
+    on EB-Habitat, EB-ALFRED and EmbodiedCLBench (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.03276
+  access: closed
+  tags: [self-improving, memory, long-horizon]
+  added: 2026-12-04
+
+- id: resoar
+  name: ReSOAR
+  title: 'ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems'
+  date: 2026-12
+  summary: >-
+    Keeps the LLM out of the control loop: a planner organizes each task once as a
+    semi-formal task graph, while background reflexes from a fast decision model and an
+    interrupt hierarchy halt, resume or redirect the robot in code; demonstrated on a
+    Unitree G1 with the Razmo sensor head.
+  links:
+    paper: https://arxiv.org/abs/2612.02952
+  access: closed
+  tags: [agentic-loop, safety, humanoid, hitl]
+  added: 2026-12-04

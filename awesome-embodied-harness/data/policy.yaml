@@ -2107,3 +2107,22 @@
   access: closed
   tags: [vla, 3d, manipulation]
   added: 2026-11-27
+
+- id: cogact2
+  name: CogACT2
+  title: >-
+    CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable
+    Robotic Manipulation
+  date: 2026-11
+  summary: >-
+    Microsoft's deliberately simple VLA that pairs a vision-language model with an action
+    module and relies on effective supervision and pretraining, including the ImageAct
+    objective, reporting strong simulation results and bimanual and dexterous-hand
+    performance on three real robots.
+  links:
+    paper: https://arxiv.org/abs/2611.37948
+    project: https://microsoft.github.io/CogACT2
+  access: closed
+  tags: [vla, manipulation, dexterous]
+  note: Promoted from the queue.
+  added: 2026-12-04

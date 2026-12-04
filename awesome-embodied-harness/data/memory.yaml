@@ -1538,3 +1538,19 @@
   tags: [memory, vla, success-detection]
   note: Promoted from the queue.
   added: 2026-12-03
+
+- id: longcontextvla
+  name: LongContextVLA
+  title: 'LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning'
+  date: 2026-12
+  summary: >-
+    Qwen3.5-4B-based VLA that reasons over hundreds of past images in real time using cached
+    visual features, parallel reasoning decoding and grouped action tokens; 74.4% on real
+    shell-game and drawer tasks versus 44.4% for the best baseline, and 381 ms at 258k
+    visual tokens (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.03534
+    project: https://jwbkim.github.io/longcontextvla/
+  access: closed
+  tags: [memory, vla, long-horizon]
+  added: 2026-12-04

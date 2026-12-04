@@ -1170,3 +1170,38 @@
   tags: [rl, code-as-policy, sim2real, manipulation]
   note: The project page named in the paper did not resolve on 2026-12-02.
   added: 2026-12-02
+
+- id: neso
+  name: Neso
+  title: >-
+    Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning
+  date: 2026-12
+  summary: >-
+    Open-weight 4B and 27B robot-use agents that issue end-effector commands directly,
+    trained with curriculum RL in simulation without demonstrations; LIBERO-Spatial success
+    rises from 0.2% to 70.6% for 27B (71.6% for the distilled 4B), with 60.0% zero-shot on a
+    RoboDojo dual-arm task (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.02557
+    code: https://github.com/molinx-ai/Neso
+    project: https://molinx.com/research/neso/
+  access: open
+  tags: [rl, agentic-loop, manipulation, on-device]
+  added: 2026-12-04
+
+- id: opd-compact-planners
+  name: On-Policy Distillation for Compact Planners
+  title: On-Policy Distillation for Compact VLM Planners in Physical Harnesses
+  date: 2026-12
+  summary: >-
+    Distills a 27B VLM planner into a 4B planner on the student's own trajectories rather
+    than offline teacher demonstrations; 65.1% on LIBERO-Pro and 59.57% on a LIBERO-Plus
+    subset, 7.75 and 4.43 points above offline SFT, with 3.15x the teacher's output
+    throughput (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.03077
+  access: closed
+  tags: [agentic-loop, on-device, planning]
+  note: >-
+    Code promised; the named repository held only a placeholder README on 2026-12-04.
+  added: 2026-12-04

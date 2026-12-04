@@ -1455,3 +1455,35 @@
   access: closed
   tags: [safety, benchmark, video]
   added: 2026-12-03
+
+- id: robot-control-visual-attacks
+  name: Robot Control vs Visual Attacks
+  title: Robot Control Does Not Make Agents More Robust to Visual Attacks
+  date: 2026-12
+  summary: >-
+    Tests whether a VLM controlling a robot resists text planted in its camera view better
+    than the same model as a plain agent; when the user delegates the destination to a scene
+    card, the embodied agent follows a dangerous card in 90% of decisions and completes 16
+    of 20 hazardous placements (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.03452
+  access: closed
+  tags: [security, safety, agentic-loop]
+  added: 2026-12-04
+
+- id: intertrojan
+  name: InterTrojan
+  title: >-
+    InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action
+    Systems
+  date: 2026-12
+  summary: >-
+    Backdoor attack on multi-agent VLA systems that uses teammates' articulated activities
+    as visual triggers to drift coordination or stall dependent stages; across five
+    RoboFactory tasks it reaches 87.6% attack success with clean success near the clean
+    model, and 59.9-67.9% under the best defenses tested (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.03110
+  access: closed
+  tags: [security, multi-robot, vla]
+  added: 2026-12-04

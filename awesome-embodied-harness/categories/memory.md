@@ -3,13 +3,14 @@
 # World State, Memory & Spatial Context
 
 > Scene graphs, semantic maps, spatial and episodic memory; the harness's context window onto the world.  
-> Layer: L3 · 89 entries · [overview](../README.md#memory) · [survey](../SURVEY.md)
+> Layer: L3 · 90 entries · [overview](../README.md#memory) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
 - ⚪ [**TouchMem**](https://arxiv.org/abs/2612.01109 "TouchMem: Improving Embodied Coding Agents with Tactile Memory") · 2026-12 — Lets VLM coding agents on CaP-X acquire, store and reuse tactile records and skills verified against online sensor feedback for contact-rich manipulation, with the eight-task TouchMem-Bench; 86.3% and 77.5% average success in representation and memory evaluations (first-party).
+- ⚪ [**LongContextVLA**](https://arxiv.org/abs/2612.03534 "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning") · 2026-12 — Qwen3.5-4B-based VLA that reasons over hundreds of past images in real time using cached visual features, parallel reasoning decoding and grouped action tokens; 74.4% on real shell-game and drawer tasks versus 44.4% for the best baseline, and 381 ms at 258k visual tokens (first-party). [project](https://jwbkim.github.io/longcontextvla/)
 - ⚪ [**SimplEvo**](https://arxiv.org/abs/2611.11509 "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents") · 2026-11 — Tests how far an MLLM improves under direct control with only self-written text memories, a task memory from one demonstration and a working memory refined after each training episode; lifts GPT-6 Astra on EBench from 46.7% to 81.7% and tops RoboDojo (first-party).
 - ⚪ [**ReuseMem**](https://arxiv.org/abs/2611.21115 "ReuseMem: One Memory, Multiple Goals in Robot Manipulation") · 2026-11 — Records goal-independent visual memory once and retrieves complementary evidence for each later manipulation request, with retrieval supervised by how well evidence supports expert-action prediction; improves joint goal completion by 24.5 points over uniform memory on four simulation tasks (first-party).
 - ⚪ [**ReflexMem**](https://arxiv.org/abs/2611.38435 "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies") · 2026-11 — Memory layer for agentic VLA systems in which CPU perception programs detect events, a verifier confirms robot-caused ones before writing an explicit task state, and the planner is called only when that state changes; with pi0.5 it completes 60 of 60 real trials and 92.9% on RoboMME (first-party). _Note: Promoted from the queue._
