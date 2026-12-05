@@ -1,0 +1,173 @@
+# Items the radar has seen but not added yet (see CONTRIBUTING.md and radar/PLAYBOOK.md).
+# Two kinds: announcements that cannot be verified yet, and verified items that were over
+# a run's daily cap. The next run re-triages over-cap items first.
+
+- name: AgiBot GO-3 Preview
+  url: https://roboticsandautomationnews.com/2026/11/05/agibot-unveils-go-3-preview-and-takes-top-spot-on-three-embodied-ai-benchmarks/106711/
+  title: GO-3 Preview embodied foundation model (WRAM architecture)
+  first_seen: 2026-11-13
+  last_checked: 2026-12-04
+  suggested_category: policy
+  reason: >-
+    News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
+    full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
+
+- name: RL for VLAs, Single Layer
+  url: https://arxiv.org/abs/2611.37735
+  title: 'Reinforcement Learning for VLAs Requires Updating Only a Single Layer'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-04
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: SciGenesis
+  url: https://arxiv.org/abs/2611.36784
+  title: 'SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-04
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: RoboExpand
+  url: https://arxiv.org/abs/2611.36418
+  title: 'RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-04
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: PACE-Bench
+  url: https://arxiv.org/abs/2611.36256
+  title: 'PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies'
+  first_seen: 2026-12-01
+  last_checked: 2026-12-04
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-01.
+
+- name: MIKASA-Robo-MMM
+  url: https://arxiv.org/abs/2611.41642
+  title: 'MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-04
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: SimScale
+  url: https://arxiv.org/abs/2611.41502
+  title: 'SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-04
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: RecurNav
+  url: https://arxiv.org/abs/2611.39306
+  title: 'RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory'
+  first_seen: 2026-12-02
+  last_checked: 2026-12-04
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-02.
+
+- name: PersonaRobotBench
+  url: https://arxiv.org/abs/2612.01475
+  title: 'PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution'
+  first_seen: 2026-12-03
+  last_checked: 2026-12-04
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-03.
+
+- name: SAGE-LabBench
+  url: https://arxiv.org/abs/2612.01851
+  title: 'SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows'
+  first_seen: 2026-12-03
+  last_checked: 2026-12-04
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-03.
+
+- name: HarnessNav-0
+  url: https://arxiv.org/abs/2612.01281
+  title: 'HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation'
+  first_seen: 2026-12-03
+  last_checked: 2026-12-04
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-03.
+
+- name: Agentic AI for Long-Horizon Robotic Tasks
+  url: https://arxiv.org/abs/2612.01746
+  title: 'Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches'
+  first_seen: 2026-12-03
+  last_checked: 2026-12-04
+  suggested_category: survey
+  reason: Verified; over the daily cap on 2026-12-03.
+
+- name: APRO
+  url: https://arxiv.org/abs/2612.03204
+  title: 'Measuring Agentic Physical Reasoning'
+  first_seen: 2026-12-04
+  last_checked: 2026-12-04
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-04.
+
+- name: Noise-Space Safety Corrector
+  url: https://arxiv.org/abs/2612.03665
+  title: 'Noise-Space Safety Corrector for Vision-Language-Action Models'
+  first_seen: 2026-12-04
+  last_checked: 2026-12-04
+  suggested_category: safety
+  reason: Verified; over the daily cap on 2026-12-04.
+
+- name: USDCraft v2
+  url: https://arxiv.org/abs/2612.03411
+  title: 'USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation'
+  first_seen: 2026-12-04
+  last_checked: 2026-12-04
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-04.
+
+- name: RoboIntervene
+  url: https://arxiv.org/abs/2612.05133
+  title: 'RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution'
+  first_seen: 2026-12-05
+  last_checked: 2026-12-05
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-05.
+
+- name: PAT
+  url: https://arxiv.org/abs/2612.04896
+  title: 'PAT: A Local Physical Agent That Teaches Its Own VLA'
+  first_seen: 2026-12-05
+  last_checked: 2026-12-05
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-05.
+
+- name: Pass-Critic
+  url: https://arxiv.org/abs/2612.05317
+  title: 'Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies'
+  first_seen: 2026-12-05
+  last_checked: 2026-12-05
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-05.
+
+- name: World as Interface
+  url: https://arxiv.org/abs/2612.05553
+  title: 'World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds'
+  first_seen: 2026-12-05
+  last_checked: 2026-12-05
+  suggested_category: interface
+  reason: Verified; over the daily cap on 2026-12-05.
+
+- name: S2Mem
+  url: https://arxiv.org/abs/2612.06133
+  title: 'S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models'
+  first_seen: 2026-12-05
+  last_checked: 2026-12-05
+  suggested_category: memory
+  reason: Verified; over the daily cap on 2026-12-05.
+
+- name: LoopEngine
+  url: https://arxiv.org/abs/2612.06147
+  title: 'LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts'
+  first_seen: 2026-12-05
+  last_checked: 2026-12-05
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-05.
