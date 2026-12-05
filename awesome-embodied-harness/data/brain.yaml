@@ -1205,3 +1205,36 @@
   note: >-
     Code promised; the named repository held only a placeholder README on 2026-12-04.
   added: 2026-12-04
+
+- id: fast-rua
+  name: Fast-RUA
+  title: 'Fast-RUA: Post-Training a Real-Time Robot-Use Agent'
+  date: 2026-12
+  summary: >-
+    Open-model robot-use agent that calls dedicated 3D perception tools instead of reasoning
+    over camera geometry, trained with concise-reasoning SFT then simulated RL so tool calls
+    take under a second; reaches 88.76% on LIBERO after 30 RL updates (about 10 hours),
+    above a GPT-6 Astra reference of 80.6% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06021
+  access: closed
+  tags: [rl, tool-use, on-device, agentic-loop]
+  added: 2026-12-05
+
+- id: insync
+  name: InSync
+  title: >-
+    InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning
+  date: 2026-12
+  summary: >-
+    RL framework that aligns a VLM planner with low-level execution through a training-only
+    world-state verifier rewarding plans before and after execution; up to 4.5x training
+    efficiency over GRPO on EB-ALFRED and RoboLab-120, and transfer from pi0.5 to
+    Cosmos3-Nano-Policy without retraining (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.04415
+    code: https://github.com/InSync-robotics/InSync
+    project: https://insync-robotics.github.io/
+  access: open
+  tags: [rl, dual-system, planning, agentic-loop]
+  added: 2026-12-05

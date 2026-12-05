@@ -1606,3 +1606,38 @@
   tags: [agentic-loop, awesome-list, self-improving]
   note: Promoted from the queue.
   added: 2026-12-03
+
+- id: agentic-policies-tutorial
+  name: Agentic Policies Tutorial
+  title: 'Agentic Policies: A Tutorial'
+  date: 2026-12
+  summary: >-
+    Tutorial on building agentic policies: an off-the-shelf LLM or VLM never trained on the
+    robot, connected through a harness of tools, prompt and runtime; gives step-by-step code
+    for a minimal Push-T agent, then extends it for grounding, learning without retraining
+    and safety, with an interactive website.
+  links:
+    paper: https://arxiv.org/abs/2612.06301
+    project: https://agenticpolicies.org
+  access: open
+  tags: [agentic-loop, tool-use, safety]
+  added: 2026-12-05
+
+- id: levels-of-embodied-intelligence
+  name: Levels of Embodied Intelligence
+  title: >-
+    Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots
+  aliases: [LoEI]
+  date: 2026-12
+  summary: >-
+    Six-level framework for how deployed robots acquire and retain capabilities through
+    updated policies, skills or memory, with an evaluation protocol using matched controls
+    on held-out tasks; an audit of 24 systems found none with public evidence meeting the
+    full bar for sustained autonomous improvement.
+  links:
+    paper: https://arxiv.org/abs/2612.05701
+    code: https://github.com/Roban-AI/levels-of-embodied-intelligence
+    blog: https://roban-ai.github.io/blog/levels-of-embodied-intelligence
+  access: open
+  tags: [self-improving, skill-library, memory]
+  added: 2026-12-05

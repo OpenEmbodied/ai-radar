@@ -1554,3 +1554,34 @@
   access: closed
   tags: [memory, vla, long-horizon]
   added: 2026-12-04
+
+- id: snowball
+  name: SnowBall
+  title: Robots Should Not Start Over
+  date: 2026-12
+  summary: >-
+    A memory agent turns past robot executions into conditional cases and reusable knowledge
+    for a frozen VLM, which decides how they apply; feedback revises the memory in a loop.
+    56.50% average success on RoboDojo, and fixed libraries lift held-out success from 27.3%
+    to 35.5% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.05284
+  access: closed
+  tags: [memory, self-improving, agentic-loop]
+  added: 2026-12-05
+
+- id: care-vla
+  name: CARE-VLA
+  title: >-
+    CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning
+  date: 2026-12
+  summary: >-
+    Training-free retrieval of step-level execution records (context, outcome, before-after
+    views) into a compact Memory Card for an agentic VLA planner; 80.3% on LIBERO-Pro and
+    61.6% on RoboTwin C2R, 8.1 and 3.6 points above published Harness VLA results with the
+    same Codex planners (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.05148
+  access: closed
+  tags: [memory, vla, planning]
+  added: 2026-12-05

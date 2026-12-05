@@ -3,12 +3,13 @@
 # Data, Teleoperation & Training Infrastructure
 
 > Datasets, data-collection and teleoperation systems, and training frameworks.  
-> Layer: L6 · 110 entries · [overview](../README.md#data) · [survey](../SURVEY.md)
+> Layer: L6 · 111 entries · [overview](../README.md#data) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**Agentic Data Curation**](https://arxiv.org/abs/2612.06252 "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates") · 2026-12 — Coding agents iteratively write demonstration-generating code, train policies, analyze failures and fix data flaws such as long pauses and ambiguous strategies; across 25 tasks on nine benchmarks, single-task success rises from 34.5% with published data and recipes to 98.0%, from BC-RNN to pi0.5 (first-party).
 - ⚪ [**ToolDex**](https://arxiv.org/abs/2611.09036 "ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use") · 2026-11 — Large egocentric-exocentric dataset of humans selecting, adapting and repurposing objects as tools, recorded with eight external cameras and annotated for hands, tools and targets, with benchmarks for tool-use reasoning, 3D/4D reconstruction and policy learning. _Note: Promoted from the queue._ [project](https://tooluse-dataset.github.io/)
 - 🟢 [**Ropedia Xperience 2**](https://arxiv.org/abs/2611.17060 "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors") · 2026-11 — Joint capture of environments and behaviors for physical AI: 1,589 metric-scale 3D scans and 4,230 egocentric recordings of 74 tasks (131 hours), with scenes converted to interactive simulation and human motion retargeted to whole-body robot trajectories. [code](https://github.com/Ropedia/Ropedia-Xperience-2) · [project](https://ropedia.com/xperience/2-research/)
 - ⚪ [**RoboCap-10k**](https://arxiv.org/abs/2611.26916 "RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning") · 2026-11 — 10,000 hours of unscripted manipulation from paid work shifts in 11 countries, all captured on one six-camera, dual-IMU hat with online calibration, gravity-aligned 6-DoF head trajectories, centimeter-precise hand poses and task and sub-task captions. [project](https://robocap10k.com)

@@ -1510,3 +1510,34 @@
   access: closed
   tags: [success-detection, dual-system, failure-recovery]
   added: 2026-12-02
+
+- id: trajectory-diagnosis
+  name: Evidence-Grounded Trajectory Diagnosis
+  title: Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
+  date: 2026-12
+  summary: >-
+    Four-stage workflow that narrates a failed run, aligns physical events with planner
+    decisions, tests causes against observable facts and verifies the report, for harness
+    self-improvement; on 193 RoboCasa365 failures it covers 94.52% of main events, 22 points
+    above a REFLECT-style baseline (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.05648
+    code: https://github.com/hesd10/trajectory-diagnosis
+  access: open
+  tags: [failure-recovery, self-improving, success-detection]
+  added: 2026-12-05
+
+- id: simworld-as-policy
+  name: SimWorld as Policy
+  title: 'SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation'
+  date: 2026-12
+  summary: >-
+    Reconstructs an interactive scene from RGB-D, evaluates bounded perturbations of a
+    frozen policy's proposal in parallel, executes a short prefix and realigns; MXI SimWorld
+    v0 Preview ranks first on the RoboColiseum leaderboard (93.45) and succeeds in 744 of
+    750 RoboTwin cases (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.04911
+  access: closed
+  tags: [world-model, manipulation, leaderboard]
+  added: 2026-12-05

@@ -3,12 +3,14 @@
 # Surveys & Position Papers
 
 > Surveys, position papers and essays that frame embodied agents and their harnesses.  
-> Layer: meta · 106 entries · [overview](../README.md#survey) · [survey](../SURVEY.md)
+> Layer: meta · 108 entries · [overview](../README.md#survey) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- 🟢 [**Levels of Embodied Intelligence**](https://arxiv.org/abs/2612.05701 "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots") · 2026-12 — Six-level framework for how deployed robots acquire and retain capabilities through updated policies, skills or memory, with an evaluation protocol using matched controls on held-out tasks; an audit of 24 systems found none with public evidence meeting the full bar for sustained autonomous improvement. [code](https://github.com/Roban-AI/levels-of-embodied-intelligence) · [blog](https://roban-ai.github.io/blog/levels-of-embodied-intelligence)
+- 🟢 [**Agentic Policies Tutorial**](https://arxiv.org/abs/2612.06301 "Agentic Policies: A Tutorial") · 2026-12 — Tutorial on building agentic policies: an off-the-shelf LLM or VLM never trained on the robot, connected through a harness of tools, prompt and runtime; gives step-by-step code for a minimal Push-T agent, then extends it for grounding, learning without retraining and safety, with an interactive website. [project](https://agenticpolicies.org)
 - 🟢 [**When the World Is the Test Suite**](https://arxiv.org/abs/2611.22291 "When the World Is the Test Suite: Agentic Intelligence for the Physical World") · 2026-11 — 83-page survey of coding agents that write, test and repair programs for robots, labs and industrial controllers, organized around how agents write physical-world programs (policies, rewards, tasks, training worlds), how those programs are tested with costly and fallible evidence, and how agents learn from results. [code](https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent) · [project](https://physicalworldagent.github.io)
 - 🟢 [**VLA Life-Cycle Survey**](https://arxiv.org/abs/2611.18372 "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment") · 2026-11 — Survey of 88 VLA works from December 2022 to October 2026 along seven axes from inputs and architecture to pretraining data, post-training and real-time execution, comparing 22 models on data, size, inference speed and hardware, and reviewing evidence that near-perfect benchmark scores break under small perturbations.
 - 🟢 [**Robotic Reward Models Survey**](https://arxiv.org/abs/2611.20741 "Robotic Reward Models in the Foundation-Model Era") · 2026-11 — Survey organizing 114 robotic reward models into outcome, absolute progress, relative, temporal value and hybrid families, plus RRM-Bench-1K, 1,117 real-robot execution videos with task-state labels on which 27 evaluators rank executions well but track progression more than task state. [project](https://ethanliang99.github.io/awesome-robot-reward-model)

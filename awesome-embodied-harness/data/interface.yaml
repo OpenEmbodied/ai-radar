@@ -894,3 +894,19 @@
   access: closed
   tags: [humanoid, code-as-policy, skill-library, protocol]
   added: 2026-10-31
+
+- id: manipisa
+  name: ManipISA
+  title: 'Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents'
+  date: 2026-12
+  summary: >-
+    Instruction-set-style action layer between an LLM and robot execution: the LLM plans and
+    sets targets while the execution layer computes motions, monitors and verifies
+    attainment; with DeepSeek Flash it scores 39.18 on RoboDojo (32.65% success) at $0.46 of
+    tokens per success, and 61.31 with GPT-6 Astra (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.05002
+    code: https://github.com/Harbara-Ai/ManipISA
+  access: open
+  tags: [code-as-policy, tool-use, manipulation]
+  added: 2026-12-05

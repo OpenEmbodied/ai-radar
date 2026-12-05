@@ -3,12 +3,14 @@
 # Verification, Failure Detection & Recovery
 
 > "Exit codes" for robots: success detection, failure reasoning, self-reflection, recovery and knowing when to ask for help.  
-> Layer: L5 · 87 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
+> Layer: L5 · 89 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**SimWorld as Policy**](https://arxiv.org/abs/2612.04911 "SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation") · 2026-12 — Reconstructs an interactive scene from RGB-D, evaluates bounded perturbations of a frozen policy's proposal in parallel, executes a short prefix and realigns; MXI SimWorld v0 Preview ranks first on the RoboColiseum leaderboard (93.45) and succeeds in 744 of 750 RoboTwin cases (first-party).
+- 🟢 [**Evidence-Grounded Trajectory Diagnosis**](https://arxiv.org/abs/2612.05648 "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement") · 2026-12 — Four-stage workflow that narrates a failed run, aligns physical events with planner decisions, tests causes against observable facts and verifies the report, for harness self-improvement; on 193 RoboCasa365 failures it covers 94.52% of main events, 22 points above a REFLECT-style baseline (first-party). [code](https://github.com/hesd10/trajectory-diagnosis)
 - 🟢 [**WeightSmith**](https://arxiv.org/abs/2611.11894 "Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading") · 2026-11 — Closed-form instruction distillation copies the per-layer effect of an explicit rewording into a VLA's language-model MLP weights without gradients or data, fixing a pi0.5 policy that bound "in the bowl" to the wrong object (27 to 106 successes of 128) (first-party). [code](https://github.com/adeeb10abbas/weightsmith) · [project](https://ali-adeeb.com/weightsmith/)
 - ⚪ [**VLA-Tug**](https://arxiv.org/abs/2611.08425 "Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing") · 2026-11 — Lightweight probe over a VLA backbone's latent layers for early, calibrated failure detection with bounded missed-detection and false-alarm rates; supervising on pre-failure segments raises early detection by up to 30% at matched false positives (first-party). [project](https://vla-tug.github.io)
 - ⚪ [**Trusting Imagined Futures**](https://arxiv.org/abs/2611.04873 "Trusting Imagined Futures: Auditing Imagined Rewards for VLA Post-Training") · 2026-11 — Audits world-model-predicted rewards against execution feedback before accepting imagined candidates as VLA post-training supervision, accepting a candidate only if its predicted advantage clears a margin and its audit risk passes a threshold. _Note: Promoted from the queue._

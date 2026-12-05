@@ -1890,3 +1890,19 @@
   access: open
   tags: [data-generation, code-as-policy, sim2real]
   added: 2026-11-29
+
+- id: agentic-data-curation
+  name: Agentic Data Curation
+  title: >-
+    Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
+  date: 2026-12
+  summary: >-
+    Coding agents iteratively write demonstration-generating code, train policies, analyze
+    failures and fix data flaws such as long pauses and ambiguous strategies; across 25
+    tasks on nine benchmarks, single-task success rises from 34.5% with published data and
+    recipes to 98.0%, from BC-RNN to pi0.5 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06252
+  access: closed
+  tags: [data-generation, code-as-policy, self-improving]
+  added: 2026-12-05
