@@ -3,13 +3,14 @@
 # Simulators & Environments
 
 > Physics simulators, rendering stacks and environment platforms for building and testing harnesses.  
-> Layer: L6 · 65 entries · [overview](../README.md#sim) · [survey](../SURVEY.md)
+> Layer: L6 · 66 entries · [overview](../README.md#sim) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
 - ⚪ [**γ-Scape**](https://arxiv.org/abs/2611.27306 "$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence") · 2026-11 — Agent-centric simulation and benchmark platform for mobile manipulation in which agents compose motion tools and learned skills in a persistent world, with BenchForge task grounding, an agentic demonstration-collection harness and trace-informed program revision.
+- 🟢 [**SciGenesis**](https://arxiv.org/abs/2611.36784 "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence") · 2026-11 — Library of 500 executable scientific instrument assets across five disciplines, with live state-driven displays and mechanisms modeled from manuals, plus SciGenesis-Bench for LLMs, VLAs and world-action models; leading LLMs read displays well but fail to ground controls and complete closed-loop procedures safely. _Note: Promoted from the queue._ [project](https://rui-li023.github.io/scigenesis-site)
 - 🟢 [**RoboUniverse-10K**](https://arxiv.org/abs/2611.31002 "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments") · 2026-11 — 10,807 resettable, verifiable physics environments built from real-world videos by an automated real-to-sim pipeline, each in a Harbor-compatible harness that hides grading logic, plus RoboUniverse-35B-A3B, which lifts zero-shot success on RoboUniverse-Verified from 0.8% to 21.2% (first-party). [code](https://github.com/Einsia/RoboUniverse-10K) · [project](https://lab.einsia.ai/robo-universe/) · [weights](https://huggingface.co/Einsia/RoboUniverse-35B-A3B)
 - ⚪ [**RoboHome**](https://arxiv.org/abs/2611.37700 "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation") · 2026-11 — Generates whole-home scenes on real floorplans under loco-manipulation affordance constraints, then has a coding agent write each long-horizon task as a program for feasible trajectories without human demonstrations; saves a scene in 91.7% of attempts and costs about $70 of API fees per generated hour (first-party).
 - ⚪ [**PAIR**](https://arxiv.org/abs/2611.23070 "PAIR: Bringing Household Robots into the Smart Home") · 2026-11 — Matter-protocol smart-home simulation with 84 device assets whose control panels and APIs share state, plus a 40-task benchmark with 340 demonstrations; fine-tuned VLAs complete none of 120 episodes, and even with oracle plans and API access most failures stall at navigation, grasping or doors (first-party).

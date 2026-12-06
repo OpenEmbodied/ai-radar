@@ -1641,3 +1641,20 @@
   access: open
   tags: [self-improving, skill-library, memory]
   added: 2026-12-05
+
+- id: agentic-ai-long-horizon-comparison
+  name: Agentic AI for Long-Horizon Robotic Tasks
+  title: >-
+    Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches
+  date: 2026-12
+  summary: >-
+    Classifies 21 agentic robot frameworks by planning, feedback loop, grounding, memory and
+    topology; finds 11 rely on a foundation model to judge step success but only one reports
+    its accuracy, no two share a benchmark, and proposes a protocol varying one design
+    dimension at a time.
+  links:
+    paper: https://arxiv.org/abs/2612.01746
+  access: closed
+  tags: [agentic-loop, success-detection, long-horizon]
+  note: Promoted from the queue.
+  added: 2026-12-06

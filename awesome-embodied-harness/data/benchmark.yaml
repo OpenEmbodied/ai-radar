@@ -3948,3 +3948,95 @@
   access: closed
   tags: [benchmark, code-as-policy, success-detection]
   added: 2026-12-04
+
+- id: pace-bench
+  name: PACE-Bench
+  title: >-
+    PACE-Bench: Physical-interaction Attribution and Capability Evaluation for
+    Vision-Language-Action Policies
+  date: 2026-11
+  summary: >-
+    Maps closed-loop VLA execution into approach, contact, grasp, stable-hold and goal
+    stages to attribute success gaps to failure modes; on 380 matched LIBERO episodes per
+    policy, 60% of UniVLA's gap over OpenVLA comes from pre-grasp failures, while stable
+    hold is near-saturated for all three policies.
+  links:
+    paper: https://arxiv.org/abs/2611.36256
+  access: closed
+  tags: [benchmark, vla, success-detection]
+  note: Promoted from the queue.
+  added: 2026-12-06
+
+- id: mikasa-robo-mmm
+  name: MIKASA-Robo-MMM
+  title: 'MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation'
+  date: 2026-11
+  summary: >-
+    Benchmark of kitchen mobile-manipulation tasks where an earlier observation must guide a
+    later action, with 6,000 demonstrations; the best memory-augmented VLA (HAMLET) averages
+    10.7% versus 1.8% for a memoryless control, and every policy fails all trials on three
+    of six tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.41642
+    code: https://github.com/jezvgg/MIKASA-Robo-MMM
+    project: https://mikasa-robo-mmm.github.io/
+  access: open
+  tags: [benchmark, memory, mobile-manipulation]
+  note: Promoted from the queue.
+  added: 2026-12-06
+
+- id: personarobotbench
+  name: PersonaRobotBench
+  title: >-
+    PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot
+    Execution
+  date: 2026-12
+  summary: >-
+    Personalized execution benchmark pairing 1,000 user profiles and HRI histories with 100
+    daily tasks on a simulated Unitree G1, separating preference inference from execution;
+    even given the true preference, frontier planners reach only 14.9-32.9% strict success
+    with large gaps across personas (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.01475
+    code: https://github.com/MatrAIx-ai/PersonaRobotBench-release
+    project: https://matraix-ai.github.io/PersonaRobotBench-website/
+  access: open
+  tags: [benchmark, humanoid, hitl]
+  note: Promoted from the queue.
+  added: 2026-12-06
+
+- id: sage-labbench
+  name: SAGE-LabBench
+  title: >-
+    SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific
+    Laboratory Workflows
+  date: 2026-12
+  summary: >-
+    Real-robot wet-lab benchmark of ten tasks on Flexiv and Franka arms with 2,000
+    demonstrations and the RoboBridge infrastructure for VLAs and world-action models;
+    InternVLA-A1.5 and pi0.5 reach about 68% overall, but the best long-horizon average is
+    56.3% and the evaluated WAM falls to 18.1% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.01851
+  access: closed
+  tags: [benchmark, real-world, long-horizon, vla]
+  note: Promoted from the queue.
+  added: 2026-12-06
+
+- id: apro
+  name: APRO
+  title: Measuring Agentic Physical Reasoning
+  date: 2026-12
+  summary: >-
+    Simulator-grounded suite of 480 items across 11 tasks testing whether VLMs infer
+    physical properties, predict from experience and act to acquire physical evidence; four
+    proprietary and two open-weight VLMs benefit from evidence when predicting but struggle
+    to generate actions that gather it.
+  links:
+    paper: https://arxiv.org/abs/2612.03204
+    code: https://github.com/Kyunnilee/apro
+    blog: https://kyunnilee.github.io/blog/2026/apro/
+  access: open
+  tags: [benchmark, spatial-reasoning, agentic-loop]
+  note: Promoted from the queue.
+  added: 2026-12-06

@@ -1165,3 +1165,20 @@
   access: closed
   tags: [data-generation, mobile-manipulation, humanoid, code-as-policy]
   added: 2026-12-01
+
+- id: scigenesis
+  name: SciGenesis
+  title: 'SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence'
+  date: 2026-11
+  summary: >-
+    Library of 500 executable scientific instrument assets across five disciplines, with
+    live state-driven displays and mechanisms modeled from manuals, plus SciGenesis-Bench
+    for LLMs, VLAs and world-action models; leading LLMs read displays well but fail to
+    ground controls and complete closed-loop procedures safely.
+  links:
+    paper: https://arxiv.org/abs/2611.36784
+    project: https://rui-li023.github.io/scigenesis-site
+  access: open
+  tags: [benchmark, long-horizon, manipulation]
+  note: Promoted from the queue.
+  added: 2026-12-06

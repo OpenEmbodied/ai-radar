@@ -2126,3 +2126,19 @@
   tags: [vla, manipulation, dexterous]
   note: Promoted from the queue.
   added: 2026-12-04
+
+- id: rl-vla-single-layer
+  name: RL for VLAs, Single Layer
+  title: Reinforcement Learning for VLAs Requires Updating Only a Single Layer
+  date: 2026-11
+  summary: >-
+    Layer-wise study of online RL for VLAs: updating a single action-expert layer of pi0.5
+    matches full transformer-block fine-tuning on five LIBERO tasks, with similar trends on
+    MolmoAct2 and GR00T-N1.6, and reaches 30/30 successes on each of three real precision
+    tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.37735
+  access: closed
+  tags: [rl, vla, manipulation]
+  note: Promoted from the queue.
+  added: 2026-12-06

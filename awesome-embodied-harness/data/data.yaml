@@ -1906,3 +1906,40 @@
   access: closed
   tags: [data-generation, code-as-policy, self-improving]
   added: 2026-12-05
+
+- id: roboexpand
+  name: RoboExpand
+  title: >-
+    RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video
+    Generation
+  date: 2026-11
+  summary: >-
+    Agentic Real2Sim2Real engine: a reconstruction agent replays recorded actions to refine
+    scene geometry and physics, a trajectory agent adapts motion to new layouts, and a
+    multi-view model renders new visual conditions; policies reach 72.5% versus 40.0% from
+    raw sim renders and 75.0% from real data (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.36418
+    project: https://roboexpand.github.io/
+  access: closed
+  tags: [data-generation, sim2real, manipulation]
+  note: Promoted from the queue.
+  added: 2026-12-06
+
+- id: simscale
+  name: SimScale
+  title: 'SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning'
+  date: 2026-11
+  summary: >-
+    Agentic pipeline that distills internet images into reviewed category-level procedural
+    asset generators and scales one human demonstration into thousands of trajectories;
+    zero-shot sim-to-real policies beat the strongest baseline by about 30% over 5,000+ real
+    trials and exceed 96% on three tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2611.41502
+    code: https://github.com/ARISE-Initiative/simscale
+    project: https://simscale-agentic.github.io/
+  access: open
+  tags: [data-generation, sim2real, manipulation]
+  note: Promoted from the queue.
+  added: 2026-12-06
