@@ -2369,7 +2369,8 @@
 
 - id: scoper
   name: SCOPER
-  title: Towards a Systematic Study of Embodied System 2 over Full Task Execution Cycles
+  title: >-
+    SCOPER: Evaluating How Embodied System~2 Observes, Judges, and Recovers in Closed Loop
   aliases: [SCOPER-bench]
   date: 2026-10
   summary: >-
@@ -2382,6 +2383,7 @@
   access: closed
   tags: [benchmark, planning, failure-recovery, dual-system]
   added: 2026-10-15
+  updated: 2026-12-07
 
 - id: embodied-skill-bench
   name: EmbodiedSkillBench

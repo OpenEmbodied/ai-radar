@@ -1430,8 +1430,8 @@
   added: 2026-11-24
 
 - id: weight-space-programming-rfm
-  name: Sparks of Weight-Space Programming
-  title: Sparks of Weight-Space Programming for Robot Foundation Models
+  name: Weight-Space Programming for RFMs
+  title: Weight-Space Programming for Targeted Repair of Robot Foundation Models
   date: 2026-11
   summary: >-
     A language-model agent reads a VLA's activations to recognize recurring stuck states and
@@ -1443,6 +1443,7 @@
   access: closed
   tags: [failure-recovery, vla]
   added: 2026-11-26
+  updated: 2026-12-07
 
 - id: sealedloop
   name: SealedLoop

@@ -3039,7 +3039,8 @@
 
 - id: spatialharness
   name: SpatialHarness
-  title: 'SpatialHarness: Test-Time Spatial Scaffolding for Fine Robotic Manipulation'
+  title: >-
+    SpatialHarness: Augmenting Spatial Observability for Precise Robotic Manipulation
   date: 2026-10
   summary: >-
     Test-time harness for frontier multimodal policies (e.g., GPT-6 Astra): keeps an online
@@ -3051,6 +3052,7 @@
   access: closed
   tags: [agentic-loop, spatial-reasoning, manipulation, real-world]
   added: 2026-10-10
+  updated: 2026-12-07
 
 - id: embodied-turing-machines
   name: Embodied Turing Machines (COAP)
@@ -3453,7 +3455,7 @@
 
 - id: roboharness-control-panel
   name: RoboHarness (control panel)
-  title: 'RoboHarness: A Simple Harness Outperforms VLA and World Action Models'
+  title: 'RoboHarness: Minimal Coding Harness, General Robot Agents'
   date: 2026-09
   summary: >-
     Gives coding agents a visual-geometric control panel for invoking embodied tasks
@@ -3469,6 +3471,7 @@
     Not the same system as the two earlier entries named RoboHarness (2026-03, 2026-07).
     Seen late via the Hugging Face feed.
   added: 2026-10-28
+  updated: 2026-12-07
 
 - id: vista-harness
   name: VISTA
@@ -3676,7 +3679,7 @@
 
 - id: captain
   name: CaPtain
-  title: 'CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents'
+  title: 'CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic'
   aliases: [CaPtain-Harness]
   date: 2026-10
   summary: >-
@@ -3692,6 +3695,7 @@
   access: open
   tags: [code-as-policy, rl, agentic-loop, manipulation]
   added: 2026-11-03
+  updated: 2026-12-07
 
 - id: rea-runtime
   name: REA
@@ -4931,8 +4935,8 @@
   added: 2026-12-02
 
 - id: robot-harness-rsi-limits
-  name: How Far Can a Robot Agent Improve Its Own Harness?
-  title: How Far Can a Robot Agent Recursively Improve Its Own Harness?
+  name: Grounded RSI of Robot Agents
+  title: Grounded Recursive Self-Improvement of Robot Agents
   date: 2026-11
   summary: >-
     Grades harness-only self-improvement on a six-level scale: a proposer edits rules and
@@ -4944,6 +4948,7 @@
   access: closed
   tags: [self-improving, safety, agentic-loop]
   added: 2026-12-02
+  updated: 2026-12-07
 
 - id: hardware-rsi
   name: HardwareRSI

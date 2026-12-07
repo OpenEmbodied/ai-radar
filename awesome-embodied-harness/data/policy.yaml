@@ -1372,11 +1372,11 @@
   links:
     paper: https://arxiv.org/abs/2409.20537
     code: https://github.com/liruiw/HPT
-    project: https://liruiw.github.io/hpt/
     weights: https://huggingface.co/liruiw/hpt-base
   access: open
   tags: [cross-embodiment, manipulation]
   added: 2026-09-29
+  updated: 2026-12-07
 
 - id: crossformer
   name: CrossFormer
@@ -1871,7 +1871,7 @@
 
 - id: asynchronous-robot-policies
   name: Asynchronous Robot Policies (ARP)
-  title: Asynchronous Robot Policies
+  title: Asynchronous Reasoning and Control for Efficient Robot Manipulation
   aliases: [ARP]
   date: 2026-11
   summary: >-
@@ -1885,6 +1885,7 @@
   tags: [dual-system, memory, vla, manipulation]
   note: Promoted from the queue.
   added: 2026-11-08
+  updated: 2026-12-07
 
 - id: phil
   name: PHIL

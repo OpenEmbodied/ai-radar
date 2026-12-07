@@ -82,9 +82,7 @@
 
 - id: physical-prompt-injection
   name: Physical Prompt Injection Study
-  title: >-
-    Hijacking Robots with a Piece of Paper: A Systematic Study of Physical Prompt Injection
-    in VLM-Controlled Robots
+  title: Physical Prompt Injection against VLM Planners for Robotic Manipulation
   date: 2026-08
   org: Singapore University of Technology and Design
   summary: >-
@@ -97,6 +95,7 @@
   tags: [security, manipulation]
   note: First-party attack success of 27.0%, 29.4% and 5.0% for the three models.
   added: 2026-09-29
+  updated: 2026-12-07
 
 - id: multi-robot-comm-attacks
   name: Multi-Robot Communication Attacks

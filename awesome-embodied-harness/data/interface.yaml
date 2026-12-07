@@ -286,9 +286,7 @@
 
 - id: droneserver
   name: DroneServer
-  title: >-
-    An LLM-Agnostic, MAVLink-Based Drone Command and Control Interface and Agentic Harness
-    Using the Model Context Protocol
+  title: Agentic Harness for Drone Command and Control
   date: 2026-01
   summary: >-
     MCP server exposing 98 MAVLink/MAVSDK tools (commands, telemetry, missions) for
@@ -303,6 +301,7 @@
     First-party evaluation over 1,000+ simulated flights (11 models) and three real
     quadcopters.
   added: 2026-09-29
+  updated: 2026-12-07
 
 - id: roboneuron
   name: RoboNeuron
