@@ -4042,3 +4042,20 @@
   tags: [benchmark, spatial-reasoning, agentic-loop]
   note: Promoted from the queue.
   added: 2026-12-06
+
+- id: thinking-faster
+  name: Thinking Faster
+  title: 'Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics'
+  date: 2026-12
+  summary: >-
+    Separates speed from grounding for LLM motor control on a simulated G1 humanoid riding a
+    bicycle: frontier models finish some rides only with the clock frozen and none in real
+    time, while model-written practiced controllers beat PPO on held-out rides with under a
+    thousandth of its experience (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06920
+    code: https://github.com/By-Crux/thinking-faster
+    project: https://by-crux.github.io/thinking-faster/
+  access: open
+  tags: [code-as-policy, humanoid, rl]
+  added: 2026-12-08

@@ -5214,3 +5214,84 @@
   tags: [navigation, skill-library, agentic-loop]
   note: Promoted from the queue.
   added: 2026-12-06
+
+- id: bennufork
+  name: BennuFork
+  title: 'BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies'
+  date: 2026-12
+  summary: >-
+    Spends compute at development time: coding agents write robot controllers, and stalled
+    tasks fork parallel sessions grafted back only after a pre-registered gate; the frozen
+    code calls no model at inference and scores 86.4 on RoboDojo (81.0% success) versus 74.2
+    for the best official entry (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.07080
+    code: https://github.com/Embodion/BennuFork
+    project: https://embodion.github.io/BennuFork/
+  access: open
+  tags: [code-as-policy, self-improving, manipulation]
+  added: 2026-12-08
+
+- id: cleo
+  name: Cléo
+  title: 'Cléo: From Robot-Use To Robot-Dev Agents'
+  date: 2026-12
+  summary: >-
+    Introduces robot-dev agents that do full-stack robot development with no task-specific
+    human demos: the agent builds the environment, generates data, trains a policy and
+    iterates until it deploys, so reasoning happens during development while the robot runs
+    a fast reactive policy across precision and multi-arm tasks.
+  links:
+    paper: https://arxiv.org/abs/2612.07934
+  access: closed
+  tags: [self-improving, data-generation, sim2real]
+  added: 2026-12-08
+
+- id: genie-master-harness
+  name: Genie Master-Harness
+  title: >-
+    Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work
+  date: 2026-12
+  summary: >-
+    Continual multi-robot harness whose Embodied Execution Protocol carries capability
+    calls, policy guidance, physical feedback and task continuity, with reflection and
+    memory for recovery; 78.67% macro success on six real tasks versus 38.83% for a VLM
+    dual-system baseline, and 61.90 on RoboDojo (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06958
+  access: closed
+  tags: [multi-robot, protocol, memory, failure-recovery]
+  added: 2026-12-08
+
+- id: agenthoi
+  name: AgentHOI
+  title: 'AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction'
+  date: 2026-12
+  summary: >-
+    Pairs a promptable interaction behavior foundation model with an agent that writes
+    state-feedback programs, refines them from trials and stores passing ones in a
+    persistent skill library; 79.0% held-out success on four tasks without predefined skills
+    versus 69.9% for staged reward programs (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.07435
+    project: https://agenthoi.github.io/
+  access: closed
+  tags: [humanoid, skill-library, agentic-loop]
+  added: 2026-12-08
+
+- id: pat
+  name: PAT
+  title: 'PAT: A Local Physical Agent That Teaches Its Own VLA'
+  date: 2026-12
+  summary: >-
+    Hierarchical agent that trains its VLA inside the hierarchy: executor self-bootstrapping
+    teaches the VLA to follow the orchestrator's subgoals, and a distilled local VLM
+    replaces the cloud orchestrator; beats the VLA alone by up to 21.5 points across eight
+    benchmarks in three simulators (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.04896
+    project: https://lukelin-web.github.io/pat-website/
+  access: closed
+  tags: [dual-system, self-improving, on-device]
+  note: Promoted from the queue.
+  added: 2026-12-08

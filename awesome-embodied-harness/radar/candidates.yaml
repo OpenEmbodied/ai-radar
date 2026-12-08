@@ -12,36 +12,12 @@
     News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
     full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
 
-- name: Noise-Space Safety Corrector
-  url: https://arxiv.org/abs/2612.03665
-  title: 'Noise-Space Safety Corrector for Vision-Language-Action Models'
-  first_seen: 2026-12-04
-  last_checked: 2026-12-04
-  suggested_category: safety
-  reason: Verified; over the daily cap on 2026-12-04.
-
-- name: USDCraft v2
-  url: https://arxiv.org/abs/2612.03411
-  title: 'USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation'
-  first_seen: 2026-12-04
-  last_checked: 2026-12-04
-  suggested_category: sim
-  reason: Verified; over the daily cap on 2026-12-04.
-
 - name: RoboIntervene
   url: https://arxiv.org/abs/2612.05133
   title: 'RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution'
   first_seen: 2026-12-05
   last_checked: 2026-12-05
   suggested_category: data
-  reason: Verified; over the daily cap on 2026-12-05.
-
-- name: PAT
-  url: https://arxiv.org/abs/2612.04896
-  title: 'PAT: A Local Physical Agent That Teaches Its Own VLA'
-  first_seen: 2026-12-05
-  last_checked: 2026-12-05
-  suggested_category: harness
   reason: Verified; over the daily cap on 2026-12-05.
 
 - name: Pass-Critic
@@ -75,3 +51,35 @@
   last_checked: 2026-12-05
   suggested_category: policy
   reason: Verified; over the daily cap on 2026-12-05.
+
+- name: Context-Aware Failure Recovery
+  url: https://arxiv.org/abs/2612.06597
+  title: 'Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution'
+  first_seen: 2026-12-08
+  last_checked: 2026-12-08
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-08.
+
+- name: TRACE (VLA failure detection)
+  url: https://arxiv.org/abs/2612.06941
+  title: 'TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection'
+  first_seen: 2026-12-08
+  last_checked: 2026-12-08
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-08.
+
+- name: DejaVenu
+  url: https://arxiv.org/abs/2612.06469
+  title: 'DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments'
+  first_seen: 2026-12-08
+  last_checked: 2026-12-08
+  suggested_category: memory
+  reason: Verified; over the daily cap on 2026-12-08.
+
+- name: Psi-0.1
+  url: https://arxiv.org/abs/2612.06431
+  title: '$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation'
+  first_seen: 2026-12-08
+  last_checked: 2026-12-08
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-08.

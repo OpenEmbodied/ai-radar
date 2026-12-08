@@ -1658,3 +1658,18 @@
   tags: [agentic-loop, success-detection, long-horizon]
   note: Promoted from the queue.
   added: 2026-12-06
+
+- id: rsi-embodied-agents-survey
+  name: RSI in Embodied Agents
+  title: 'Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show'
+  date: 2026-12
+  summary: >-
+    Survey of recursive self-improvement across robot policies, skill libraries, reward and
+    curriculum design, agent-written training code and hardware redesign, tracing each gain
+    to what changed; finds strong physical evidence of improvement but little controlled
+    evidence that revised procedures learn better.
+  links:
+    paper: https://arxiv.org/abs/2612.06775
+  access: closed
+  tags: [self-improving, skill-library]
+  added: 2026-12-08

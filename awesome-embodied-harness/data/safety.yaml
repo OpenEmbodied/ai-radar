@@ -1486,3 +1486,50 @@
   access: closed
   tags: [security, multi-robot, vla]
   added: 2026-12-04
+
+- id: wmpsf
+  name: WMPSF
+  title: World Model Predictive Safety Filtering
+  date: 2026-12
+  summary: >-
+    Model predictive safety filter whose simulator is a generative world model: it imagines
+    a candidate action plus fallback behaviors and intervenes when rollouts predict failure,
+    giving inspectable explanations; on a 7-DoF arm it halves the hardware failure rate and
+    beats value-based safety filters (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06735
+  access: closed
+  tags: [safety, world-model, manipulation]
+  added: 2026-12-08
+
+- id: routetrap
+  name: RouteTrap
+  title: 'From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies'
+  date: 2026-12
+  summary: >-
+    Routing-aware visual backdoor for mixture-of-experts VLAs that activates designated
+    experts under a trigger while preserving clean routing; on HiMoE-VLA across 40 LIBERO
+    tasks, clean success stays at 92.5-98.8% while success under the trigger falls to 0-0.2%
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.07000
+  access: closed
+  tags: [security, vla]
+  added: 2026-12-08
+
+- id: noise-space-safety-corrector
+  name: Noise-Space Safety Corrector
+  title: Noise-Space Safety Corrector for Vision-Language-Action Models
+  aliases: [NSC]
+  date: 2026-12
+  summary: >-
+    Test-time safety filter that corrects the sampling noise of a pretrained flow or
+    diffusion VLA, using a control barrier function in noise space solved as an iterated
+    closed-form QP, so action chunks satisfy constraints while staying close to learned
+    behavior; outperforms action-space filters in sim and real tasks.
+  links:
+    paper: https://arxiv.org/abs/2612.03665
+  access: closed
+  tags: [safety, vla]
+  note: Promoted from the queue.
+  added: 2026-12-08

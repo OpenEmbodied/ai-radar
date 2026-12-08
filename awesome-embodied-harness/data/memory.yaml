@@ -1585,3 +1585,20 @@
   access: closed
   tags: [memory, vla, planning]
   added: 2026-12-05
+
+- id: drillmem
+  name: DrillMem
+  title: >-
+    DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic
+    Manipulation
+  date: 2026-12
+  summary: >-
+    Keeps interaction history as event summaries, object and action records and full videos;
+    a lightweight Memory Driller retrieves finer evidence only when needed and hands one
+    packet to the VLM planner directing a frozen VLA, gaining 5.4-11.6 points on
+    RoboMemArena while cutting planning latency 41-60% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06747
+  access: closed
+  tags: [memory, long-horizon, vla]
+  added: 2026-12-08

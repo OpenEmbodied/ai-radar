@@ -3,12 +3,13 @@
 # Simulators & Environments
 
 > Physics simulators, rendering stacks and environment platforms for building and testing harnesses.  
-> Layer: L6 · 66 entries · [overview](../README.md#sim) · [survey](../SURVEY.md)
+> Layer: L6 · 67 entries · [overview](../README.md#sim) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- 🟢 [**USDCraft v2**](https://arxiv.org/abs/2612.03411 "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation") · 2026-12 — A coding agent writes part programs typing each part as rigid body, rod, shell or volume, and a self-improving loop keeps every simulation fix in the harness (stability rules, static validation, in-sim tests) so later objects benefit; NVIDIA adds the DailyAct benchmark and real-robot transfer on deformables. _Note: Promoted from the queue._ [code](https://github.com/NVlabs/USDCraft) · [project](https://nvlabs.github.io/USDCraft/v2/)
 - ⚪ [**γ-Scape**](https://arxiv.org/abs/2611.27306 "$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence") · 2026-11 — Agent-centric simulation and benchmark platform for mobile manipulation in which agents compose motion tools and learned skills in a persistent world, with BenchForge task grounding, an agentic demonstration-collection harness and trace-informed program revision.
 - 🟢 [**SciGenesis**](https://arxiv.org/abs/2611.36784 "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence") · 2026-11 — Library of 500 executable scientific instrument assets across five disciplines, with live state-driven displays and mechanisms modeled from manuals, plus SciGenesis-Bench for LLMs, VLAs and world-action models; leading LLMs read displays well but fail to ground controls and complete closed-loop procedures safely. _Note: Promoted from the queue._ [project](https://rui-li023.github.io/scigenesis-site)
 - 🟢 [**RoboUniverse-10K**](https://arxiv.org/abs/2611.31002 "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments") · 2026-11 — 10,807 resettable, verifiable physics environments built from real-world videos by an automated real-to-sim pipeline, each in a Harbor-compatible harness that hides grading logic, plus RoboUniverse-35B-A3B, which lifts zero-shot success on RoboUniverse-Verified from 0.8% to 21.2% (first-party). [code](https://github.com/Einsia/RoboUniverse-10K) · [project](https://lab.einsia.ai/robo-universe/) · [weights](https://huggingface.co/Einsia/RoboUniverse-35B-A3B)

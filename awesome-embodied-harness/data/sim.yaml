@@ -1184,3 +1184,23 @@
   tags: [benchmark, long-horizon, manipulation]
   note: Promoted from the queue.
   added: 2026-12-06
+
+- id: usdcraft-v2
+  name: USDCraft v2
+  title: >-
+    USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for
+    Simulation
+  date: 2026-12
+  summary: >-
+    A coding agent writes part programs typing each part as rigid body, rod, shell or
+    volume, and a self-improving loop keeps every simulation fix in the harness (stability
+    rules, static validation, in-sim tests) so later objects benefit; NVIDIA adds the
+    DailyAct benchmark and real-robot transfer on deformables.
+  links:
+    paper: https://arxiv.org/abs/2612.03411
+    code: https://github.com/NVlabs/USDCraft
+    project: https://nvlabs.github.io/USDCraft/v2/
+  access: open
+  tags: [self-improving, data-generation, sim2real]
+  note: Promoted from the queue.
+  added: 2026-12-08

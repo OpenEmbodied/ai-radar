@@ -3,13 +3,14 @@
 # Benchmarks & Evaluation
 
 > Benchmarks, evaluation suites and leaderboards for embodied agents, reasoning models and VLAs.  
-> Layer: L6 · 227 entries · [overview](../README.md#benchmark) · [survey](../SURVEY.md)
+> Layer: L6 · 228 entries · [overview](../README.md#benchmark) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
 - ⚪ [**What Does the Success Rate Hide?**](https://arxiv.org/abs/2612.02930 "What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment") · 2026-12 — Re-runs a published code-as-policy benchmark with 21 open-weight models (0.6B-32B), finding larger models fail mostly silently, 17 pipeline bugs produced plausible scores instead of errors, and success falls from 26.5% with a privileged API to 2.8% with sensor-only inputs (first-party). [project](https://forall-labs.github.io/OpenCaP/)
+- 🟢 [**Thinking Faster**](https://arxiv.org/abs/2612.06920 "Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics") · 2026-12 — Separates speed from grounding for LLM motor control on a simulated G1 humanoid riding a bicycle: frontier models finish some rides only with the clock frozen and none in real time, while model-written practiced controllers beat PPO on held-out rides with under a thousandth of its experience (first-party). [code](https://github.com/By-Crux/thinking-faster) · [project](https://by-crux.github.io/thinking-faster/)
 - ⚪ [**SAGE-LabBench**](https://arxiv.org/abs/2612.01851 "SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows") · 2026-12 — Real-robot wet-lab benchmark of ten tasks on Flexiv and Franka arms with 2,000 demonstrations and the RoboBridge infrastructure for VLAs and world-action models; InternVLA-A1.5 and pi0.5 reach about 68% overall, but the best long-horizon average is 56.3% and the evaluated WAM falls to 18.1% (first-party). _Note: Promoted from the queue._
 - ⚪ [**RoboSimReady**](https://arxiv.org/abs/2612.00957 "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?") · 2026-12 — Benchmark of simulation-ready real-to-sim across three tracks in two engines, checking whether coding agents turn real observations into physically valid environments robots can act in; the best of six coding agents scores 43 of 100, and robots can rarely operate the rooms agents build (first-party). [project](https://robosimready.github.io)
 - 🟢 [**RoboEscape**](https://arxiv.org/abs/2612.02012 "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents") · 2026-12 — Generates verifiable escape rooms in Isaac Sim from reusable mechanisms, in which robot-use agents must explore, combine clues, operate mechanisms and avoid irreversible mistakes; across 11 models the best escape rate is 60% on single-room levels and 18.8% on multi-room levels (first-party). [code](https://github.com/FudanCVL/RoboEscape) · [project](https://fudancvl.github.io/robotics/roboescape/) · [data](https://huggingface.co/FudanCVL/roboescape)
