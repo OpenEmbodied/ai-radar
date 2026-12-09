@@ -83,3 +83,51 @@
   last_checked: 2026-12-08
   suggested_category: policy
   reason: Verified; over the daily cap on 2026-12-08.
+
+- name: TutelaBench
+  url: https://arxiv.org/abs/2612.10698
+  title: 'TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans'
+  first_seen: 2026-12-09
+  last_checked: 2026-12-09
+  suggested_category: safety
+  reason: Verified; over the daily cap on 2026-12-09.
+
+- name: Rephrasing failures (A Rose by Any Other Name)
+  url: https://arxiv.org/abs/2612.08045
+  title: 'A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI'
+  first_seen: 2026-12-09
+  last_checked: 2026-12-09
+  suggested_category: safety
+  reason: Verified; over the daily cap on 2026-12-09.
+
+- name: LAGEN
+  url: https://arxiv.org/abs/2612.08038
+  title: 'LAGEN: Are Vision-Language Agents Latency Aware?'
+  first_seen: 2026-12-09
+  last_checked: 2026-12-09
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-09.
+
+- name: Social Harness
+  url: https://arxiv.org/abs/2612.08766
+  title: 'Social Harness: Continual Self-Improvement for Robot Social Intelligence'
+  first_seen: 2026-12-09
+  last_checked: 2026-12-09
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-09.
+
+- name: AgentDexSpan
+  url: https://arxiv.org/abs/2612.10606
+  title: 'AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases'
+  first_seen: 2026-12-09
+  last_checked: 2026-12-09
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-09.
+
+- name: Humanoid World
+  url: https://arxiv.org/abs/2612.11498
+  title: 'Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World'
+  first_seen: 2026-12-09
+  last_checked: 2026-12-09
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-09.

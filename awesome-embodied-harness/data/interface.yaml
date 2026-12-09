@@ -909,3 +909,18 @@
   access: open
   tags: [code-as-policy, tool-use, manipulation]
   added: 2026-12-05
+
+- id: toast
+  name: ToaSt
+  title: 'ToaSt: Touch as a State for Agentic Robot Manipulation'
+  date: 2026-12
+  summary: >-
+    A trained tactile interpreter turns each tactile image into a compact physical state
+    that a VLM reads as text and its code can branch on; code-as-policy agents rise from
+    73.6-78.9% to 85.3-96.7% success on 16 visuotactile tasks at lower cost, and react in
+    closed loop on running tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.10533
+  access: closed
+  tags: [tool-use, code-as-policy, manipulation]
+  added: 2026-12-09

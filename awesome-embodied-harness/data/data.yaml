@@ -1943,3 +1943,19 @@
   tags: [data-generation, sim2real, manipulation]
   note: Promoted from the queue.
   added: 2026-12-06
+
+- id: code-as-dagger
+  name: Code as DAgger
+  title: 'Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding'
+  date: 2026-12
+  summary: >-
+    A generalist agent analyzes rollouts and writes one program per task that perturbs the
+    robot into likely failure states and executes recoveries, collecting recovery data with
+    no further agent calls; on six RoboDojo tasks pi0.5 success rises from 25.7% to 59.3%
+    and recovery from 23.3% to 52.0% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.10332
+    project: https://shunkaizhou.github.io/code-as-dagger/
+  access: closed
+  tags: [failure-recovery, data-generation, code-as-policy]
+  added: 2026-12-09

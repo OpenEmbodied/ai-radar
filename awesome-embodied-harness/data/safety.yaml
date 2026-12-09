@@ -1533,3 +1533,51 @@
   tags: [safety, vla]
   note: Promoted from the queue.
   added: 2026-12-08
+
+- id: physicalharm
+  name: PhysicalHarm
+  title: 'PhysicalHarm: Safety Testing of Foundation Models for Robotics'
+  date: 2026-12
+  summary: >-
+    Open red-teaming benchmark of about 100 harmful tasks on four simulated robots for LLM
+    coding agents, VLAs and world-action models; LLMs attempt harm in 59.0% of runs, a brief
+    harm-check reminder cuts that to 12.6% ('lazy safety'), hidden goals raise it to 85.6%,
+    and VLAs act on nearly all (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.10080
+    code: https://github.com/Rookie143/physicalharm
+    project: https://physicalharm.pages.dev/
+  access: open
+  tags: [safety, security, benchmark, leaderboard]
+  added: 2026-12-09
+
+- id: shard-jailbreak
+  name: SHARD
+  title: Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks
+  date: 2026-12
+  summary: >-
+    Decomposition attack on code-as-policy agents: a harmful goal is split into individually
+    benign subtasks, each with a found jailbreak; in LIBERO, on a physical arm and on a real
+    Spot it elicits harmful behaviors at 89-100% versus 20% for prior jailbreaks, and a
+    safety constitution helps little (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.08233
+    project: https://shard-jailbreak.github.io/
+  access: closed
+  tags: [security, code-as-policy, safety]
+  added: 2026-12-09
+
+- id: detox
+  name: DETOX
+  title: 'DETOX: Runtime Defense for Vision-Language-Action Models under Attack'
+  date: 2026-12
+  summary: >-
+    Runtime defense that reads only robot telemetry, which an attacker can change only by
+    moving the robot, scores each step against clean steps in the same physical context and
+    holds the robot on alarm; under backdoor and instruction attacks it alarms before 99% of
+    harms and prevents 93% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.08621
+  access: closed
+  tags: [security, safety, vla]
+  added: 2026-12-09

@@ -4059,3 +4059,37 @@
   access: open
   tags: [code-as-policy, humanoid, rl]
   added: 2026-12-08
+
+- id: e2rua
+  name: e2RUA
+  title: 'e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    24 bimanual tasks that interleave visual questions with online execution to profile
+    perception, planning, state tracking and action; VLMs understand far more than they
+    execute, and an agentic evaluator that revises the execution harness raises task
+    progress by 13.8-18.9 points over five rounds (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.10501
+    code: https://github.com/roboquiz/roboquiz
+    project: https://bbbbhua1.github.io/e2RUA-page/
+  access: open
+  tags: [benchmark, agentic-loop, self-improving]
+  added: 2026-12-09
+
+- id: robodeliberator
+  name: RoboDeliberator
+  title: >-
+    RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied
+    Tasks
+  date: 2026-12
+  summary: >-
+    240 humanoid tasks in BEHAVIOR-based simulation testing active information gathering,
+    memory, physical reasoning and verification separately and in coordination; the best of
+    24 agent configurations matches humans on single-capability tasks but reaches 60.0%
+    versus 93.3% on coordinated ones (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.10561
+  access: closed
+  tags: [benchmark, humanoid, memory, success-detection]
+  added: 2026-12-09

@@ -3,12 +3,13 @@
 # Action Interfaces, Skills & Tool Protocols
 
 > How robot capabilities are exposed to models: skills as tools, code-as-action APIs, MCP servers, semantic action spaces, keypoint and affordance constraints.  
-> Layer: L2 · 49 entries · [overview](../README.md#interface) · [survey](../SURVEY.md)
+> Layer: L2 · 50 entries · [overview](../README.md#interface) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**ToaSt**](https://arxiv.org/abs/2612.10533 "ToaSt: Touch as a State for Agentic Robot Manipulation") · 2026-12 — A trained tactile interpreter turns each tactile image into a compact physical state that a VLM reads as text and its code can branch on; code-as-policy agents rise from 73.6-78.9% to 85.3-96.7% success on 16 visuotactile tasks at lower cost, and react in closed loop on running tasks (first-party).
 - 🟢 [**ManipISA**](https://arxiv.org/abs/2612.05002 "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents") · 2026-12 — Instruction-set-style action layer between an LLM and robot execution: the LLM plans and sets targets while the execution layer computes motions, monitors and verifies attainment; with DeepSeek Flash it scores 39.18 on RoboDojo (32.65% success) at $0.46 of tokens per success, and 61.31 with GPT-6 Astra (first-party). [code](https://github.com/Harbara-Ai/ManipISA)
 - 🟢 [**Natural-Language to Nav2**](https://arxiv.org/abs/2610.32633 "Natural-Language to Nav2: Operational Policies for Costmap-Based Navigation") · 2026-10 — A local LLM turns operator instructions into JSON policies (destinations, spatial, temporal and event constraints) that pass deterministic acceptance checks and are projected into ROS 2 Nav2 costmaps without changing its planner or controller. [code](https://github.com/a56239637-dot/Natural-Language-to-Nav2-Operational-Policies-for-Costmap-Based-Navigation) · [project](https://a56239637-dot.github.io/Natural-Language-to-Nav2-Project-Page/)
 - ⚪ [**Multi-Tool Selection for Robotic Systems**](https://arxiv.org/abs/2610.31013 "Multi-Tool Selection for Robotic Systems: Comparing Semantic Retrieval and LLM") · 2026-10 — Frames robot tool routing as choosing the smallest complete set of executable capabilities for a natural-language request and compares three retrieval methods with a 120B LLM on 164 annotated prompts, finding a quality-latency trade-off. _Note: Promoted from the queue._

@@ -5295,3 +5295,86 @@
   tags: [dual-system, self-improving, on-device]
   note: Promoted from the queue.
   added: 2026-12-08
+
+- id: ruacc-3d
+  name: RUAcc-3D
+  title: 'RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design'
+  date: 2026-12
+  summary: >-
+    Co-designs a 3D-stacked decode accelerator with a stateless tool layer that computes
+    geometry, refuses unsafe or unreachable actions and stabilizes motion; the tools lift
+    RoboDojo success from 11.1% to 29.4% with an open-weight model, and simulated time per
+    success falls from about 160 to under 3 minutes (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.11103
+  access: closed
+  tags: [tool-use, on-device, safety, agentic-loop]
+  added: 2026-12-09
+
+- id: r2si
+  name: R2SI
+  title: 'R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents'
+  aliases: [Recursive Robot Self-Improvement]
+  date: 2026-12
+  summary: >-
+    A Recursion Agent reviews completed episodes and edits the shared instructions, Python
+    tools and execution settings of a robot agent with frozen models, comparing versions on
+    development tasks; RoboDojo score rises from 56.69 to 70.85 (63.13% success), and 60.00%
+    on held-out tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.11024
+  access: closed
+  tags: [self-improving, skill-library, tool-use]
+  added: 2026-12-09
+
+- id: cario
+  name: CARIO
+  title: 'CARIO: Coding Agents for Long-Horizon Mobile Manipulation'
+  date: 2026-12
+  summary: >-
+    Simple agent, strong tools: a general coding agent is the closed-loop policy for mobile
+    manipulation, with robot support in tools for observation, geometry queries, motion and
+    feedback; 0.681 mean progress on 50 BEHAVIOR episodes versus 0.520 with hand-written
+    procedures, plus real dual-arm delivery (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.10357
+    project: https://www.dstarai.com/cario/
+  access: closed
+  tags: [code-as-policy, mobile-manipulation, tool-use, long-horizon]
+  added: 2026-12-09
+
+- id: loopvln
+  name: LoopVLN
+  title: >-
+    LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic
+    Vision-and-Language Navigation
+  date: 2026-12
+  summary: >-
+    Dual-brain VLN harness: an outer reasoning loop delegates local subgoals to an inner VLA
+    loop and receives execution reports for replanning; 77.7% on OpenNav-100 with 69% fewer
+    VLM calls and 8.9x shorter episodes, 74.3% on R2R-CE, and 30/30 real trials on a Unitree
+    G1 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.08956
+    project: https://yangning-k.github.io/LoopVLN/
+  access: closed
+  tags: [navigation, dual-system, vla, humanoid]
+  added: 2026-12-09
+
+- id: steeringrsi
+  name: SteeringRSI
+  title: >-
+    SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot
+    Policies
+  date: 2026-12
+  summary: >-
+    Agentic system that steers a frozen generalist policy at inference through action
+    evolution, refines its steering strategy from execution feedback and distills the result
+    into reusable steering skills, so later deployments start from inherited skills;
+    evaluated on LIBERO-Pro, RoboDojo and two physical robots.
+  links:
+    paper: https://arxiv.org/abs/2612.08756
+    project: https://rip4kobe.github.io/SteeringRSI/
+  access: closed
+  tags: [self-improving, skill-library, vla]
+  added: 2026-12-09

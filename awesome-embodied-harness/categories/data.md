@@ -3,12 +3,13 @@
 # Data, Teleoperation & Training Infrastructure
 
 > Datasets, data-collection and teleoperation systems, and training frameworks.  
-> Layer: L6 · 113 entries · [overview](../README.md#data) · [survey](../SURVEY.md)
+> Layer: L6 · 114 entries · [overview](../README.md#data) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**Code as DAgger**](https://arxiv.org/abs/2612.10332 "Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding") · 2026-12 — A generalist agent analyzes rollouts and writes one program per task that perturbs the robot into likely failure states and executes recoveries, collecting recovery data with no further agent calls; on six RoboDojo tasks pi0.5 success rises from 25.7% to 59.3% and recovery from 23.3% to 52.0% (first-party). [project](https://shunkaizhou.github.io/code-as-dagger/)
 - ⚪ [**Agentic Data Curation**](https://arxiv.org/abs/2612.06252 "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates") · 2026-12 — Coding agents iteratively write demonstration-generating code, train policies, analyze failures and fix data flaws such as long pauses and ambiguous strategies; across 25 tasks on nine benchmarks, single-task success rises from 34.5% with published data and recipes to 98.0%, from BC-RNN to pi0.5 (first-party).
 - ⚪ [**ToolDex**](https://arxiv.org/abs/2611.09036 "ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use") · 2026-11 — Large egocentric-exocentric dataset of humans selecting, adapting and repurposing objects as tools, recorded with eight external cameras and annotated for hands, tools and targets, with benchmarks for tool-use reasoning, 3D/4D reconstruction and policy learning. _Note: Promoted from the queue._ [project](https://tooluse-dataset.github.io/)
 - 🟢 [**SimScale**](https://arxiv.org/abs/2611.41502 "SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning") · 2026-11 — Agentic pipeline that distills internet images into reviewed category-level procedural asset generators and scales one human demonstration into thousands of trajectories; zero-shot sim-to-real policies beat the strongest baseline by about 30% over 5,000+ real trials and exceed 96% on three tasks (first-party). _Note: Promoted from the queue._ [code](https://github.com/ARISE-Initiative/simscale) · [project](https://simscale-agentic.github.io/)
