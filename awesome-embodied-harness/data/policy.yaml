@@ -2143,3 +2143,23 @@
   tags: [rl, vla, manipulation]
   note: Promoted from the queue.
   added: 2026-12-06
+
+- id: loopengine
+  name: LoopEngine
+  title: >-
+    LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment
+    Rollouts
+  date: 2026-12
+  summary: >-
+    Recursive post-training that improves a deployed generalist policy from its own
+    successful and failed rollouts using only binary results, imitating successes and
+    learning from failures by comparing results within a group and against the previous
+    round; gains in simulation and real single- and multi-task settings.
+  links:
+    paper: https://arxiv.org/abs/2612.06147
+    code: https://github.com/BofangJia/LoopEngine
+    project: https://bofangjia.github.io/LoopEngine/
+  access: open
+  tags: [self-improving, rl, manipulation]
+  note: Promoted from the queue.
+  added: 2026-12-10

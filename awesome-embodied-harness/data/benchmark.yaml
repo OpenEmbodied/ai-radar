@@ -4093,3 +4093,20 @@
   access: closed
   tags: [benchmark, humanoid, memory, success-detection]
   added: 2026-12-09
+
+- id: humanoiddojo
+  name: HumanoidDojo
+  title: >-
+    HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body
+    Coordination and Long-Horizon Tasks
+  date: 2026-12
+  summary: >-
+    Humanoid loco-manipulation benchmark built from practical workflows: 40 long-horizon
+    whole-body tasks in four simulated environments, plus dexterous (20-DoF hand), tactile
+    and real-world tracks, with stage-wise progress scoring and baselines for VLA,
+    world-action and agentic policies.
+  links:
+    paper: https://arxiv.org/abs/2612.11989
+  access: closed
+  tags: [benchmark, humanoid, long-horizon, dexterous]
+  added: 2026-12-10

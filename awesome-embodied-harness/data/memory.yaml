@@ -1602,3 +1602,38 @@
   access: closed
   tags: [memory, long-horizon, vla]
   added: 2026-12-08
+
+- id: graphgit
+  name: GraphGit
+  title: >-
+    GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World
+    Modeling
+  date: 2026-12
+  summary: >-
+    Remembers the scene as a versioned scene graph where each change is a typed commit
+    naming its cause; a world model predicts the next required change as a subgoal for a
+    VLA, and completion is checked against later observations, beating a memoryless pi0.5 on
+    RoboMME memory tasks and a real arm (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.13192
+  access: closed
+  tags: [memory, scene-graph, success-detection]
+  added: 2026-12-10
+
+- id: s2mem
+  name: S2Mem
+  title: >-
+    S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models
+  date: 2026-12
+  summary: >-
+    Memory framework for VLAs combining multi-scale event memory with a keyframe bank,
+    representation-preserving adaptation and masked past-event reconstruction; 96.3% on
+    RoboTwin-MeM (21.1 points above EventVLA), 85.3% on RMBench and 80.9% across seven real
+    bimanual settings (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06133
+    project: https://jiahangbai.github.io/S2Mem/
+  access: closed
+  tags: [memory, vla, long-horizon]
+  note: Promoted from the queue.
+  added: 2026-12-10

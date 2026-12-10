@@ -3,12 +3,13 @@
 # VLA Models & Skill Policies
 
 > "System 1" vision-language-action models and skill policies a harness calls, including hierarchical and dual-system designs.  
-> Layer: L1 · 118 entries · [overview](../README.md#policy) · [survey](../SURVEY.md)
+> Layer: L1 · 119 entries · [overview](../README.md#policy) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- 🟢 [**LoopEngine**](https://arxiv.org/abs/2612.06147 "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts") · 2026-12 — Recursive post-training that improves a deployed generalist policy from its own successful and failed rollouts using only binary results, imitating successes and learning from failures by comparing results within a group and against the previous round; gains in simulation and real single- and multi-task settings. _Note: Promoted from the queue._ [code](https://github.com/BofangJia/LoopEngine) · [project](https://bofangjia.github.io/LoopEngine/)
 - ⚪ [**VICTR**](https://arxiv.org/abs/2611.08698 "VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models") · 2026-11 — In-context VLA adaptation that retrieves demonstration chunks by estimated task progress from an in-context value function rather than visual similarity, feeding them to a post-trained pi0.5; raises unseen real-world success from 6.2% to 23.8% (first-party). _Note: Promoted from the queue._ [project](https://ai4ce.github.io/VICTR/)
 - ⚪ [**ScaleVLA**](https://arxiv.org/abs/2611.21607 "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters") · 2026-11 — Connects a 552B DeepSeek-V4.1-Flash backbone to a trainable action DiT and compares backbones from 2B to 552B under one recipe: 10 demonstrations beat a 2B model trained on 50, LIBERO-PRO reaches 45.1% versus at most 31.3%, at 216 ms median latency per chunk (first-party). [project](https://galaxygeneralrobotics.github.io/scalevla/)
 - ⚪ [**RL for VLAs, Single Layer**](https://arxiv.org/abs/2611.37735 "Reinforcement Learning for VLAs Requires Updating Only a Single Layer") · 2026-11 — Layer-wise study of online RL for VLAs: updating a single action-expert layer of pi0.5 matches full transformer-block fine-tuning on five LIBERO tasks, with similar trends on MolmoAct2 and GR00T-N1.6, and reaches 30/30 successes on each of three real precision tasks (first-party). _Note: Promoted from the queue._

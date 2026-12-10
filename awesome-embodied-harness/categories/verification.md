@@ -3,13 +3,14 @@
 # Verification, Failure Detection & Recovery
 
 > "Exit codes" for robots: success detection, failure reasoning, self-reflection, recovery and knowing when to ask for help.  
-> Layer: L5 · 89 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
+> Layer: L5 · 90 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
 - ⚪ [**SimWorld as Policy**](https://arxiv.org/abs/2612.04911 "SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation") · 2026-12 — Reconstructs an interactive scene from RGB-D, evaluates bounded perturbations of a frozen policy's proposal in parallel, executes a short prefix and realigns; MXI SimWorld v0 Preview ranks first on the RoboColiseum leaderboard (93.45) and succeeds in 744 of 750 RoboTwin cases (first-party).
+- ⚪ [**Rehearse, Then Act**](https://arxiv.org/abs/2612.12095 "Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin") · 2026-12 — Plays a VLM-written robot program forward in a digital twin before execution, checking reachability, space and deadlines step by step and searching alternatives in parallel twins when refused; success rises from 13.3% to 93.3% on a spatial task, with 98.3% joint task-and-safety success on SafeLIBERO (first-party).
 - 🟢 [**Evidence-Grounded Trajectory Diagnosis**](https://arxiv.org/abs/2612.05648 "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement") · 2026-12 — Four-stage workflow that narrates a failed run, aligns physical events with planner decisions, tests causes against observable facts and verifies the report, for harness self-improvement; on 193 RoboCasa365 failures it covers 94.52% of main events, 22 points above a REFLECT-style baseline (first-party). [code](https://github.com/hesd10/trajectory-diagnosis)
 - 🟢 [**WeightSmith**](https://arxiv.org/abs/2611.11894 "Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading") · 2026-11 — Closed-form instruction distillation copies the per-layer effect of an explicit rewording into a VLA's language-model MLP weights without gradients or data, fixing a pi0.5 policy that bound "in the bowl" to the wrong object (27 to 106 successes of 128) (first-party). [code](https://github.com/adeeb10abbas/weightsmith) · [project](https://ali-adeeb.com/weightsmith/)
 - ⚪ [**Weight-Space Programming for RFMs**](https://arxiv.org/abs/2611.31715 "Weight-Space Programming for Targeted Repair of Robot Foundation Models") · 2026-11 — A language-model agent reads a VLA's activations to recognize recurring stuck states and writes small parameter edits that trigger a corrective behavior, with no data or training; edits to about 0.0002% of pi0.5's parameters improve success on recurring failures in simulation (first-party).

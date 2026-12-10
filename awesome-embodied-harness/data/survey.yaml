@@ -1673,3 +1673,20 @@
   access: closed
   tags: [self-improving, skill-library]
   added: 2026-12-08
+
+- id: robotics-code-reproducibility
+  name: Source Code in Robotics Papers
+  title: >-
+    Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
+  date: 2026-12
+  summary: >-
+    Field-scale audit of 44,478 ICRA, IROS, RA-L, T-RO and RAM papers (2015-2026): 7.8%
+    claim code, 22% of promised repositories that exist still hold none, and of 395 rebuilt
+    in Docker 48% ran as expected, with nearly nine in ten needing at least one fix; data
+    and scripts are public.
+  links:
+    paper: https://arxiv.org/abs/2612.13548
+    data: https://doi.org/10.5281/zenodo.24945691
+  access: open
+  tags: [real-world]
+  added: 2026-12-10

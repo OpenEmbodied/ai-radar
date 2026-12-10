@@ -924,3 +924,22 @@
   access: closed
   tags: [tool-use, code-as-policy, manipulation]
   added: 2026-12-09
+
+- id: world-as-interface
+  name: World as Interface
+  title: >-
+    World as Interface: Unlocking Frontier Agents for Embodied Navigation through
+    Interactive 3D Worlds
+  aliases: [3DWorld-Nav]
+  date: 2026-12
+  summary: >-
+    Exposes a persistent reconstructed 3D world that frontier agents inspect by moving
+    virtual viewpoints and act on by pointing in rendered views; the training-free
+    3DWorld-Nav performs strongly on language-guided, object-goal and multi-goal navigation
+    and embodied QA.
+  links:
+    paper: https://arxiv.org/abs/2612.05553
+  access: closed
+  tags: [navigation, 3d, pointing]
+  note: Promoted from the queue.
+  added: 2026-12-10

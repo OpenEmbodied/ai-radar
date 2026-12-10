@@ -1542,3 +1542,19 @@
   access: closed
   tags: [world-model, manipulation, leaderboard]
   added: 2026-12-05
+
+- id: rehearse-then-act
+  name: Rehearse, Then Act
+  title: >-
+    Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin
+  date: 2026-12
+  summary: >-
+    Plays a VLM-written robot program forward in a digital twin before execution, checking
+    reachability, space and deadlines step by step and searching alternatives in parallel
+    twins when refused; success rises from 13.3% to 93.3% on a spatial task, with 98.3%
+    joint task-and-safety success on SafeLIBERO (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.12095
+  access: closed
+  tags: [code-as-policy, safety, long-horizon, world-model]
+  added: 2026-12-10

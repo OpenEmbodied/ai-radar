@@ -5378,3 +5378,73 @@
   access: closed
   tags: [self-improving, skill-library, vla]
   added: 2026-12-09
+
+- id: robota-rsi
+  name: Robota-RSI
+  title: >-
+    Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for
+    Robot-Use Agents
+  date: 2026-12
+  summary: >-
+    Coding agents revise a robot-use harness's instructions and tools with frozen weights in
+    three stages: pre-training a shared library, consolidating checks and recovery into
+    native skills (Robota-Harness), and per-task post-training; a frontier model rises from
+    9.1% to 49.4% on 34 RoboDojo setups (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.13193
+    project: https://robota-ai.github.io/robota-rsi/
+  access: closed
+  tags: [self-improving, skill-library, tool-use]
+  added: 2026-12-10
+
+- id: kinex
+  name: Kinex
+  title: 'Kinex: One Self-Improving Agent for Every Robot'
+  date: 2026-12
+  summary: >-
+    General robotics harness for any foundation model, layering ROS 2 device interfaces, an
+    asyncio runtime with a unified world clock and progressively disclosed skills; reaches
+    77.4% zero-shot on RoboDojo at up to 4.8x lower API cost, and its Code-as-Skill mode
+    doubles RoboCasa success from 41% to 82% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.12448
+  access: closed
+  tags: [ros, skill-library, self-improving, code-as-policy]
+  added: 2026-12-10
+
+- id: agentmimic
+  name: AgentMimic
+  title: >-
+    AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic
+    Weight Editing
+  date: 2026-12
+  summary: >-
+    Four LLM agents inspect, probe, edit and stress-test the weights of a whole-body
+    tracking policy to transfer it from a Unitree G1 to the larger H2 and other humanoids
+    without gradient training, GPU retraining or the original data, with real-world
+    validation on the H2.
+  links:
+    paper: https://arxiv.org/abs/2612.12289
+    project: https://agentmimic.github.io/
+  access: closed
+  tags: [humanoid, cross-embodiment, sim2real]
+  added: 2026-12-10
+
+- id: pass-critic
+  name: Pass-Critic
+  title: >-
+    Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed
+    Vision-Language-Action Policies
+  date: 2026-12
+  summary: >-
+    Test-time critic that grounds each sampled VLA action chunk in inferred task progress
+    and labels it progressing, premature, redundant or infeasible, triggering matching
+    recovery, with online and offline memory reusing validated judgments; lifts pi0.5
+    success by up to 15.0 points (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.05317
+    code: https://github.com/dreamkeeperhu/Pass-Critic
+  access: open
+  tags: [success-detection, failure-recovery, memory]
+  note: Promoted from the queue.
+  added: 2026-12-10

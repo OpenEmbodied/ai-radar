@@ -12,46 +12,6 @@
     News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
     full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
 
-- name: RoboIntervene
-  url: https://arxiv.org/abs/2612.05133
-  title: 'RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution'
-  first_seen: 2026-12-05
-  last_checked: 2026-12-05
-  suggested_category: data
-  reason: Verified; over the daily cap on 2026-12-05.
-
-- name: Pass-Critic
-  url: https://arxiv.org/abs/2612.05317
-  title: 'Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies'
-  first_seen: 2026-12-05
-  last_checked: 2026-12-05
-  suggested_category: verification
-  reason: Verified; over the daily cap on 2026-12-05.
-
-- name: World as Interface
-  url: https://arxiv.org/abs/2612.05553
-  title: 'World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds'
-  first_seen: 2026-12-05
-  last_checked: 2026-12-05
-  suggested_category: interface
-  reason: Verified; over the daily cap on 2026-12-05.
-
-- name: S2Mem
-  url: https://arxiv.org/abs/2612.06133
-  title: 'S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models'
-  first_seen: 2026-12-05
-  last_checked: 2026-12-05
-  suggested_category: memory
-  reason: Verified; over the daily cap on 2026-12-05.
-
-- name: LoopEngine
-  url: https://arxiv.org/abs/2612.06147
-  title: 'LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts'
-  first_seen: 2026-12-05
-  last_checked: 2026-12-05
-  suggested_category: policy
-  reason: Verified; over the daily cap on 2026-12-05.
-
 - name: Context-Aware Failure Recovery
   url: https://arxiv.org/abs/2612.06597
   title: 'Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution'
@@ -131,3 +91,35 @@
   last_checked: 2026-12-09
   suggested_category: benchmark
   reason: Verified; over the daily cap on 2026-12-09.
+
+- name: CoEvoDAgger
+  url: https://arxiv.org/abs/2612.13474
+  title: 'CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-10.
+
+- name: StED
+  url: https://arxiv.org/abs/2612.12927
+  title: 'Structured Experience Distillation for VLA Self-Improvement'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-10.
+
+- name: Embodied Veto
+  url: https://arxiv.org/abs/2612.12911
+  title: 'Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-10.
+
+- name: WorldTruth
+  url: https://arxiv.org/abs/2612.11851
+  title: 'WorldTruth: Benchmarking Failure Fidelity in Robotic World Models'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-10.

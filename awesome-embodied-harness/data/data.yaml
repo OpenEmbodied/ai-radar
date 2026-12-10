@@ -1959,3 +1959,21 @@
   access: closed
   tags: [failure-recovery, data-generation, code-as-policy]
   added: 2026-12-09
+
+- id: robointervene
+  name: RoboIntervene
+  title: >-
+    RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy
+    Execution
+  date: 2026-12
+  summary: >-
+    12,230 curated tool-call correction trajectories paired with intervention points from
+    naturally occurring VLA and world-action-model errors on three simulators; the trained
+    RoboIntervene-Base lifts pi0.5 success by 18.94%, 13.42% and 21.50% (relative) on
+    LIBERO-PRO, RoboTwin 2.0 and RoboDojo (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.05133
+  access: closed
+  tags: [dataset, failure-recovery, tool-use]
+  note: Promoted from the queue. The dataset is announced for public release.
+  added: 2026-12-10

@@ -3,12 +3,13 @@
 # Surveys & Position Papers
 
 > Surveys, position papers and essays that frame embodied agents and their harnesses.  
-> Layer: meta · 110 entries · [overview](../README.md#survey) · [survey](../SURVEY.md)
+> Layer: meta · 111 entries · [overview](../README.md#survey) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- 🟢 [**Source Code in Robotics Papers**](https://arxiv.org/abs/2612.13548 "Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics") · 2026-12 — Field-scale audit of 44,478 ICRA, IROS, RA-L, T-RO and RAM papers (2015-2026): 7.8% claim code, 22% of promised repositories that exist still hold none, and of 395 rebuilt in Docker 48% ran as expected, with nearly nine in ten needing at least one fix; data and scripts are public. [data](https://doi.org/10.5281/zenodo.24945691)
 - ⚪ [**RSI in Embodied Agents**](https://arxiv.org/abs/2612.06775 "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show") · 2026-12 — Survey of recursive self-improvement across robot policies, skill libraries, reward and curriculum design, agent-written training code and hardware redesign, tracing each gain to what changed; finds strong physical evidence of improvement but little controlled evidence that revised procedures learn better.
 - 🟢 [**Levels of Embodied Intelligence**](https://arxiv.org/abs/2612.05701 "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots") · 2026-12 — Six-level framework for how deployed robots acquire and retain capabilities through updated policies, skills or memory, with an evaluation protocol using matched controls on held-out tasks; an audit of 24 systems found none with public evidence meeting the full bar for sustained autonomous improvement. [code](https://github.com/Roban-AI/levels-of-embodied-intelligence) · [blog](https://roban-ai.github.io/blog/levels-of-embodied-intelligence)
 - 🟢 [**Agentic Policies Tutorial**](https://arxiv.org/abs/2612.06301 "Agentic Policies: A Tutorial") · 2026-12 — Tutorial on building agentic policies: an off-the-shelf LLM or VLM never trained on the robot, connected through a harness of tools, prompt and runtime; gives step-by-step code for a minimal Push-T agent, then extends it for grounding, learning without retraining and safety, with an interactive website. [project](https://agenticpolicies.org)
