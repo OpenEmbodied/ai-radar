@@ -2163,3 +2163,19 @@
   tags: [self-improving, rl, manipulation]
   note: Promoted from the queue.
   added: 2026-12-10
+
+- id: psi-0-1
+  name: Psi-0.1
+  title: '$\Psi_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation'
+  date: 2026-12
+  summary: >-
+    Hybrid humanoid model: a time-conditioned image world model predicts a future image that
+    steers a VLA acting as an action-space planner, streaming to a whole-body controller for
+    up to five minutes of autonomous loco-manipulation; beats the strongest baseline by 25%
+    success in novel scenes (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06431
+  access: closed
+  tags: [humanoid, vla, world-model, long-horizon]
+  note: Promoted from the queue.
+  added: 2026-12-11

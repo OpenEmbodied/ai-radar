@@ -1238,3 +1238,38 @@
   access: open
   tags: [rl, dual-system, planning, agentic-loop]
   added: 2026-12-05
+
+- id: hy-embodied-apexio
+  name: Hy-Embodied-Apexio-1.0
+  title: >-
+    Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations
+  date: 2026-12
+  summary: >-
+    Tencent model family that decouples on-demand cognition from an always-on
+    perception-action core of perception, action and prediction experts, waking cognition on
+    prediction surprises or subgoal completion; cuts planner input tokens by 74% at 95%
+    success and reaches 79.4% on RoboTwin 2.0 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.13810
+    code: https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0
+    project: https://tairos.tencent.com/openSourceModels/hy-embodied-apexio-1.0
+  access: open
+  tags: [dual-system, world-model, vla]
+  added: 2026-12-11
+
+- id: phycoder
+  name: Phycoder
+  title: >-
+    Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable
+    and Native Robot-Use
+  date: 2026-12
+  summary: >-
+    Robot-use model trained from binary simulation rewards with the SPARK RL framework over
+    a constant Markov state of live views and verified physical receipts, emitting 6-DoF
+    motion chunks while keeping native reasoning; 75.0% on LIBERO from a 27B base in 3.1k
+    H100-hours, over 10x less than PEAR (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.15470
+  access: closed
+  tags: [rl, code-as-policy, manipulation]
+  added: 2026-12-11

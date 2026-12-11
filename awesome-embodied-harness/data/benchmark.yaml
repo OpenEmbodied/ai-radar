@@ -4110,3 +4110,41 @@
   access: closed
   tags: [benchmark, humanoid, long-horizon, dexterous]
   added: 2026-12-10
+
+- id: robot-daily-exam
+  name: Robot Daily Exam
+  title: 'Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work'
+  aliases: [RDE]
+  date: 2026-12
+  summary: >-
+    Agents work 10 consecutive simulated workdays in six workplaces with stateful user
+    simulators, distilling feedback into notes and control code; cross-day memory adds 13.2%
+    across model tiers, and simulator-as-verifier rankings track physical checks but
+    overestimate subtask completion (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.15352
+    code: https://github.com/tapeo-ai/robot-daily-exam
+    project: https://www.robot-daily-exam.com/
+  access: open
+  tags: [benchmark, self-improving, memory, hitl]
+  added: 2026-12-11
+
+- id: robotarena-360
+  name: RobotArena∞ 360
+  title: >-
+    RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic
+    Scoring
+  date: 2026-12
+  summary: >-
+    Builds an interactive 3D digital twin from one image of a real scene and has a coding
+    agent turn task descriptions into deterministic milestone programs over simulator state;
+    20 DROID-derived environments and six policies, with agent-written scoring closer to
+    human judgment than VLM scoring.
+  links:
+    paper: https://arxiv.org/abs/2612.15479
+    code: https://github.com/pcseanlo/RobotArena360
+    project: https://robotarena360.github.io/
+  access: open
+  tags: [benchmark, success-detection, real-world]
+  note: Successor to RobotArena ∞.
+  added: 2026-12-11

@@ -5448,3 +5448,38 @@
   tags: [success-detection, failure-recovery, memory]
   note: Promoted from the queue.
   added: 2026-12-10
+
+- id: mobilerua
+  name: MobileRUA
+  title: 'MobileRUA: An Agent Framework for Household Mobile Manipulation'
+  date: 2026-12
+  summary: >-
+    Robot-use agent for household mobile manipulation that projects arm reachability masks
+    onto the head view, builds a TSDF map online and pairs goal-level with motion-level
+    primitives; 42.00% success on 100 BEHAVIOR-1K tasks versus 26.00% for RoboHarness V2,
+    with code and dataset released (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.14377
+    code: https://github.com/kaname-madoka18/MobileRUA
+    project: https://kaname-madoka18.github.io/mobilerua-page/
+    data: https://huggingface.co/datasets/MobileRUA/MobileRUA-Dataset
+  access: open
+  tags: [mobile-manipulation, tool-use, agentic-loop]
+  added: 2026-12-11
+
+- id: dataset-as-policy
+  name: Dataset as Policy
+  title: 'Dataset as Policy: Generalizing Dexterity through Agentic Composition'
+  aliases: [DaP]
+  date: 2026-12
+  summary: >-
+    A coding agent composes contact snippets cut from a 300-hour two-hand tactile
+    teleoperation dataset into programs for new dexterous tasks, fitting each to the object
+    with vision and touch; 80% success on unseen real tasks versus 18% for a coding agent
+    without snippets and 0% for a fine-tuned VLA (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.14378
+    project: https://jingliangli.com/DaP/
+  access: closed
+  tags: [dexterous, code-as-policy, skill-library]
+  added: 2026-12-11

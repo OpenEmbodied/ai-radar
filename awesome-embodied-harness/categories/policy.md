@@ -3,12 +3,13 @@
 # VLA Models & Skill Policies
 
 > "System 1" vision-language-action models and skill policies a harness calls, including hierarchical and dual-system designs.  
-> Layer: L1 · 119 entries · [overview](../README.md#policy) · [survey](../SURVEY.md)
+> Layer: L1 · 120 entries · [overview](../README.md#policy) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**Psi-0.1**](https://arxiv.org/abs/2612.06431 "$\Psi_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation") · 2026-12 — Hybrid humanoid model: a time-conditioned image world model predicts a future image that steers a VLA acting as an action-space planner, streaming to a whole-body controller for up to five minutes of autonomous loco-manipulation; beats the strongest baseline by 25% success in novel scenes (first-party). _Note: Promoted from the queue._
 - 🟢 [**LoopEngine**](https://arxiv.org/abs/2612.06147 "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts") · 2026-12 — Recursive post-training that improves a deployed generalist policy from its own successful and failed rollouts using only binary results, imitating successes and learning from failures by comparing results within a group and against the previous round; gains in simulation and real single- and multi-task settings. _Note: Promoted from the queue._ [code](https://github.com/BofangJia/LoopEngine) · [project](https://bofangjia.github.io/LoopEngine/)
 - ⚪ [**VICTR**](https://arxiv.org/abs/2611.08698 "VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models") · 2026-11 — In-context VLA adaptation that retrieves demonstration chunks by estimated task progress from an in-context value function rather than visual similarity, feeding them to a post-trained pi0.5; raises unseen real-world success from 6.2% to 23.8% (first-party). _Note: Promoted from the queue._ [project](https://ai4ce.github.io/VICTR/)
 - ⚪ [**ScaleVLA**](https://arxiv.org/abs/2611.21607 "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters") · 2026-11 — Connects a 552B DeepSeek-V4.1-Flash backbone to a trainable action DiT and compares backbones from 2B to 552B under one recipe: 10 demonstrations beat a 2B model trained on 50, LIBERO-PRO reaches 45.1% versus at most 31.3%, at 216 ms median latency per chunk (first-party). [project](https://galaxygeneralrobotics.github.io/scalevla/)

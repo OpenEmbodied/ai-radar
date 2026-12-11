@@ -1581,3 +1581,18 @@
   access: closed
   tags: [security, safety, vla]
   added: 2026-12-09
+
+- id: cap-safe
+  name: CaP-Safe
+  title: 'CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs'
+  date: 2026-12
+  summary: >-
+    11 Isaac Sim tasks pairing an objective with an ISO 12100-grounded safety property,
+    attacking coding agents during program development or the deployed environment; across
+    eight agentic models safety falls 28% and 32% respectively, and defects pass to VLAs
+    trained on the generated data (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.13899
+  access: closed
+  tags: [security, safety, code-as-policy, benchmark]
+  added: 2026-12-11

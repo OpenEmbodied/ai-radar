@@ -1558,3 +1558,53 @@
   access: closed
   tags: [code-as-policy, safety, long-horizon, world-model]
   added: 2026-12-10
+
+- id: agentic-progress-estimation
+  name: Agentic Progress Estimation
+  title: Agentic Progress Estimation for Robotic Tasks
+  aliases: [APE]
+  date: 2026-12
+  summary: >-
+    Three VLM agents track gripper motion, object states and contact, and their fused
+    evidence yields a structured progress state giving failure timing, type and re-entry
+    point for a harness; up to 28.5 points better diagnosis F1 on RoboCasa365 and a 70%
+    relative success gain for a foundation policy (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.13848
+  access: closed
+  tags: [success-detection, failure-recovery, agentic-loop]
+  added: 2026-12-11
+
+- id: context-aware-failure-recovery
+  name: Context-Aware Failure Recovery
+  title: Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution
+  date: 2026-12
+  summary: >-
+    Agentic robot system with VLM planning, symbolic plan validation and one recovery model
+    for both planning and execution failures that predicts strategy, corrective action and
+    grounded parameters; 87.0% recovery accuracy at 0.025 s per sample, validated on a
+    multi-floor mobile manipulator (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06597
+  access: closed
+  tags: [failure-recovery, mobile-manipulation, planning]
+  note: Promoted from the queue.
+  added: 2026-12-11
+
+- id: trace-vla-failure
+  name: TRACE (VLA failure detection)
+  title: >-
+    TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA
+    Failure Detection
+  date: 2026-12
+  summary: >-
+    Online failure detector that reuses action-to-action attention maps from a single VLA
+    forward pass and models how they evolve across replanning steps, since failures show
+    stalled or oscillating patterns; strongest accuracy and timeliness across pi0, pi0.5 and
+    RhinoVLA on LIBERO and real tasks.
+  links:
+    paper: https://arxiv.org/abs/2612.06941
+  access: closed
+  tags: [success-detection, vla]
+  note: Promoted from the queue.
+  added: 2026-12-11

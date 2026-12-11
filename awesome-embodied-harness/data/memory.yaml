@@ -1637,3 +1637,21 @@
   tags: [memory, vla, long-horizon]
   note: Promoted from the queue.
   added: 2026-12-10
+
+- id: dejavenu
+  name: DejaVenu
+  title: >-
+    DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments
+  date: 2026-12
+  summary: >-
+    RGB-only spatial memory of semantic place cells in a graph that supports local recall,
+    update and forgetting without global re-mapping, plus the DejaZoo benchmark of changing
+    real scenes; beats eleven geometric and topological memories by 14.3 F1 points on
+    change-aware object state (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.06469
+    project: https://ai4ce.github.io/DejaVenu/
+  access: closed
+  tags: [memory, navigation, benchmark]
+  note: Promoted from the queue.
+  added: 2026-12-11

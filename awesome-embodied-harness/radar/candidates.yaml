@@ -12,38 +12,6 @@
     News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
     full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
 
-- name: Context-Aware Failure Recovery
-  url: https://arxiv.org/abs/2612.06597
-  title: 'Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution'
-  first_seen: 2026-12-08
-  last_checked: 2026-12-08
-  suggested_category: verification
-  reason: Verified; over the daily cap on 2026-12-08.
-
-- name: TRACE (VLA failure detection)
-  url: https://arxiv.org/abs/2612.06941
-  title: 'TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection'
-  first_seen: 2026-12-08
-  last_checked: 2026-12-08
-  suggested_category: verification
-  reason: Verified; over the daily cap on 2026-12-08.
-
-- name: DejaVenu
-  url: https://arxiv.org/abs/2612.06469
-  title: 'DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments'
-  first_seen: 2026-12-08
-  last_checked: 2026-12-08
-  suggested_category: memory
-  reason: Verified; over the daily cap on 2026-12-08.
-
-- name: Psi-0.1
-  url: https://arxiv.org/abs/2612.06431
-  title: '$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation'
-  first_seen: 2026-12-08
-  last_checked: 2026-12-08
-  suggested_category: policy
-  reason: Verified; over the daily cap on 2026-12-08.
-
 - name: TutelaBench
   url: https://arxiv.org/abs/2612.10698
   title: 'TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans'
@@ -123,3 +91,43 @@
   last_checked: 2026-12-10
   suggested_category: benchmark
   reason: Verified; over the daily cap on 2026-12-10.
+
+- name: RoboExam
+  url: https://arxiv.org/abs/2612.15228
+  title: 'RoboExam: A Shared-Task Benchmark for Robotic Components and Systems'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: SpecRUA
+  url: https://arxiv.org/abs/2612.14929
+  title: 'SpecRUA: Speculative Robot-Use Agents'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: PRUDENT-Nav
+  url: https://arxiv.org/abs/2612.14496
+  title: 'PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: EDIT (LLM weight editing of robot policies)
+  url: https://arxiv.org/abs/2612.14417
+  title: 'Large Language Models Can Edit Robot Policies in Weight Space'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: PACE (embodied continual learning)
+  url: https://arxiv.org/abs/2612.14682
+  title: 'Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-11.
