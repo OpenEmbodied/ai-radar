@@ -273,20 +273,20 @@ Counts by category and year of first release, generated from `data/`.
 | Category | Layer | Total | ≤2021 | 2022 | 2023 | 2024 | 2025 | 2026 | open |
 |---|---|---|---|---|---|---|---|---|---|
 | [Surveys & Position Papers](categories/survey.md) | meta | 111 | 1 | 1 | 8 | 10 | 30 | 61 | 33 |
-| [Embodied Harnesses](categories/harness.md) | L4 | 319 | 0 | 10 | 30 | 23 | 14 | 242 | 98 |
+| [Embodied Harnesses](categories/harness.md) | L4 | 324 | 0 | 10 | 30 | 23 | 14 | 247 | 98 |
 | [Open-Source Frameworks & Runtimes](categories/framework.md) | L0-L4 | 33 | 0 | 1 | 5 | 11 | 5 | 11 | 27 |
 | [Action Interfaces, Skills & Tool Protocols](categories/interface.md) | L2 | 51 | 0 | 0 | 5 | 10 | 11 | 25 | 22 |
 | [World State, Memory & Spatial Context](categories/memory.md) | L3 | 96 | 0 | 4 | 6 | 15 | 10 | 61 | 35 |
-| [Embodied Reasoning Models & Planners](categories/brain.md) | L4 | 72 | 0 | 0 | 5 | 4 | 18 | 45 | 35 |
+| [Embodied Reasoning Models & Planners](categories/brain.md) | L4 | 73 | 0 | 0 | 5 | 4 | 18 | 46 | 35 |
 | [VLA Models & Skill Policies](categories/policy.md) | L1 | 120 | 0 | 1 | 5 | 7 | 42 | 65 | 61 |
 | [World Models](categories/world-model.md) | L6 | 87 | 0 | 1 | 3 | 7 | 26 | 50 | 47 |
 | [Verification, Failure Detection & Recovery](categories/verification.md) | L5 | 93 | 0 | 0 | 4 | 7 | 14 | 68 | 31 |
-| [Safety, Guardrails & Security](categories/safety.md) | L5 | 95 | 0 | 0 | 1 | 9 | 15 | 70 | 25 |
+| [Safety, Guardrails & Security](categories/safety.md) | L5 | 97 | 0 | 0 | 1 | 9 | 15 | 72 | 25 |
 | [Multi-Robot & Fleet Orchestration](categories/multi-agent.md) | L4 | 61 | 0 | 0 | 5 | 8 | 13 | 35 | 24 |
 | [Simulators & Environments](categories/sim.md) | L6 | 67 | 12 | 1 | 6 | 5 | 10 | 33 | 48 |
-| [Benchmarks & Evaluation](categories/benchmark.md) | L6 | 233 | 5 | 1 | 4 | 19 | 31 | 173 | 120 |
-| [Data, Teleoperation & Training Infrastructure](categories/data.md) | L6 | 115 | 5 | 0 | 9 | 18 | 35 | 48 | 71 |
-| **Total** |  | **1553** | 23 | 20 | 96 | 153 | 274 | 987 | 677 |
+| [Benchmarks & Evaluation](categories/benchmark.md) | L6 | 236 | 5 | 1 | 4 | 19 | 31 | 176 | 121 |
+| [Data, Teleoperation & Training Infrastructure](categories/data.md) | L6 | 116 | 5 | 0 | 9 | 18 | 35 | 49 | 72 |
+| **Total** |  | **1565** | 23 | 20 | 96 | 153 | 274 | 999 | 679 |
 <!-- END GENERATED: stats -->
 
 ---

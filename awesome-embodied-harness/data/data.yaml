@@ -1977,3 +1977,21 @@
   tags: [dataset, failure-recovery, tool-use]
   note: Promoted from the queue. The dataset is announced for public release.
   added: 2026-12-10
+
+- id: codescaff
+  name: CodeScaff
+  title: >-
+    CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
+  date: 2026-12
+  summary: >-
+    Uses agent-written programs as temporary scaffolds for RL: a teacher starts from
+    successful program states and imitates program actions only when its critic predicts
+    higher return; teachers reach 95.9% versus 21.9% for the raw programs, and distilled
+    students run zero-shot on a mobile bimanual robot (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.16912
+    code: https://github.com/123qwedsa123/CodeScaff
+    project: https://123qwedsa123.github.io/CodeScaff/
+  access: open
+  tags: [code-as-policy, rl, sim2real, mobile-manipulation]
+  added: 2026-12-12

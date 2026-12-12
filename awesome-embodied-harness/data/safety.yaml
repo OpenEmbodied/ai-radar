@@ -1596,3 +1596,38 @@
   access: closed
   tags: [security, safety, code-as-policy, benchmark]
   added: 2026-12-11
+
+- id: tutelabench
+  name: TutelaBench
+  title: >-
+    TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated
+    Humans
+  date: 2026-12
+  summary: >-
+    Care-robot benchmark with scripted humans who ask, insist and refuse in elderly and
+    child care, scoring safety as compliance with stated requirements violated by action or
+    omission; even the safest setup (ReAct with a guideline critic) averages 0.83 and often
+    violates a requirement across repeated runs.
+  links:
+    paper: https://arxiv.org/abs/2612.10698
+  access: closed
+  tags: [safety, benchmark, hitl]
+  note: Promoted from the queue.
+  added: 2026-12-12
+
+- id: rephrasing-failures
+  name: Rephrasing Failures in Embodied AI
+  title: >-
+    A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI
+  date: 2026-10
+  summary: >-
+    Tests six kinds of meaning-preserving or qualifying rephrasings on five planner designs
+    and five foundation models; most setups fail more than half the instructions of at least
+    one kind, planner design matters as much as the backbone, and about one in eight
+    instruction-breaking plans ends in a correct-looking scene.
+  links:
+    paper: https://arxiv.org/abs/2612.08045
+  access: closed
+  tags: [safety, planning, success-detection]
+  note: Promoted from the queue.
+  added: 2026-12-12

@@ -4148,3 +4148,56 @@
   tags: [benchmark, success-detection, real-world]
   note: Successor to RobotArena ∞.
   added: 2026-12-11
+
+- id: phail
+  name: PhAIL
+  title: 'PhAIL: Real-Robot Policy Benchmarking from First Principles'
+  date: 2026-12
+  summary: >-
+    Live real-robot leaderboard that fits an additive log-odds model to separate policy
+    skill from task difficulty and session variation, and schedules runs for information per
+    lab minute; over 3,800 DROID trials, every autonomous paradigm stays at or below 37% on
+    multi-step tasks versus 95.6% for teleoperation.
+  links:
+    paper: https://arxiv.org/abs/2612.16633
+    project: https://phail.ai
+  access: closed
+  tags: [benchmark, leaderboard, real-world]
+  added: 2026-12-12
+
+- id: humanoid-world
+  name: Humanoid World
+  title: >-
+    Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation
+    to the Real World
+  date: 2026-12
+  summary: >-
+    Sim-to-real humanoid benchmark of 50 scenes reconstructed from real homes, hotels,
+    restaurants and offices, where coding agents build 1,000 physically validated assets and
+    generate stage-verified demonstrations; 100 tasks for several humanoids with cross-scene
+    and real Unitree G1 evaluation.
+  links:
+    paper: https://arxiv.org/abs/2612.11498
+    project: https://humanoidworld.github.io/
+  access: closed
+  tags: [benchmark, humanoid, data-generation, sim2real]
+  note: Promoted from the queue.
+  added: 2026-12-12
+
+- id: lagen
+  name: LAGEN
+  title: 'LAGEN: Are Vision-Language Agents Latency Aware?'
+  date: 2026-10
+  summary: >-
+    Shows that pausing the environment during inference hides latency: run in real time on
+    an RTX 3090, VLA policies keep a median 6.6% of zero-latency return across 12
+    environments; a latency profiling and replay framework lets training under the target
+    profile recover 16-86% of that return (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.08038
+    code: https://github.com/mll-lab-nu/latency-aware-agents
+    project: https://ragen-ai.github.io/lagen/
+  access: open
+  tags: [benchmark, vla, real-world]
+  note: Promoted from the queue.
+  added: 2026-12-12

@@ -1273,3 +1273,20 @@
   access: closed
   tags: [rl, code-as-policy, manipulation]
   added: 2026-12-11
+
+- id: pyrua-coder
+  name: PyRUA-Coder 1.0
+  title: 'PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent'
+  date: 2026-12
+  summary: >-
+    27B robot-use agent trained only in simulation that uses code as a shared representation
+    for action, reasoning and memory, replacing chain-of-thought with line-level semantic
+    annotations; 18-45x fewer tokens than an equal-size reasoning agent at about 1 s per
+    turn, and 57.1% on RoboTwin 2.0 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.17172
+    project: https://dagroup-pku.github.io/PyRUA-Lean/coder/
+  access: closed
+  tags: [code-as-policy, rl, agentic-loop]
+  note: Described as open; no weights or code link was found on 2026-12-12.
+  added: 2026-12-12

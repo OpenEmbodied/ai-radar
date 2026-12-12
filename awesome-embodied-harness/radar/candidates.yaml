@@ -12,54 +12,6 @@
     News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
     full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
 
-- name: TutelaBench
-  url: https://arxiv.org/abs/2612.10698
-  title: 'TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans'
-  first_seen: 2026-12-09
-  last_checked: 2026-12-09
-  suggested_category: safety
-  reason: Verified; over the daily cap on 2026-12-09.
-
-- name: Rephrasing failures (A Rose by Any Other Name)
-  url: https://arxiv.org/abs/2612.08045
-  title: 'A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI'
-  first_seen: 2026-12-09
-  last_checked: 2026-12-09
-  suggested_category: safety
-  reason: Verified; over the daily cap on 2026-12-09.
-
-- name: LAGEN
-  url: https://arxiv.org/abs/2612.08038
-  title: 'LAGEN: Are Vision-Language Agents Latency Aware?'
-  first_seen: 2026-12-09
-  last_checked: 2026-12-09
-  suggested_category: benchmark
-  reason: Verified; over the daily cap on 2026-12-09.
-
-- name: Social Harness
-  url: https://arxiv.org/abs/2612.08766
-  title: 'Social Harness: Continual Self-Improvement for Robot Social Intelligence'
-  first_seen: 2026-12-09
-  last_checked: 2026-12-09
-  suggested_category: harness
-  reason: Verified; over the daily cap on 2026-12-09.
-
-- name: AgentDexSpan
-  url: https://arxiv.org/abs/2612.10606
-  title: 'AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases'
-  first_seen: 2026-12-09
-  last_checked: 2026-12-09
-  suggested_category: harness
-  reason: Verified; over the daily cap on 2026-12-09.
-
-- name: Humanoid World
-  url: https://arxiv.org/abs/2612.11498
-  title: 'Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World'
-  first_seen: 2026-12-09
-  last_checked: 2026-12-09
-  suggested_category: benchmark
-  reason: Verified; over the daily cap on 2026-12-09.
-
 - name: CoEvoDAgger
   url: https://arxiv.org/abs/2612.13474
   title: 'CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation'
@@ -131,3 +83,43 @@
   last_checked: 2026-12-11
   suggested_category: harness
   reason: Verified; over the daily cap on 2026-12-11.
+
+- name: ALTER (Learn, Then Edit)
+  url: https://arxiv.org/abs/2612.16706
+  title: 'Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: Unified-RUA
+  url: https://arxiv.org/abs/2612.16356
+  title: 'Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: VSAS (VLA failure detection)
+  url: https://arxiv.org/abs/2612.16143
+  title: 'Visual State-Attention Stagnation for Detecting and Escaping VLA Failures'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: Equations, Not Networks
+  url: https://arxiv.org/abs/2612.16265
+  title: 'Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: FoosBench
+  url: https://arxiv.org/abs/2612.15836
+  title: 'FoosBench: A Real-Robot Adversarial Benchmark'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-12.

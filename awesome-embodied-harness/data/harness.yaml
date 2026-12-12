@@ -5483,3 +5483,86 @@
   access: closed
   tags: [dexterous, code-as-policy, skill-library]
   added: 2026-12-11
+
+- id: opensauce
+  name: OpenSauce
+  title: 'From My Robot to Yours: Turning Local Experience into Transferable Robot Skills'
+  date: 2026-12
+  summary: >-
+    Coding agents distill developers' debugging experience into platform-agnostic task
+    skills, kept apart from platform-bound environment MCPs, so another agent adapts them to
+    a new robot without data or retraining; sim-to-real success rises from 30.0% to 89.4% at
+    about $0.88 per adaptation (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.17072
+    project: https://robot-opensauce.github.io/
+  access: closed
+  tags: [skill-library, mcp, cross-embodiment, sim2real]
+  note: >-
+    Announced as an open-source skill platform; no repository link was found on the project
+    page on 2026-12-12.
+  added: 2026-12-12
+
+- id: loopros
+  name: LoopROS
+  title: >-
+    LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and
+    Physical Constraints
+  date: 2026-12
+  summary: >-
+    Deployable embodied self-improvement on uncalibrated real robots: in-context logical
+    constraints parse demonstrations to select segments, judge outcomes and reuse
+    experience, while segment-wise trajectory tuning curbs accumulated real-world error;
+    reports 80.33% success and first place on RoboDojo (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.16642
+  access: closed
+  tags: [self-improving, real-world, manipulation]
+  added: 2026-12-12
+
+- id: bodyharness
+  name: BodyHarness
+  title: 'BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy'
+  date: 2026-12
+  summary: >-
+    Two-level humanoid harness: a pretrained VLM decomposes tasks and calls motor experts
+    with scene-grounded arguments, the experts share a generative controller with adapters
+    trained in a differentiable world model, and that model previews precise motions for the
+    VLM to revise; 96.7% in sim and 85% real (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.16041
+  access: closed
+  tags: [humanoid, skill-library, world-model, dual-system]
+  added: 2026-12-12
+
+- id: social-harness
+  name: Social Harness
+  title: 'Social Harness: Continual Self-Improvement for Robot Social Intelligence'
+  date: 2026-12
+  summary: >-
+    Treats real interactions as supervision for improving a social robot's harness: it
+    records sessions, diagnoses behavioral failures, proposes and integrates harness
+    changes, and compares old and new harnesses on replayed sensory input; a five-day study
+    integrated 40 modifications as perceived social intelligence rose.
+  links:
+    paper: https://arxiv.org/abs/2612.08766
+  access: closed
+  tags: [self-improving, hitl, real-world]
+  note: Promoted from the queue.
+  added: 2026-12-12
+
+- id: agentdexspan
+  name: AgentDexSpan
+  title: 'AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases'
+  date: 2026-12
+  summary: >-
+    Agent-driven discovery that compiles recurring physical transitions into white-box
+    dexterous skills structured by object-centric contact skeletons; a basis that grows only
+    from 13 to 23 skills spans 164 of 165 unseen tasks and transfers zero-shot across
+    Dex-LIBERO-90, RoboCasa GR-1, DexJoCo and hardware (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.10606
+  access: closed
+  tags: [dexterous, skill-library, cross-embodiment]
+  note: Promoted from the queue.
+  added: 2026-12-12
