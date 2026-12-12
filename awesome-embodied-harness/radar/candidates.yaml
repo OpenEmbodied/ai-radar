@@ -1,0 +1,125 @@
+# Items the radar has seen but not added yet (see CONTRIBUTING.md and radar/PLAYBOOK.md).
+# Two kinds: announcements that cannot be verified yet, and verified items that were over
+# a run's daily cap. The next run re-triages over-cap items first.
+
+- name: AgiBot GO-3 Preview
+  url: https://roboticsandautomationnews.com/2026/11/05/agibot-unveils-go-3-preview-and-takes-top-spot-on-three-embodied-ai-benchmarks/106711/
+  title: GO-3 Preview embodied foundation model (WRAM architecture)
+  first_seen: 2026-11-13
+  last_checked: 2026-12-04
+  suggested_category: policy
+  reason: >-
+    News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
+    full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
+
+- name: CoEvoDAgger
+  url: https://arxiv.org/abs/2612.13474
+  title: 'CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-10.
+
+- name: StED
+  url: https://arxiv.org/abs/2612.12927
+  title: 'Structured Experience Distillation for VLA Self-Improvement'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-10.
+
+- name: Embodied Veto
+  url: https://arxiv.org/abs/2612.12911
+  title: 'Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-10.
+
+- name: WorldTruth
+  url: https://arxiv.org/abs/2612.11851
+  title: 'WorldTruth: Benchmarking Failure Fidelity in Robotic World Models'
+  first_seen: 2026-12-10
+  last_checked: 2026-12-10
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-10.
+
+- name: RoboExam
+  url: https://arxiv.org/abs/2612.15228
+  title: 'RoboExam: A Shared-Task Benchmark for Robotic Components and Systems'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: SpecRUA
+  url: https://arxiv.org/abs/2612.14929
+  title: 'SpecRUA: Speculative Robot-Use Agents'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: PRUDENT-Nav
+  url: https://arxiv.org/abs/2612.14496
+  title: 'PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: EDIT (LLM weight editing of robot policies)
+  url: https://arxiv.org/abs/2612.14417
+  title: 'Large Language Models Can Edit Robot Policies in Weight Space'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: PACE (embodied continual learning)
+  url: https://arxiv.org/abs/2612.14682
+  title: 'Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners'
+  first_seen: 2026-12-11
+  last_checked: 2026-12-11
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-11.
+
+- name: ALTER (Learn, Then Edit)
+  url: https://arxiv.org/abs/2612.16706
+  title: 'Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: Unified-RUA
+  url: https://arxiv.org/abs/2612.16356
+  title: 'Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: VSAS (VLA failure detection)
+  url: https://arxiv.org/abs/2612.16143
+  title: 'Visual State-Attention Stagnation for Detecting and Escaping VLA Failures'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: Equations, Not Networks
+  url: https://arxiv.org/abs/2612.16265
+  title: 'Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: FoosBench
+  url: https://arxiv.org/abs/2612.15836
+  title: 'FoosBench: A Real-Robot Adversarial Benchmark'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-12.
