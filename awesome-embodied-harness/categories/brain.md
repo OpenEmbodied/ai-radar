@@ -3,12 +3,13 @@
 # Embodied Reasoning Models & Planners
 
 > "System 2" models trained or adapted for embodied reasoning, spatial grounding, pointing and task planning.  
-> Layer: L4 · 73 entries · [overview](../README.md#brain) · [survey](../SURVEY.md)
+> Layer: L4 · 74 entries · [overview](../README.md#brain) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**Unified-RUA**](https://arxiv.org/abs/2612.16356 "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent") · 2026-12 — Pretrained VLM that decodes continuous trajectory chunks in one pass through a dedicated sub-vocabulary of its frozen language head, choosing per step whether to act at once or reason and call tools first; the 4B model beats tool-augmented and text-action robot-use agents on success and latency. _Note: Promoted from the queue._
 - ⚪ [**PyRUA-Coder 1.0**](https://arxiv.org/abs/2612.17172 "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent") · 2026-12 — 27B robot-use agent trained only in simulation that uses code as a shared representation for action, reasoning and memory, replacing chain-of-thought with line-level semantic annotations; 18-45x fewer tokens than an equal-size reasoning agent at about 1 s per turn, and 57.1% on RoboTwin 2.0 (first-party). _Note: Described as open; no weights or code link was found on 2026-12-12._ [project](https://dagroup-pku.github.io/PyRUA-Lean/coder/)
 - ⚪ [**Phycoder**](https://arxiv.org/abs/2612.15470 "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use") · 2026-12 — Robot-use model trained from binary simulation rewards with the SPARK RL framework over a constant Markov state of live views and verified physical receipts, emitting 6-DoF motion chunks while keeping native reasoning; 75.0% on LIBERO from a 27B base in 3.1k H100-hours, over 10x less than PEAR (first-party).
 - ⚪ [**On-Policy Distillation for Compact Planners**](https://arxiv.org/abs/2612.03077 "On-Policy Distillation for Compact VLM Planners in Physical Harnesses") · 2026-12 — Distills a 27B VLM planner into a 4B planner on the student's own trajectories rather than offline teacher demonstrations; 65.1% on LIBERO-Pro and 59.57% on a LIBERO-Plus subset, 7.75 and 4.43 points above offline SFT, with 3.15x the teacher's output throughput (first-party). _Note: Code promised; the named repository held only a placeholder README on 2026-12-04._

@@ -5566,3 +5566,53 @@
   tags: [dexterous, skill-library, cross-embodiment]
   note: Promoted from the queue.
   added: 2026-12-12
+
+- id: specrua
+  name: SpecRUA
+  title: 'SpecRUA: Speculative Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Speculation for robot-use agents: a fast local drafter predicts and runs read-only tool
+    calls in parallel with LLM reasoning, and prepares follow-up calls during robot
+    execution; cuts end-to-end latency up to 19.0% and LLM output tokens up to 20.3% on
+    LIBERO-Pro and RoboTwin (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.14929
+  access: closed
+  tags: [agentic-loop, tool-use, on-device]
+  note: Promoted from the queue.
+  added: 2026-12-13
+
+- id: prudent-nav
+  name: PRUDENT-Nav
+  title: 'PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation'
+  date: 2026-12
+  summary: >-
+    Lifelong navigation harness whose verification-gated loop assesses candidates, grounds
+    inspection viewpoints and validates arrival, with rejections updating search, plus
+    episodic memory of confirmed request-stop pairs; 81.65% success on GOAT-Bench, 4.05
+    points above prior reported results (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.14496
+  access: closed
+  tags: [navigation, memory, success-detection]
+  note: Promoted from the queue.
+  added: 2026-12-13
+
+- id: pace-continual
+  name: PACE (embodied continual learning)
+  title: >-
+    Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents
+    Lifelong Robot Learners
+  date: 2026-12
+  summary: >-
+    Gives a coding agent doing VLA continual learning three embodied priors as tools: phase
+    structure, counterfactual probes and paired verification; with only training telemetry
+    an agent does no better than random, while PACE's replay rule keeps 53 of 68 old-task
+    episodes naive fine-tuning forgets (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.14682
+  access: closed
+  tags: [self-improving, vla, success-detection]
+  note: Promoted from the queue.
+  added: 2026-12-13

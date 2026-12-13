@@ -4201,3 +4201,37 @@
   tags: [benchmark, vla, real-world]
   note: Promoted from the queue.
   added: 2026-12-12
+
+- id: worldtruth
+  name: WorldTruth
+  title: 'WorldTruth: Benchmarking Failure Fidelity in Robotic World Models'
+  date: 2026-12
+  summary: >-
+    Benchmark of 506 failure-mode templates (approach, grasp, coordination and placement
+    failures), built by an agent-driven harness that constructs and reviews robot
+    executions, testing whether world models simulate failures faithfully instead of
+    hallucinating success.
+  links:
+    paper: https://arxiv.org/abs/2612.11851
+    project: https://worldtruth-benchmark.github.io/
+  access: closed
+  tags: [benchmark, world-model, success-detection]
+  note: Promoted from the queue.
+  added: 2026-12-13
+
+- id: roboexam
+  name: RoboExam
+  title: 'RoboExam: A Shared-Task Benchmark for Robotic Components and Systems'
+  date: 2026-12
+  summary: >-
+    24 dual-arm tasks with shared conditions across tracks for VLM agents,
+    action-conditioned world models and robot policies, plus real-robot deployment and a
+    hybrid agent; even given ground-truth futures, the agent rarely recovers the local goal
+    after a failed plan where a repair is known to exist.
+  links:
+    paper: https://arxiv.org/abs/2612.15228
+    code: https://github.com/roboquiz/roboquiz
+  access: open
+  tags: [benchmark, world-model, failure-recovery]
+  note: Promoted from the queue. Same suite as e2RUA, whose paper links this repository.
+  added: 2026-12-13

@@ -1995,3 +1995,19 @@
   access: open
   tags: [code-as-policy, rl, sim2real, mobile-manipulation]
   added: 2026-12-12
+
+- id: coevodagger
+  name: CoEvoDAgger
+  title: 'CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation'
+  date: 2026-12
+  summary: >-
+    Agentic DAgger that co-evolves an imperfect agent teacher and a standalone student: the
+    teacher tries, fails and backtracks in a reversible exploration tree, contrasts branches
+    into reusable skills and code, and hands control back once a local failure is fixed;
+    improves pi0.5 out-of-distribution success on RoboCasa365.
+  links:
+    paper: https://arxiv.org/abs/2612.13474
+  access: closed
+  tags: [failure-recovery, self-improving, data-generation]
+  note: Promoted from the queue.
+  added: 2026-12-13

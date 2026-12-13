@@ -2179,3 +2179,36 @@
   tags: [humanoid, vla, world-model, long-horizon]
   note: Promoted from the queue.
   added: 2026-12-11
+
+- id: sted
+  name: StED
+  title: Structured Experience Distillation for VLA Self-Improvement
+  date: 2026-12
+  summary: >-
+    Converts Monte Carlo tree search experience into structured supervision that keeps
+    diverse successful behaviors and weights them by backed-up action values for recursive
+    VLA self-improvement; +8.1 points on RoboTwin 2.0, +27.2 on EB-Habitat, and real
+    dual-arm success from 38.3% to 57.8% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.12927
+  access: closed
+  tags: [self-improving, vla, rl]
+  note: Promoted from the queue.
+  added: 2026-12-13
+
+- id: alter
+  name: ALTER
+  title: 'Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning'
+  aliases: [Learn Then Edit]
+  date: 2026-12
+  summary: >-
+    Learn-then-edit continual learning: LoRA learns a new task, then an LLM agent writes a
+    short gradient-free program over the weights that keeps the update active on new-task
+    inputs and suppresses it on old ones; on pi0.5 with LIBERO-PRO it cuts forgetting by
+    88-94% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.16706
+  access: closed
+  tags: [vla, self-improving]
+  note: Promoted from the queue.
+  added: 2026-12-13

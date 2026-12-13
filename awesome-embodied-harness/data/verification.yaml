@@ -1608,3 +1608,54 @@
   tags: [success-detection, vla]
   note: Promoted from the queue.
   added: 2026-12-11
+
+- id: embodied-veto
+  name: Embodied Veto
+  title: >-
+    Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask
+    Selection via Low-Level Trajectory Previews
+  date: 2026-12
+  summary: >-
+    Training-free wrapper that previews a frozen VLA's end-effector trajectory for the
+    active subtask against obstacle boxes, vetoes it past a cost threshold and switches to
+    the cheapest alternative; collision-free success of 0.73-0.86 across three benchmarks,
+    above blind switching and 7B VLM planners (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.12911
+  access: closed
+  tags: [safety, vla, planning]
+  note: Promoted from the queue.
+  added: 2026-12-13
+
+- id: edit-weight-editing
+  name: EDIT (weight editing)
+  title: Large Language Models Can Edit Robot Policies in Weight Space
+  date: 2026-12
+  summary: >-
+    Lets a dual-system robot's System 2 LLM edit the weights of its deployed System 1
+    locomotion policy without retraining, producing unlearned behaviors and recovering from
+    unreported sensor or actuator faults in 30 of 32 simulated cases with a 36 s median,
+    versus at most two for gradient fine-tuning (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.14417
+  access: closed
+  tags: [dual-system, failure-recovery, legged]
+  note: Promoted from the queue.
+  added: 2026-12-13
+
+- id: vsas
+  name: VSAS
+  title: Visual State-Attention Stagnation for Detecting and Escaping VLA Failures
+  date: 2026-12
+  summary: >-
+    Detects VLA failure loops when the policy's visual state and action-related attention
+    stop changing, and breaks them by amplifying small visual differences gated by the
+    stagnation score; training-free, one forward pass, beating trained detectors across four
+    VLAs and improving success on a real robot.
+  links:
+    paper: https://arxiv.org/abs/2612.16143
+    project: https://hyeonbeomchoi.github.io/projects/vsas/
+  access: closed
+  tags: [success-detection, failure-recovery, vla]
+  note: Promoted from the queue.
+  added: 2026-12-13

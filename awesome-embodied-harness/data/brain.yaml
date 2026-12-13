@@ -1290,3 +1290,21 @@
   tags: [code-as-policy, rl, agentic-loop]
   note: Described as open; no weights or code link was found on 2026-12-12.
   added: 2026-12-12
+
+- id: unified-rua
+  name: Unified-RUA
+  title: >-
+    Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a
+    Robot-Use Agent
+  date: 2026-12
+  summary: >-
+    Pretrained VLM that decodes continuous trajectory chunks in one pass through a dedicated
+    sub-vocabulary of its frozen language head, choosing per step whether to act at once or
+    reason and call tools first; the 4B model beats tool-augmented and text-action robot-use
+    agents on success and latency.
+  links:
+    paper: https://arxiv.org/abs/2612.16356
+  access: closed
+  tags: [vla, tool-use, agentic-loop]
+  note: Promoted from the queue.
+  added: 2026-12-13
