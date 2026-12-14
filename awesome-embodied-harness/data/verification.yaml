@@ -1530,7 +1530,7 @@
 
 - id: simworld-as-policy
   name: SimWorld as Policy
-  title: 'SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation'
+  title: 'MXI-SimWolrd: Simulation World as Policy'
   date: 2026-12
   summary: >-
     Reconstructs an interactive scene from RGB-D, evaluates bounded perturbations of a
@@ -1542,6 +1542,7 @@
   access: closed
   tags: [world-model, manipulation, leaderboard]
   added: 2026-12-05
+  updated: 2026-12-14
 
 - id: rehearse-then-act
   name: Rehearse, Then Act

@@ -68,10 +68,10 @@
   added: 2026-09-29
 
 - id: mimir
-  name: Mimir
+  name: DIME
   title: >-
-    Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in
-    Interactive Environments
+    DIME: A Dynamically Grounded Interactive-Environment Memory System for Embodied Agents
+  aliases: [Mimir]
   date: 2026-08
   summary: >-
     Neuro-symbolic memory that separates world memory (object locations, states, evidence)
@@ -82,6 +82,7 @@
   access: closed
   tags: [memory, planning]
   added: 2026-09-29
+  updated: 2026-12-14
 
 - id: worth-remembering
   name: Worth Remembering
