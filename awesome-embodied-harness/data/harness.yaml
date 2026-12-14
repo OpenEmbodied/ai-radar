@@ -5356,10 +5356,14 @@
     G1 (first-party).
   links:
     paper: https://arxiv.org/abs/2612.08956
+    code: https://github.com/Yangning-k/LoopVLN_Code
     project: https://yangning-k.github.io/LoopVLN/
-  access: closed
+    weights: https://huggingface.co/Njoker/LoopVLN_S1
+  access: open
   tags: [navigation, dual-system, vla, humanoid]
+  note: Code and the System 1 adapter released by 2026-12-14 (CC BY-NC 4.0).
   added: 2026-12-09
+  updated: 2026-12-14
 
 - id: steeringrsi
   name: SteeringRSI
