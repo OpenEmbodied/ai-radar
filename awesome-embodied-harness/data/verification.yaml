@@ -1660,3 +1660,20 @@
   tags: [success-detection, failure-recovery, vla]
   note: Promoted from the queue.
   added: 2026-12-13
+
+- id: one-more-look
+  name: iKUN (One More Look)
+  title: >-
+    One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They
+    Look Again
+  date: 2026-12
+  summary: >-
+    Measures, from simulator checkpoints, how LLM controllers waste reachability: frontier
+    models spend the goal on the first command in 16-22 of 63 reachable layouts; iKUN
+    overrides only well-supported first commands, cutting first-step loss from 57 to 20 of
+    189 decisions (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.18240
+  access: closed
+  tags: [failure-recovery, manipulation, uncertainty]
+  added: 2026-12-15

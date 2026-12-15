@@ -1549,3 +1549,21 @@
   access: closed
   tags: [world-model, dual-system, vla]
   added: 2026-12-03
+
+- id: worldmemory
+  name: WorldMemory
+  title: 'WorldMemory: Unifying Recall and Prediction in World Action Models'
+  date: 2026-12
+  summary: >-
+    World action model whose single diffusion transformer keeps a fixed-size recurrent
+    memory used both to predict the future and reconstruct the past, so history cost doesn't
+    grow; 86.67% on RMBench, 82.46% on RoboMemArena and +30 points over baselines on real
+    tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.18403
+    code: https://github.com/liujiahao2077/WorldMemory
+    project: https://worldmemory-anonymous.github.io/
+    weights: https://huggingface.co/liujiahao2077/WorldMemory
+  access: open
+  tags: [world-model, memory, long-horizon]
+  added: 2026-12-15

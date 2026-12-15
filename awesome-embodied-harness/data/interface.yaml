@@ -943,3 +943,23 @@
   tags: [navigation, 3d, pointing]
   note: Promoted from the queue.
   added: 2026-12-10
+
+- id: lento
+  name: Lento 1.0
+  title: >-
+    Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete
+    Interfaces
+  date: 2026-12
+  summary: >-
+    Studies the agent-robot interface and finds an inverted-U: a minimal-complete primitive
+    set beats both sparse and bloated APIs; Lento 1.0, an open 27B robot-use agent SFT'd on
+    6.6k sim trajectories, reports 0.89 s real-world latency, over 10x faster than a
+    frontier API agent (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.18627
+    code: https://github.com/RLinf/RUAInfer
+    project: https://lento-1.github.io
+    weights: https://huggingface.co/RLinf/Lento-1.0
+  access: open
+  tags: [tool-use, on-device, manipulation]
+  added: 2026-12-15

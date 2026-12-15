@@ -1631,3 +1631,20 @@
   tags: [safety, planning, success-detection]
   note: Promoted from the queue.
   added: 2026-12-12
+
+- id: action-in-transit
+  name: Action-in-Transit Attacks
+  title: >-
+    Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote
+    Vision-Language-Action Inference
+  date: 2026-12
+  summary: >-
+    Attacks the link between remote VLA servers and robots: delay, holding, replay, bounded
+    bias and dropping of action chunks on SmolVLA and pi0 in LIBERO; a bounded bias drops
+    SmolVLA success from 0.87 to 0.17 and 500 ms delays drop pi0 from 0.97 to 0.20, while
+    robot-local checks miss many (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.17963
+  access: closed
+  tags: [security, vla]
+  added: 2026-12-15

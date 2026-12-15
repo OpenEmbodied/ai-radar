@@ -5620,3 +5620,101 @@
   tags: [self-improving, vla, success-detection]
   note: Promoted from the queue.
   added: 2026-12-13
+
+- id: plami
+  name: PLAMI
+  title: 'PLAMI: Efficient Robot Agents for Long-Horizon Manipulation'
+  date: 2026-12
+  summary: >-
+    An agent that plans, monitors and intervenes around a frozen VLA: it delegates subtasks,
+    reads structured execution reports and visual summaries, then retries the policy or
+    corrects by direct control; +16.7 points on RoboCasa365 at 3.6x lower inference cost
+    than a basic-tools agent (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.19034
+    code: https://github.com/sarapieri/plami
+    project: https://www.di.ens.fr/willow/research/plami/
+  access: open
+  tags: [agentic-loop, vla, failure-recovery, long-horizon]
+  added: 2026-12-15
+
+- id: thinker-rsi
+  name: Thinker-RSI
+  title: 'Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot'
+  date: 2026-12
+  summary: >-
+    Three-system humanoid harness (reasoning agent, heterogeneous skill library of VLAs,
+    world-action models and IK, real-time control) with dual-loop self-improvement: harness
+    RSI refines strategies and recovery, policy RSI retrains models; evaluated on RoboDojo,
+    RoboColiseum, DexJoCo and a UBTECH humanoid.
+  links:
+    paper: https://arxiv.org/abs/2612.18668
+  access: closed
+  tags: [agentic-loop, self-improving, humanoid, skill-library]
+  added: 2026-12-15
+
+- id: recap
+  name: ReCaP
+  title: 'ReCaP: Resumable Code as Policy with On-Demand LLM Recovery'
+  date: 2026-12
+  summary: >-
+    Runs compiled code-as-policy under a zero-token coded monitor and calls an LLM recovery
+    agent only on upsets, with a coding standard for mid-episode resumption and explicit
+    hand-back; 62% success on 38 single-event upsets at 11.5x fewer runtime tokens than a
+    direct agent (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.17848
+  access: closed
+  tags: [code-as-policy, failure-recovery, agentic-loop]
+  added: 2026-12-15
+
+- id: cogrow
+  name: CoGrow
+  title: 'CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks'
+  date: 2026-12
+  summary: >-
+    Co-evolves an executable planner harness and its RL controllers: execution feedback
+    finds bottleneck stages, targeted online RL improves controllers, and the harness is
+    rewritten when learning plateaus; relative gains of 9.3%, 76.9% and 21.4% on Minecraft,
+    Craftax and RoboCasa (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.18192
+    code: https://github.com/PKU-VaLuE-Lab/CoGrow
+  access: open
+  tags: [self-improving, long-horizon, rl, agentic-loop]
+  added: 2026-12-15
+
+- id: venom
+  name: VENOM
+  title: >-
+    VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and
+    Evidence-Preserving Memory
+  date: 2026-12
+  summary: >-
+    Always-on embodied agent on a multi-brain runtime: event subscriptions instead of
+    frame-rate model calls, a watchdog-guarded action protocol, separate Duties, Missions,
+    Reminders and Tasks, and evidence-preserving episodic memory; proposes a
+    trajectory-grounded evaluation scored on separate axes.
+  links:
+    paper: https://arxiv.org/abs/2612.18131
+  access: closed
+  tags: [agentic-loop, memory, long-horizon]
+  added: 2026-12-15
+
+- id: tern
+  name: TERN
+  title: >-
+    TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic
+    Navigation
+  date: 2026-12
+  summary: >-
+    Training-free VLN agent: one VLM picks visible targets in multi-view images and a
+    geometric executor moves there, with no detection or waypoint networks; 87.8% on R2R-CE
+    and 93.9% on RxR-CE val-unseen, and 62% fewer tool calls than a minimal interface
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.18284
+    project: https://genie-universal-algorithm.github.io/TERN/
+  access: closed
+  tags: [navigation, agentic-loop, tool-use]
+  added: 2026-12-15

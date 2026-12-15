@@ -4235,3 +4235,20 @@
   tags: [benchmark, world-model, failure-recovery]
   note: Promoted from the queue. Same suite as e2RUA, whose paper links this repository.
   added: 2026-12-13
+
+- id: starroboeval
+  name: starRoboEval
+  title: What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?
+  date: 2026-12
+  summary: >-
+    Runs 14 simulation benchmarks as remote services that see only instructions, images and
+    robot state, so harness tools and simulator access can't inflate scores; one untuned
+    frontier-model policy falls below published references on 11 of 12 (34.5% vs 99.9% on
+    LIBERO) but matches on VLN-CE.
+  links:
+    paper: https://arxiv.org/abs/2612.17522
+    code: https://github.com/starVLA/starRoboEval
+    blog: https://starvla.github.io/blogs/starRoboEval/
+  access: open
+  tags: [benchmark, agentic-loop]
+  added: 2026-12-15

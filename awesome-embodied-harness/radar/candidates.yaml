@@ -27,3 +27,51 @@
   last_checked: 2026-12-12
   suggested_category: benchmark
   reason: Verified; over the daily cap on 2026-12-12.
+
+- name: RePract
+  url: https://arxiv.org/abs/2612.18043
+  title: 'Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: Sim-to-Real Policy Repair (WSP)
+  url: https://arxiv.org/abs/2612.17806
+  title: 'Sim-to-Real Policy Repair using Weight-Space Programming'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: NetVLA
+  url: https://arxiv.org/abs/2612.17748
+  title: 'NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: multi-agent
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: Visual Thought Action Model
+  url: https://arxiv.org/abs/2612.19032
+  title: 'Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: CollaParte
+  url: https://arxiv.org/abs/2612.17541
+  title: 'Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: Echo-RoboWorld
+  url: https://arxiv.org/abs/2612.18985
+  title: 'Action-Conditioned Video World Model as a Generalist Robotic Data Platform'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-15.

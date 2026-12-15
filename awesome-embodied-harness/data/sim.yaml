@@ -1204,3 +1204,18 @@
   tags: [self-improving, data-generation, sim2real]
   note: Promoted from the queue.
   added: 2026-12-08
+
+- id: embodichain
+  name: EmbodiChain
+  title: 'EmbodiChain: Generative Simulation and Model Learning for Physical AI'
+  date: 2026-12
+  summary: >-
+    Platform joining Real2Sim and Gen2Sim world building with the DexSim multiphysics
+    renderer (differentiable Gaussian splatting), a rigid/deformable/fluid solver, and a
+    task layer that binds declarative task specs to robots and scenes for imitation, RL and
+    learned dynamics.
+  links:
+    paper: https://arxiv.org/abs/2612.18550
+  access: closed
+  tags: [data-generation, world-model]
+  added: 2026-12-15
