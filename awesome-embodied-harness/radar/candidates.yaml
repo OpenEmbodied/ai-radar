@@ -75,3 +75,195 @@
   last_checked: 2026-12-15
   suggested_category: data
   reason: Verified; over the daily cap on 2026-12-15.
+
+- name: Explicit Intelligence
+  url: https://arxiv.org/abs/2612.26639
+  title: 'Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: ARISE
+  url: https://arxiv.org/abs/2612.24235
+  title: 'ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: SCALPEL
+  url: https://arxiv.org/abs/2612.23648
+  title: 'SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: RehearseBot
+  url: https://arxiv.org/abs/2612.24939
+  title: 'RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Safety Handshakes
+  url: https://arxiv.org/abs/2612.27056
+  title: 'Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: safety
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Embodied-SafeWorld
+  url: https://arxiv.org/abs/2612.21936
+  title: 'Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: safety
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Bayesian-RUA
+  url: https://arxiv.org/abs/2612.22791
+  title: 'Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: StreamRUA
+  url: https://arxiv.org/abs/2612.26902
+  title: 'StreamRUA: Full-Duplex Streaming Robot-Use Agents'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: TurboRUA
+  url: https://arxiv.org/abs/2612.21840
+  title: 'Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: GrimoDex
+  url: https://arxiv.org/abs/2612.28344
+  title: 'GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Self-Shot
+  url: https://arxiv.org/abs/2612.20074
+  title: 'Self-Shot In-Context Learning for Robot-Use Agents'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: GigaBrain-R0
+  url: https://arxiv.org/abs/2612.26856
+  title: 'GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Astra-guided RoboMME harness
+  url: https://arxiv.org/abs/2612.26742
+  title: 'Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Nav-RUA
+  url: https://arxiv.org/abs/2612.20497
+  title: 'Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: AMiND
+  url: https://arxiv.org/abs/2612.24836
+  title: 'Mind the Cache: Agentic KV Memory Control for World Action Models'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: memory
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: CapabilityBench
+  url: https://arxiv.org/abs/2612.23203
+  title: 'CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Narcissus
+  url: https://arxiv.org/abs/2612.26114
+  title: 'Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: Pelican-Sim 2.0
+  url: https://arxiv.org/abs/2612.28983
+  title: 'Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: ReSET (Smoke Before Fire)
+  url: https://arxiv.org/abs/2612.24820
+  title: 'Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: FMSA
+  url: https://arxiv.org/abs/2612.26338
+  title: 'Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: FleetAlign
+  url: https://arxiv.org/abs/2612.23083
+  title: 'FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: multi-agent
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: TrustIntervene
+  url: https://arxiv.org/abs/2612.26920
+  title: 'TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: WorldEdit
+  url: https://arxiv.org/abs/2612.21440
+  title: 'WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-19.
+
+- name: RoboQuiz 1.0
+  url: https://arxiv.org/abs/2612.25717
+  title: 'RoboQuiz 1.0: Towards General Physical Agents'
+  first_seen: 2026-12-19
+  last_checked: 2026-12-19
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-19.

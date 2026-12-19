@@ -963,3 +963,20 @@
   access: open
   tags: [tool-use, on-device, manipulation]
   added: 2026-12-15
+
+- id: xr-harness
+  name: XR-Harness
+  title: 'XR-Harness: Unified Embodiment Primitives for Physical Foundation Models'
+  date: 2026-12
+  summary: >-
+    Robot Agent Protocol makes the embodiment runtime-discoverable, exposing shared
+    primitives and physical contracts to VLMs and visuomotor policies, under an async
+    runtime with verification, reversible human takeover and provenance-tracked experience
+    logs; 75.5 on RoboDojo with a frontier model (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26417
+    code: https://github.com/X-Square-Robot/xr-harness
+    project: https://x2robot.com/pages/xr-harness
+  access: open
+  tags: [protocol, agentic-loop, cross-embodiment, hitl]
+  added: 2026-12-19

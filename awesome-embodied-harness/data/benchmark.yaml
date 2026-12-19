@@ -4252,3 +4252,51 @@
   access: open
   tags: [benchmark, agentic-loop]
   added: 2026-12-15
+
+- id: roborsibench
+  name: RoboRSIBench
+  title: 'RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents'
+  date: 2026-12
+  summary: >-
+    Tests whether embodied self-improvement transfers or just memorizes: 30 dynamic and
+    mobile manipulation tasks in a three-tier skill-dependency graph, a practice budget with
+    graded resets, then frozen single-attempt exams.
+  links:
+    paper: https://arxiv.org/abs/2612.25122
+    project: https://scalelab-evolve.github.io/roborsibench.github.io
+  access: closed
+  tags: [benchmark, self-improving]
+  added: 2026-12-19
+
+- id: ruabench
+  name: RUABench
+  title: 'RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    73 dynamic manipulation configurations on four embodiments where simulation time is
+    bound to wall-clock inference latency; robot-use agents degrade steeply in real time,
+    and deeper reasoning's edge over low-effort reasoning shrinks under deadlines.
+  links:
+    paper: https://arxiv.org/abs/2612.25287
+    code: https://github.com/RLinf/RUABench
+    project: https://ruabench.github.io/
+  access: open
+  tags: [benchmark, manipulation]
+  added: 2026-12-19
+
+- id: currentdojo
+  name: CurrentDojo
+  title: >-
+    Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and
+    Dexterous Hands
+  date: 2026-12
+  summary: >-
+    Real-robot benchmark of 18 tasks on four platforms comparing eight frontier LLMs as
+    direct controllers over 1,000+ trials; tabletop scores cluster, but humanoid and
+    dexterous-hand tasks spread models by up to 59 points.
+  links:
+    paper: https://arxiv.org/abs/2612.19531
+    project: https://current-robotics.com/currentdojo
+  access: closed
+  tags: [benchmark, real-world, humanoid, dexterous]
+  added: 2026-12-19

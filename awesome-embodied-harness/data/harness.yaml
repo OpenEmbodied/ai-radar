@@ -5718,3 +5718,100 @@
   access: closed
   tags: [navigation, agentic-loop, tool-use]
   added: 2026-12-15
+
+- id: cohere-rua
+  name: COHERE
+  title: Scaling Unattended Evolution of Robot-Use Agents in the Real World
+  date: 2026-12
+  summary: >-
+    Real-world self-evolving robot-use agents: an Executor and a Resetter share one System 1
+    agent, so the robot resets its own scenes, while a background Writer-Reviewer loop mines
+    full traces for validated skills and tools; ran five robots for 200+ robot-hours with
+    zero human intervention (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.27471
+    code: https://github.com/PhysicalRSI/COHERE
+    project: https://hydrofoooil.github.io/COHERE/
+  access: open
+  tags: [self-improving, real-world, skill-library, cross-embodiment]
+  added: 2026-12-19
+
+- id: worldrua
+  name: HERON-WorldRUA-Preview
+  title: >-
+    HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing
+    Tasks
+  date: 2026-12
+  summary: >-
+    Argues agent failures sit in execution, not reasoning: WorldRUA keeps embodiment, scene
+    geometry and grasped objects as explicit state in code, dry-runs trajectories before
+    acting and corrects state from wrist sensing; 71.74% on RoboDojo with no per-task
+    programs and 89.7% on 126 unseen tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.29099
+  access: closed
+  tags: [agentic-loop, manipulation, code-as-policy]
+  added: 2026-12-19
+
+- id: uni-mapx
+  name: Uni-MapX
+  title: 'Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Robot-use agent whose perception, planning and control share one metric point cloud
+    built online from wrist-camera RGB, with per-point precision and recency; scores
+    98.58/100 on the RoboDojo agent tasks with a frontier model, above all public entries
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.22483
+    code: https://github.com/zhaolin-Sun-AI/Uni-MapX
+  access: open
+  tags: [spatial-reasoning, memory, 3d, manipulation]
+  added: 2026-12-19
+
+- id: atomharness
+  name: AtomHarness
+  title: 'AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots'
+  date: 2026-12
+  summary: >-
+    Splits tasks into atoms, short motions with one checkable effect, executed by analytic
+    primitives or a frozen VLA; the LLM plans once and is called again only to recover;
+    +48.0 points over frozen pi0.5 on LIBERO-PRO with one seventh of the LLM calls of
+    Harness VLA (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.22959
+  access: closed
+  tags: [agentic-loop, vla, failure-recovery]
+  added: 2026-12-19
+
+- id: athena-harness
+  name: ATHENA
+  title: 'ATHENA: A Task-agnostic Harness for Embodied Navigation Agents'
+  date: 2026-12
+  summary: >-
+    Minimal navigation harness that gives a VLM only perception and movement tools; beats
+    prior agentic harnesses on six benchmarks across four task families and runs on a
+    Unitree G1; finds eval configuration alone shifts success by 12 points and extra modules
+    add little (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.27944
+  access: closed
+  tags: [navigation, tool-use, agentic-loop]
+  added: 2026-12-19
+
+- id: linkagent
+  name: LinkAgent 1.0
+  title: >-
+    LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied
+    Task Execution
+  date: 2026-12
+  summary: >-
+    AgiBot multi-agent framework: an Omni Agent tracks users, topics and tasks across
+    interruptions, and a Task Agent runs a hierarchical task graph with replanning and goal
+    verification; beats coding-agent and embodied baselines on TARSphere-Bench, deployed on
+    an A3 humanoid (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.22771
+  access: closed
+  tags: [agentic-loop, hitl, long-horizon, humanoid]
+  added: 2026-12-19

@@ -3,12 +3,13 @@
 # Action Interfaces, Skills & Tool Protocols
 
 > How robot capabilities are exposed to models: skills as tools, code-as-action APIs, MCP servers, semantic action spaces, keypoint and affordance constraints.  
-> Layer: L2 · 52 entries · [overview](../README.md#interface) · [survey](../SURVEY.md)
+> Layer: L2 · 53 entries · [overview](../README.md#interface) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- 🟢 [**XR-Harness**](https://arxiv.org/abs/2612.26417 "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models") · 2026-12 — Robot Agent Protocol makes the embodiment runtime-discoverable, exposing shared primitives and physical contracts to VLMs and visuomotor policies, under an async runtime with verification, reversible human takeover and provenance-tracked experience logs; 75.5 on RoboDojo with a frontier model (first-party). [code](https://github.com/X-Square-Robot/xr-harness) · [project](https://x2robot.com/pages/xr-harness)
 - ⚪ [**World as Interface**](https://arxiv.org/abs/2612.05553 "World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds") · 2026-12 — Exposes a persistent reconstructed 3D world that frontier agents inspect by moving virtual viewpoints and act on by pointing in rendered views; the training-free 3DWorld-Nav performs strongly on language-guided, object-goal and multi-goal navigation and embodied QA. _Note: Promoted from the queue._
 - ⚪ [**ToaSt**](https://arxiv.org/abs/2612.10533 "ToaSt: Touch as a State for Agentic Robot Manipulation") · 2026-12 — A trained tactile interpreter turns each tactile image into a compact physical state that a VLM reads as text and its code can branch on; code-as-policy agents rise from 73.6-78.9% to 85.3-96.7% success on 16 visuotactile tasks at lower cost, and react in closed loop on running tasks (first-party).
 - 🟢 [**ManipISA**](https://arxiv.org/abs/2612.05002 "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents") · 2026-12 — Instruction-set-style action layer between an LLM and robot execution: the LLM plans and sets targets while the execution layer computes motions, monitors and verifies attainment; with DeepSeek Flash it scores 39.18 on RoboDojo (32.65% success) at $0.46 of tokens per success, and 61.31 with GPT-6 Astra (first-party). [code](https://github.com/Harbara-Ai/ManipISA)

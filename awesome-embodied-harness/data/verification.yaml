@@ -1677,3 +1677,32 @@
   access: closed
   tags: [failure-recovery, manipulation, uncertainty]
   added: 2026-12-15
+
+- id: twintrial
+  name: TwinTrial
+  title: 'Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators'
+  date: 2026-12
+  summary: >-
+    Paired protocol on 419 real DROID trials: a world model can rank policies in exactly the
+    real order yet get 46% of verdicts wrong, mostly real successes imagined as clean
+    failures; closed-loop agreement is 48-52% vs 71% between repeated real trials.
+  links:
+    paper: https://arxiv.org/abs/2612.26425
+  access: closed
+  tags: [world-model, success-detection, real-world]
+  added: 2026-12-19
+
+- id: glancer
+  name: Glancer
+  title: 'Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents'
+  date: 2026-12
+  summary: >-
+    4B policy-agnostic online judge for subtask completion and failure at 29 ms per check,
+    trained on 2.8M completion queries and 50K timestamped failure events; outperforms
+    frontier APIs and reward models and improves code-as-policy recovery (first-party).
+    Weights and data promised.
+  links:
+    paper: https://arxiv.org/abs/2612.24607
+  access: closed
+  tags: [success-detection, failure-recovery, reward-model]
+  added: 2026-12-19

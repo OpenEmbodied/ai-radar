@@ -273,20 +273,20 @@ Counts by category and year of first release, generated from `data/`.
 | Category | Layer | Total | ≤2021 | 2022 | 2023 | 2024 | 2025 | 2026 | open |
 |---|---|---|---|---|---|---|---|---|---|
 | [Surveys & Position Papers](categories/survey.md) | meta | 111 | 1 | 1 | 8 | 10 | 30 | 61 | 33 |
-| [Embodied Harnesses](categories/harness.md) | L4 | 333 | 0 | 10 | 30 | 23 | 14 | 256 | 101 |
+| [Embodied Harnesses](categories/harness.md) | L4 | 339 | 0 | 10 | 30 | 23 | 14 | 262 | 103 |
 | [Open-Source Frameworks & Runtimes](categories/framework.md) | L0-L4 | 33 | 0 | 1 | 5 | 11 | 5 | 11 | 27 |
-| [Action Interfaces, Skills & Tool Protocols](categories/interface.md) | L2 | 52 | 0 | 0 | 5 | 10 | 11 | 26 | 23 |
+| [Action Interfaces, Skills & Tool Protocols](categories/interface.md) | L2 | 53 | 0 | 0 | 5 | 10 | 11 | 27 | 24 |
 | [World State, Memory & Spatial Context](categories/memory.md) | L3 | 96 | 0 | 4 | 6 | 15 | 10 | 61 | 35 |
 | [Embodied Reasoning Models & Planners](categories/brain.md) | L4 | 74 | 0 | 0 | 5 | 4 | 18 | 47 | 35 |
 | [VLA Models & Skill Policies](categories/policy.md) | L1 | 122 | 0 | 1 | 5 | 7 | 42 | 67 | 61 |
 | [World Models](categories/world-model.md) | L6 | 88 | 0 | 1 | 3 | 7 | 26 | 51 | 48 |
-| [Verification, Failure Detection & Recovery](categories/verification.md) | L5 | 97 | 0 | 0 | 4 | 7 | 14 | 72 | 31 |
+| [Verification, Failure Detection & Recovery](categories/verification.md) | L5 | 99 | 0 | 0 | 4 | 7 | 14 | 74 | 31 |
 | [Safety, Guardrails & Security](categories/safety.md) | L5 | 98 | 0 | 0 | 1 | 9 | 15 | 73 | 25 |
 | [Multi-Robot & Fleet Orchestration](categories/multi-agent.md) | L4 | 61 | 0 | 0 | 5 | 8 | 13 | 35 | 24 |
 | [Simulators & Environments](categories/sim.md) | L6 | 68 | 12 | 1 | 6 | 5 | 10 | 34 | 48 |
-| [Benchmarks & Evaluation](categories/benchmark.md) | L6 | 239 | 5 | 1 | 4 | 19 | 31 | 179 | 123 |
+| [Benchmarks & Evaluation](categories/benchmark.md) | L6 | 242 | 5 | 1 | 4 | 19 | 31 | 182 | 124 |
 | [Data, Teleoperation & Training Infrastructure](categories/data.md) | L6 | 117 | 5 | 0 | 9 | 18 | 35 | 50 | 72 |
-| **Total** |  | **1589** | 23 | 20 | 96 | 153 | 274 | 1023 | 686 |
+| **Total** |  | **1601** | 23 | 20 | 96 | 153 | 274 | 1035 | 690 |
 <!-- END GENERATED: stats -->
 
 ---
