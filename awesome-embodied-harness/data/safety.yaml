@@ -1648,3 +1648,37 @@
   access: closed
   tags: [security, vla]
   added: 2026-12-15
+
+- id: safety-handshakes
+  name: Safety Handshakes
+  title: 'Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems'
+  date: 2026-12
+  summary: >-
+    Pairs an agentic autonomy stack with a parallel hierarchy of safety guardians that trade
+    versioned assume-guarantee contracts across layers; coordinated guardians cut simulated
+    violations by an order of magnitude, tested on a Franka arm, a drone and crewed aircraft
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.27056
+  access: closed
+  tags: [safety, protocol]
+  note: Promoted from the queue.
+  added: 2026-12-20
+
+- id: embodied-safeworld
+  name: Embodied-SafeWorld
+  title: >-
+    Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI
+  date: 2026-12
+  summary: >-
+    Human-centric safety benchmark: generated hazardous scenarios give 21.6K paired
+    hazardous and safe tasks over 9 risk categories for behavior generation and simulated
+    execution, plus self-evolving red teaming; finds broad deficiencies across 23 models.
+    Code announced as coming soon.
+  links:
+    paper: https://arxiv.org/abs/2612.21936
+    project: https://safeai-lab-x.github.io/embodied-safeworld
+  access: closed
+  tags: [safety, benchmark]
+  note: Promoted from the queue.
+  added: 2026-12-20

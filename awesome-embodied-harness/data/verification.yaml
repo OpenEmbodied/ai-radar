@@ -1706,3 +1706,37 @@
   access: closed
   tags: [success-detection, failure-recovery, reward-model]
   added: 2026-12-19
+
+- id: scalpel
+  name: SCALPEL
+  title: >-
+    SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies
+  date: 2026-12
+  summary: >-
+    Finds whole-program refinement of robot code policies edits the wrong functions 73.3% of
+    the time and breaks passing cases; patches only the failing action and tests only its
+    scope, cutting iteration time 12-58% across three refinement systems (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.23648
+  access: closed
+  tags: [code-as-policy, failure-recovery]
+  note: Promoted from the queue.
+  added: 2026-12-20
+
+- id: rehearsebot
+  name: RehearseBot
+  title: >-
+    RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic
+    Manipulation
+  date: 2026-12
+  summary: >-
+    Reconstructs the observed scene into a physical sandbox where the agent rehearses
+    programs against a formal task spec with deterministic safety checks before acting; 75%
+    vs 40% on long-horizon tasks and 68.3% safe success on ManiGuard (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.24939
+    project: https://rehearsebot.github.io/
+  access: closed
+  tags: [safety, world-model, long-horizon]
+  note: Promoted from the queue.
+  added: 2026-12-20

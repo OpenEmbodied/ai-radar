@@ -5815,3 +5815,105 @@
   access: closed
   tags: [agentic-loop, hitl, long-horizon, humanoid]
   added: 2026-12-19
+
+- id: explicit-intelligence
+  name: Explicit Intelligence
+  title: >-
+    Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot
+    Deployments
+  date: 2026-12
+  summary: >-
+    Represents every task as one nested statechart of pre-compiled parametric
+    code-as-policies; coding agents iterate it offline in a physics-aligned twin, then it
+    deploys as is with no LLM at runtime; a mobile manipulator does 240 shelf
+    pick-and-places per hour (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26639
+  access: closed
+  tags: [code-as-policy, skill-library, real-world, failure-recovery]
+  note: Promoted from the queue.
+  added: 2026-12-20
+
+- id: arise-skill-tree
+  name: ARISE
+  title: 'ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree'
+  date: 2026-12
+  summary: >-
+    A VLM inspects each proposed gripper trajectory before execution, guided by a
+    stage-structured skill tree that offline self-improvement builds from logged failures;
+    lifts frozen pi0.5 to 94.2% on RoboTwin 2.0 Hard (+17.4) and transfers to other action
+    sources (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.24235
+    project: https://robbyant-research.github.io/ARISE/
+  access: closed
+  tags: [self-improving, vla, skill-library]
+  note: Promoted from the queue.
+  added: 2026-12-20
+
+- id: bayesian-rua
+  name: Bayesian-RUA
+  title: 'Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Model-agnostic epistemic layer for robot-use agents: depth calibration, failure
+    tracking, active wrist verification and GP-UCB grasp search through a thin harness
+    adapter; raises a 27B agent from 45.8% to 79.2% under depth drift with no clean-task
+    regression (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.22791
+    code: https://github.com/DataArcTech/Bayesian-RUA
+  access: open
+  tags: [uncertainty, failure-recovery, agentic-loop]
+  note: Promoted from the queue.
+  added: 2026-12-20
+
+- id: streamrua
+  name: StreamRUA
+  title: 'StreamRUA: Full-Duplex Streaming Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Line-streaming robot-use agent runtime: each buffered command is validated at commit
+    time against live 3D tracks, with silent re-binding for small drifts and replanning for
+    larger ones; 290.9 ms to first motion and override latency cut from 8.09 s to 0.41 s
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26902
+  access: closed
+  tags: [agentic-loop, manipulation]
+  note: Promoted from the queue.
+  added: 2026-12-20
+
+- id: grimodex
+  name: GrimoDex
+  title: >-
+    GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?
+  date: 2026-12
+  summary: >-
+    Code-as-policy robot-use agent for dexterous hands that guides exploration with per-hand
+    physical knowledge and tactile feedback; resulting standalone programs reach 80.3% on
+    all 26 Bench2Dex tasks across 12 arm-hand setups, top of its leaderboard (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.28344
+  access: closed
+  tags: [dexterous, code-as-policy, cross-embodiment, self-improving]
+  note: Promoted from the queue.
+  added: 2026-12-20
+
+- id: self-shot
+  name: Self-Shot
+  title: Self-Shot In-Context Learning for Robot-Use Agents
+  date: 2026-12
+  summary: >-
+    A robot-use agent builds its own in-context demonstration from deployment experience,
+    segmenting episodes into verified gripper interactions with no expert data, rewards or
+    simulator state; lifts zero-shot RoboICL on all 42 RoboDojo tasks from 40.9 to 53.8
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.20074
+    code: https://github.com/ai-nuts/self-shot-code
+    project: https://ai-nuts.github.io/self-shot/
+  access: open
+  tags: [self-improving, memory, agentic-loop]
+  note: Promoted from the queue.
+  added: 2026-12-20

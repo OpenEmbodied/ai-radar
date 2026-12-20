@@ -1656,3 +1656,19 @@
   tags: [memory, navigation, benchmark]
   note: Promoted from the queue.
   added: 2026-12-11
+
+- id: amind
+  name: AMiND
+  title: 'Mind the Cache: Agentic KV Memory Control for World Action Models'
+  date: 2026-12
+  summary: >-
+    A VLM agent keeps task memory in text and writes a working memory straight into a world
+    action model's KV cache (progress, keyframes, marked regions) instead of instructing it
+    in language; 95.8% on RMBench and 92.1% on RoboTwin-MeM (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.24836
+    project: https://artificer-ai-lab.github.io/AMiND/
+  access: closed
+  tags: [memory, world-model]
+  note: Promoted from the queue.
+  added: 2026-12-20

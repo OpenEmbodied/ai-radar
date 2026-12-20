@@ -1219,3 +1219,20 @@
   access: closed
   tags: [data-generation, world-model]
   added: 2026-12-15
+
+- id: narcissus
+  name: Narcissus
+  title: 'Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution'
+  date: 2026-12
+  summary: >-
+    Builds digital twins from ordinary robot video and known geometry, with a unified rigid
+    and deformable solver, hardware stress tests and real-feedback calibration; an
+    unmodified pi0.5 runs zero-shot, and failure-driven rule evolution transfers to hardware
+    with no resets (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26114
+    project: https://jin-cao-tma.github.io/narcissus/
+  access: closed
+  tags: [sim2real, data-generation, self-improving]
+  note: Promoted from the queue.
+  added: 2026-12-20
