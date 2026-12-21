@@ -4300,3 +4300,36 @@
   access: closed
   tags: [benchmark, real-world, humanoid, dexterous]
   added: 2026-12-19
+
+- id: capabilitybench
+  name: CapabilityBench
+  title: 'CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities'
+  date: 2026-12
+  summary: >-
+    23 scenarios in LivingGrid, a days-long household simulator where the world and human
+    routines keep evolving around the robot, testing manipulation, memory across gaps,
+    online adaptation and time-conditioned action for LLM agents such as SayPlan and ReAct
+    (EACL 2027 Findings).
+  links:
+    paper: https://arxiv.org/abs/2612.23203
+    code: https://github.com/CognitiveAISystems/CapabilityBench
+    project: https://cognitiveaisystems.github.io/CapabilityBench/
+  access: open
+  tags: [benchmark, memory, long-horizon]
+  note: Promoted from the queue.
+  added: 2026-12-21
+
+- id: roboquiz
+  name: RoboQuiz 1.0
+  title: 'RoboQuiz 1.0: Towards General Physical Agents'
+  date: 2026-12
+  summary: >-
+    Four-track benchmark (embodied agency, physical foresight, simulation and real-world
+    deployment) linking understanding to action; correct task judgments don't guarantee
+    execution, forecasts don't repair plans, and sim and hardware rankings differ.
+  links:
+    paper: https://arxiv.org/abs/2612.25717
+  access: closed
+  tags: [benchmark, world-model, real-world]
+  note: Promoted from the queue.
+  added: 2026-12-21

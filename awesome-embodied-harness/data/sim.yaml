@@ -355,9 +355,12 @@
   note: >-
     The former Genesis-Embodied-AI/Genesis repo now serves the renamed genesis-world
     project. v1.5.0 (23 Nov 2026) adds dynamic visual textures and a better interop layer
-    for third-party rendering backends.
+    for third-party rendering backends. v1.6.0 (2026-12-15) speeds up the rigid solver on
+    GPU and CPU (up to 30% faster convex collision); v1.7.0 (2026-12-19) adds a batched
+    GPU-first motion planner with Cartesian goals and continuous-time collision
+    certification.
   added: 2026-09-29
-  updated: 2026-11-30
+  updated: 2026-12-21
 
 - id: maniskill3
   name: ManiSkill3
@@ -750,9 +753,12 @@
     speculative contacts and elasto-plastic springs and flexes, splits the Python package,
     and includes breaking changes to tendon side sites, RK4 and deformables. MuJoCo 4.1.0
     (2026-12-01) steps about 1.4x faster on CPU through a portable SIMD layer and adds
-    closed-form multi-idler tendon wrapping chains and multi-turn spools.
+    closed-form multi-idler tendon wrapping chains and multi-turn spools. MuJoCo 4.2.0
+    (2026-12-16) adds capstan friction on spatial tendons, an in-solver primal NoSlip option
+    (1.2-2.1x faster on example models) and takes IPC flex contact out of experimental
+    status.
   added: 2026-09-29
-  updated: 2026-12-07
+  updated: 2026-12-21
 
 - id: gazebo
   name: Gazebo

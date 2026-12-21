@@ -1740,3 +1740,56 @@
   tags: [safety, world-model, long-horizon]
   note: Promoted from the queue.
   added: 2026-12-20
+
+- id: reset-smoke-before-fire
+  name: ReSET
+  title: >-
+    Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent
+    Intervention
+  date: 2026-12
+  summary: >-
+    Lightweight causal monitor for frozen VLAs using sequential change-point detection (a
+    self-resetting Shiryaev-Roberts recursion) over action chunks, trained with
+    episode-level labels only; earlier, steadier alarms than baselines and better recovery
+    when a robot-use agent takes over (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.24820
+  access: closed
+  tags: [failure-recovery, success-detection, vla]
+  note: Promoted from the queue.
+  added: 2026-12-21
+
+- id: fmsa
+  name: FMSA
+  title: >-
+    Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via
+    Dynamically Stratified GRPO
+  date: 2026-12
+  summary: >-
+    Learns when to pause a robot code policy for review: a phase-aware VLM monitor trained
+    with stratified GRPO flags deviations and the code agent resumes, revises or stops;
+    recall rises from 19.8% to 96.4% at 0.26% false positives on held-out windows
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26338
+  access: closed
+  tags: [code-as-policy, success-detection, rl]
+  note: Promoted from the queue.
+  added: 2026-12-21
+
+- id: trustintervene
+  name: TrustIntervene
+  title: >-
+    TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic
+    Reinforcement Learning
+  date: 2026-12
+  summary: >-
+    Intervention agent for real-robot RL whose corrections are imagined first by a world
+    model over task-role masks and depth, dropping those that would reduce progress; 93.8%
+    success on six real tasks and fewer human interventions (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26920
+  access: closed
+  tags: [rl, world-model, hitl]
+  note: Promoted from the queue.
+  added: 2026-12-21

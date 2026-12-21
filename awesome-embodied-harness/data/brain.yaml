@@ -1315,3 +1315,19 @@
   tags: [vla, tool-use, agentic-loop]
   note: Promoted from the queue.
   added: 2026-12-13
+
+- id: turborua
+  name: TurboRUA
+  title: 'Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Compact tool-free robot-use agent trained with SFT on mixed trajectories, online RL with
+    progress and efficiency rewards and test-time context management; the 4B model reaches
+    74.7% on LIBERO with 344 A100-hours, edging a 27B agent at 3.6x the speed; finds tool
+    calls can propagate errors (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.21840
+  access: closed
+  tags: [on-device, rl, failure-recovery]
+  note: Promoted from the queue.
+  added: 2026-12-21

@@ -5917,3 +5917,55 @@
   tags: [self-improving, memory, agentic-loop]
   note: Promoted from the queue.
   added: 2026-12-20
+
+- id: astra-robomme-harness
+  name: Astra-VLA Harness (RoboMME)
+  title: >-
+    Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent
+    Manipulation
+  date: 2026-12
+  summary: >-
+    A frontier model reasons over task history, delegates subgoals to the RoboMME VLA with
+    step budgets and robot-state monitors, and intervenes directly when needed, revising
+    supervision from experience; 97.1% over 800 episodes on all 16 RoboMME tasks, 54.9% of
+    steps unreviewed (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26742
+    project: https://legend717.github.io/astra-guide-vla-website/
+  access: closed
+  tags: [memory, vla, self-improving]
+  note: Promoted from the queue.
+  added: 2026-12-21
+
+- id: nav-rua
+  name: Nav-RUA
+  title: 'Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks'
+  date: 2026-12
+  summary: >-
+    Training-free navigation harness that runs mapping, recall, object search and
+    instruction following on one frozen VLM over an MCP tool server and a persistent
+    per-scene atlas (metric-topological plus semantic keyframes); 63.0% SR on an R2R-CE
+    subset (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.20497
+  access: closed
+  tags: [navigation, mcp, memory]
+  note: Promoted from the queue.
+  added: 2026-12-21
+
+- id: worldedit
+  name: WorldEdit
+  title: >-
+    WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them
+  date: 2026-12
+  summary: >-
+    Language agents write weight-edit programs to repair a policy for a changed robot, while
+    a differentiable world model ranks them in imagination and supplies gradients; reaches
+    70% of source return on eight altered quadrupeds at a third of the budget, with failures
+    reported. Simulation only.
+  links:
+    paper: https://arxiv.org/abs/2612.21440
+  access: closed
+  tags: [sim2real, world-model, cross-embodiment]
+  note: Promoted from the queue.
+  added: 2026-12-21

@@ -2212,3 +2212,24 @@
   tags: [vla, self-improving]
   note: Promoted from the queue.
   added: 2026-12-13
+
+- id: gigabrain-r0
+  name: GigaBrain-R0
+  title: >-
+    GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic
+    Manipulation
+  date: 2026-12
+  summary: >-
+    Online RL for precise manipulation with human- or agent-in-the-loop supervision: a
+    frontier model judges outcomes, resets the scene and handles exceptions, while a light
+    actor-critic over a frozen VLA learns; near-100% over 10 consecutive trials on five
+    tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.26856
+    blog: https://gigaai.cc/blog/gigabrain-r0
+  access: closed
+  tags: [rl, self-improving, real-world]
+  note: >-
+    Promoted from the queue. Training code promised; the linked open-gigaai/giga-brain-r0
+    repository returned 404 on 2026-12-21.
+  added: 2026-12-21

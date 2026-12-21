@@ -1076,3 +1076,19 @@
   tags: [multi-robot, benchmark, planning]
   note: Promoted from the queue.
   added: 2026-11-28
+
+- id: fleetalign
+  name: FleetAlign
+  title: >-
+    FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure
+  date: 2026-12
+  summary: >-
+    Names compounding gray failure, small physical errors passed between embodied agents at
+    handovers, and aligns black-box agents to the shared goal by planning across handovers
+    with a world model over sampled future inputs; introduces CGF-Bench.
+  links:
+    paper: https://arxiv.org/abs/2612.23083
+  access: closed
+  tags: [multi-robot, world-model, benchmark]
+  note: Promoted from the queue.
+  added: 2026-12-21

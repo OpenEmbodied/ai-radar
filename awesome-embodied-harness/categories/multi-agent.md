@@ -3,12 +3,13 @@
 # Multi-Robot & Fleet Orchestration
 
 > Coordinating multiple robots, fleets and human-robot teams with language-model agents.  
-> Layer: L4 · 61 entries · [overview](../README.md#multi-agent) · [survey](../SURVEY.md)
+> Layer: L4 · 62 entries · [overview](../README.md#multi-agent) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**FleetAlign**](https://arxiv.org/abs/2612.23083 "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure") · 2026-12 — Names compounding gray failure, small physical errors passed between embodied agents at handovers, and aligns black-box agents to the shared goal by planning across handovers with a world model over sampled future inputs; introduces CGF-Bench. _Note: Promoted from the queue._
 - ⚪ [**RoboTeam**](https://arxiv.org/abs/2611.22138 "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time") · 2026-11 — Simulated benchmark of 36 long jobs in which agents control 4 to 16 arms in real time from camera images alone; with an adaptive delegate-forking system, gpt-6.1-sol and opus-5.5 complete 28 and 27 tasks, but a typical task costs 3.5 hours and 218 million input tokens (first-party).
 - 🟢 [**NSDL**](https://arxiv.org/abs/2611.16671 "NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning") · 2026-11 — Heterogeneous multi-robot planner in which a small VLM writes a plan sketch of unmet goals and robot assignments and a deterministic solver, called as a tool, expands it into a joint plan; 97.0% out-of-distribution accuracy on VIKI-L2 with a 7B model, plus the new LOCUS-Bench (first-party). [code](https://github.com/Xincheng-Tan/NSDL)
 - ⚪ [**MRBench**](https://arxiv.org/abs/2611.32803 "MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation") · 2026-11 — Benchmark of physical necessity reasoning, deciding which robots a manipulation task truly needs as capabilities change or objects replace robotic support, with the MRScissors baseline that searches for minimal feasible teams at 85.4% and 91.2% team-selection accuracy (first-party). _Note: Promoted from the queue._ [project](https://showlab.github.io/MRBench/)

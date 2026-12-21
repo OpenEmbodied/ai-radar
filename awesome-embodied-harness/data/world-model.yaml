@@ -1567,3 +1567,24 @@
   access: open
   tags: [world-model, memory, long-horizon]
   added: 2026-12-15
+
+- id: pelican-sim-2
+  name: Pelican-Sim 2.0
+  title: >-
+    Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction
+  date: 2026-12
+  summary: >-
+    World-model simulator predicting the visual consequences of actions across navigation,
+    driving, manipulation and mobile manipulation, using composable action videos, a
+    three-stream diffusion transformer and agentic keyframe memory; tops WorldOracle and
+    HTEWorld (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.28983
+    code: https://github.com/Open-X-Humanoid/Pelican-Sim2.0
+    project: https://zoushilong1024.github.io/Pelican-Sim2.0/
+  access: closed
+  tags: [world-model, mobile-manipulation]
+  note: >-
+    Promoted from the queue. The repository currently holds results only; training code and
+    weights are promised.
+  added: 2026-12-21
