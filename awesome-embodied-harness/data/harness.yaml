@@ -4737,7 +4737,7 @@
 
 - id: seek-execution-knowledge
   name: SEEK
-  title: 'SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation'
+  title: 'SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents'
   date: 2026-11
   summary: >-
     Retains execution knowledge across attempts as procedures the robot runs without a model
@@ -4751,6 +4751,7 @@
   access: open
   tags: [self-improving, memory, skill-library, agentic-loop]
   added: 2026-11-27
+  updated: 2026-12-21
 
 - id: skeptic-diagnosis
   name: Skeptic
@@ -5556,8 +5557,11 @@
   added: 2026-12-12
 
 - id: agentdexspan
-  name: AgentDexSpan
-  title: 'AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases'
+  name: DexRUA-Zero
+  title: >-
+    DexRUA-Zero: Spanning Dexterous Manipulation via Agent-Explored Skill Bases for
+    Zero-Shot Generalization
+  aliases: [AgentDexSpan]
   date: 2026-12
   summary: >-
     Agent-driven discovery that compiles recurring physical transitions into white-box
@@ -5570,6 +5574,7 @@
   tags: [dexterous, skill-library, cross-embodiment]
   note: Promoted from the queue.
   added: 2026-12-12
+  updated: 2026-12-21
 
 - id: specrua
   name: SpecRUA

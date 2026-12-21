@@ -1141,7 +1141,7 @@
 
 - id: robo-mopd
   name: Robo-MOPD
-  title: Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation
+  title: Generalizing Robot-Use Agents via Multi-Teacher On-Policy Distillation
   date: 2026-11
   summary: >-
     Consolidates domain-specialist robot planners into one tool-calling generalist via
@@ -1154,6 +1154,7 @@
   tags: [agentic-loop, tool-use, rl]
   note: Promoted from the queue.
   added: 2026-11-28
+  updated: 2026-12-21
 
 - id: roma-vlm-policy
   name: RoMA

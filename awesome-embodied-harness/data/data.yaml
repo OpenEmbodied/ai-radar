@@ -24,10 +24,10 @@
     agentic robot network and living benchmarks.
   links:
     paper: https://arxiv.org/abs/2609.16705
-    project: https://agentic-robotics-lab.github.io/robot-data-factory/
   access: closed
   tags: [dataset, benchmark, multi-robot]
   added: 2026-09-29
+  updated: 2026-12-21
 
 - id: robodrop
   name: RoboDrop

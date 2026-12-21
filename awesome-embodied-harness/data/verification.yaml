@@ -1497,7 +1497,7 @@
 
 - id: roboverify
   name: RoboVerify
-  title: 'RoboVerify: A Self-Verification Framework for Agentic Robotics'
+  title: 'RoboVerify: A Self-Verification Harness for Agentic Robotics'
   aliases: [TakeOver-520]
   date: 2026-11
   summary: >-
@@ -1511,6 +1511,7 @@
   access: closed
   tags: [success-detection, dual-system, failure-recovery]
   added: 2026-12-02
+  updated: 2026-12-21
 
 - id: trajectory-diagnosis
   name: Evidence-Grounded Trajectory Diagnosis
