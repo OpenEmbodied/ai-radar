@@ -1332,3 +1332,20 @@
   tags: [on-device, rl, failure-recovery]
   note: Promoted from the queue.
   added: 2026-12-21
+
+- id: aurorua
+  name: AuroRUA
+  title: >-
+    AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+  date: 2026-12
+  summary: >-
+    Recipe for an open robot-use agent: a small complementary toolset plus reflective
+    fine-tuning that resumes exploration at the root-cause turn of failures with an audit
+    agent's hints; trained only in LIBERO sim, 80.9% on LIBERO-PRO and transfer to real
+    AgileX arms (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.31345
+    project: https://auro-rua.github.io/
+  access: closed
+  tags: [self-improving, tool-use, sim2real]
+  added: 2026-12-22

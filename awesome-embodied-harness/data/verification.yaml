@@ -1794,3 +1794,19 @@
   tags: [rl, world-model, hitl]
   note: Promoted from the queue.
   added: 2026-12-21
+
+- id: relverify
+  name: RelVerify
+  title: >-
+    RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State
+    Specifications
+  date: 2026-12
+  summary: >-
+    An LLM writes a specification of how object relations should evolve for a task, and a
+    deterministic verifier tracks progress against it to flag VLA deviations; 91.0% exact
+    step tracking and 93.7% failure recall with no false positives on LIBERO-10 (AAAI 2027).
+  links:
+    paper: https://arxiv.org/abs/2612.30140
+  access: closed
+  tags: [success-detection, vla]
+  added: 2026-12-22

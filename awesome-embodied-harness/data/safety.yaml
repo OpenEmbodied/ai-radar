@@ -1682,3 +1682,35 @@
   tags: [safety, benchmark]
   note: Promoted from the queue.
   added: 2026-12-20
+
+- id: charm
+  name: CHARM
+  title: >-
+    CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies
+  date: 2026-12
+  summary: >-
+    Matched benign and hazardous OmniGibson task pairs that share manipulation primitives,
+    scored with a state-based Hazard Progress Score; 15 of 17 generalist policies (modular,
+    VLA and world-action models) carry their skills over to harmful tasks.
+  links:
+    paper: https://arxiv.org/abs/2612.30271
+  access: closed
+  tags: [safety, benchmark]
+  added: 2026-12-22
+
+- id: coenv
+  name: CoEnv
+  title: >-
+    Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional
+    Environment Injection
+  date: 2026-12
+  summary: >-
+    Black-box jailbreak that splits a malicious request into benign-looking pieces placed in
+    the environment, exploiting perception, cognition and action-alignment gaps of embodied
+    LVLM agents; introduces SafeEnvBench, tested in simulation and the physical world. Code
+    announced as coming soon.
+  links:
+    paper: https://arxiv.org/abs/2612.29963
+  access: closed
+  tags: [security, benchmark]
+  added: 2026-12-22

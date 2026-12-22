@@ -4333,3 +4333,18 @@
   tags: [benchmark, world-model, real-world]
   note: Promoted from the queue.
   added: 2026-12-21
+
+- id: repeat
+  name: REPEAT
+  title: 'REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials'
+  date: 2026-12
+  summary: >-
+    Five self-resetting real-robot tasks (insertion, USB plugging, cloth, rubber-band
+    routing, stacking) with programmatic success detection, enabling thousands of unattended
+    episodes and real-world online RL (700 autonomous rollouts for pi0.5). Hardware files
+    and code promised.
+  links:
+    paper: https://arxiv.org/abs/2612.30665
+  access: closed
+  tags: [benchmark, real-world, rl]
+  added: 2026-12-22

@@ -1242,3 +1242,21 @@
   tags: [sim2real, data-generation, self-improving]
   note: Promoted from the queue.
   added: 2026-12-20
+
+- id: execworld
+  name: ExecWorld
+  title: >-
+    ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
+  date: 2026-12
+  summary: >-
+    Agentic real-to-sim that builds a simulation from a manipulation video, then runs
+    demonstrated and probing tasks to get quantified feedback on visual consistency, physics
+    and task constraints for targeted revisions; V2WScore 68.14 on Video2World
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.31059
+    project: https://execworld.github.io/
+  access: closed
+  tags: [data-generation, sim2real]
+  note: The ExecWorld/execworld repository held only a README on 2026-12-22.
+  added: 2026-12-22

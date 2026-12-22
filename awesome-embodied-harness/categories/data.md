@@ -3,13 +3,14 @@
 # Data, Teleoperation & Training Infrastructure
 
 > Datasets, data-collection and teleoperation systems, and training frameworks.  
-> Layer: L6 · 117 entries · [overview](../README.md#data) · [survey](../SURVEY.md)
+> Layer: L6 · 118 entries · [overview](../README.md#data) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
 - ⚪ [**RoboIntervene**](https://arxiv.org/abs/2612.05133 "RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution") · 2026-12 — 12,230 curated tool-call correction trajectories paired with intervention points from naturally occurring VLA and world-action-model errors on three simulators; the trained RoboIntervene-Base lifts pi0.5 success by 18.94%, 13.42% and 21.50% (relative) on LIBERO-PRO, RoboTwin 2.0 and RoboDojo (first-party). _Note: Promoted from the queue. The dataset is announced for public release._
+- ⚪ [**InterHarness**](https://arxiv.org/abs/2612.29980 "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation") · 2026-12 — A coding agent writes programs over a growing skill library to synthesize embodiment-native humanoid data, with physics-validated grasps and a VLM critic whose critiques become checks; in a week it wrote 60+ tasks and 70 h of checked G1 data with under 1% hand-object penetration (first-party).
 - ⚪ [**CoEvoDAgger**](https://arxiv.org/abs/2612.13474 "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation") · 2026-12 — Agentic DAgger that co-evolves an imperfect agent teacher and a standalone student: the teacher tries, fails and backtracks in a reversible exploration tree, contrasts branches into reusable skills and code, and hands control back once a local failure is fixed; improves pi0.5 out-of-distribution success on RoboCasa365. _Note: Promoted from the queue._
 - 🟢 [**CodeScaff**](https://arxiv.org/abs/2612.16912 "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies") · 2026-12 — Uses agent-written programs as temporary scaffolds for RL: a teacher starts from successful program states and imitates program actions only when its critic predicts higher return; teachers reach 95.9% versus 21.9% for the raw programs, and distilled students run zero-shot on a mobile bimanual robot (first-party). [code](https://github.com/123qwedsa123/CodeScaff) · [project](https://123qwedsa123.github.io/CodeScaff/)
 - ⚪ [**Code as DAgger**](https://arxiv.org/abs/2612.10332 "Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding") · 2026-12 — A generalist agent analyzes rollouts and writes one program per task that perturbs the robot into likely failure states and executes recoveries, collecting recovery data with no further agent calls; on six RoboDojo tasks pi0.5 success rises from 25.7% to 59.3% and recovery from 23.3% to 52.0% (first-party). [project](https://shunkaizhou.github.io/code-as-dagger/)

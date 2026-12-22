@@ -76,3 +76,66 @@
   suggested_category: data
   reason: Verified; over the daily cap on 2026-12-15.
 
+- name: LOGIC
+  url: https://arxiv.org/abs/2612.30258
+  title: 'Code as Policies via Geometry-Conditioned Branching and Evolution'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: DexSkydive
+  url: https://arxiv.org/abs/2612.30130
+  title: 'DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: interface
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: RDUA
+  url: https://arxiv.org/abs/2612.30328
+  title: 'Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: EdgeRunner
+  url: https://arxiv.org/abs/2612.29497
+  title: 'Targeted Reinforcement Learning via Agentic Programmatic Exploration'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: ResetBot
+  url: https://arxiv.org/abs/2612.31359
+  title: 'Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: Solis
+  url: https://arxiv.org/abs/2612.30630
+  title: 'Solis: Streaming Unified World Models for Robotic Interaction'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: Executable but Not Composable
+  url: https://arxiv.org/abs/2612.30380
+  title: 'Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: ESQA
+  url: https://arxiv.org/abs/2612.30012
+  title: 'Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-22.

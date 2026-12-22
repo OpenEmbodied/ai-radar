@@ -5974,3 +5974,85 @@
   tags: [sim2real, world-model, cross-embodiment]
   note: Promoted from the queue.
   added: 2026-12-21
+
+- id: etak
+  name: Etak
+  title: >-
+    Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
+  date: 2026-12
+  summary: >-
+    Training-free navigation pairing an off-the-shelf VLM supervisor with a VLN executor and
+    an evolving associative memory of raw trajectories that infers untraveled routes; beats
+    15 baselines on HM3D-OVON (+25.0 SR), A-EQA and the new MMI-Nav (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.30218
+  access: closed
+  tags: [navigation, memory, agentic-loop]
+  note: >-
+    The paper links I-ESC/Etak and an MMI-Nav dataset, but neither was publicly reachable on
+    2026-12-22.
+  added: 2026-12-22
+
+- id: worldwalker
+  name: WorldWalker
+  title: 'WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents'
+  date: 2026-12
+  summary: >-
+    Extends a general coding agent with navigation tools so one agent works in physical and
+    digital worlds, then trains it with SFT and large-scale closed-loop RL; the 122B model
+    averages 83.4% SR over four navigation benchmarks, up from 42.7% for its base
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.30215
+    code: https://github.com/ZYT-AIM/WorldWalker
+  access: partial
+  tags: [navigation, rl, tool-use]
+  added: 2026-12-22
+
+- id: continual-rua
+  name: Continual RUA Runtime
+  title: From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+  date: 2026-12
+  summary: >-
+    Persistent agent-robot runtime that turns turn-based robot-use agents into continual
+    ones via shared spatial access, proactive coordination and evidence-backed memory; on
+    sequential mobile tasks completion rises from 91.7% to 99.2% with 77.9% fewer tokens
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.31068
+  access: closed
+  tags: [mobile-manipulation, memory, long-horizon]
+  added: 2026-12-22
+
+- id: astrabrain-agent
+  name: AstraBrain-Agent
+  title: >-
+    AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and
+    Standing Roles
+  date: 2026-12
+  summary: >-
+    Dual-rate runtime harness for robots in standing roles (greeting, guiding) governed by
+    five explicit invariants: System 1 handles live speech and safety stops, System 2 the
+    role; event-sourced memory and causal output ownership stop stale decisions from acting.
+  links:
+    paper: https://arxiv.org/abs/2612.30173
+  access: closed
+  tags: [agentic-loop, hitl, safety]
+  added: 2026-12-22
+
+- id: manicycle
+  name: ManiCycle
+  title: 'ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing'
+  date: 2026-12
+  summary: >-
+    A coding agent runs the whole policy cycle after setup: writes task and reset programs,
+    collects verified demos, trains a policy, then picks targeted fine-tuning or direct
+    weight editing from rollout evidence; on hardware, editing lifts cup handover from 15.4%
+    to 76.9% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.30834
+    code: https://github.com/ManiCycle/manicycle
+    project: https://manicycle.github.io/
+  access: open
+  tags: [self-improving, real-world, code-as-policy]
+  added: 2026-12-22

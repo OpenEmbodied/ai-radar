@@ -2011,3 +2011,18 @@
   tags: [failure-recovery, self-improving, data-generation]
   note: Promoted from the queue.
   added: 2026-12-13
+
+- id: interharness
+  name: InterHarness
+  title: 'InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation'
+  date: 2026-12
+  summary: >-
+    A coding agent writes programs over a growing skill library to synthesize
+    embodiment-native humanoid data, with physics-validated grasps and a VLM critic whose
+    critiques become checks; in a week it wrote 60+ tasks and 70 h of checked G1 data with
+    under 1% hand-object penetration (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.29980
+  access: closed
+  tags: [data-generation, humanoid, dexterous]
+  added: 2026-12-22
