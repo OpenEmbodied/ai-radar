@@ -6056,3 +6056,86 @@
   access: open
   tags: [self-improving, real-world, code-as-policy]
   added: 2026-12-22
+
+- id: holoagent-1
+  name: HoloAgent-1
+  title: HoloAgent-1 Technical Report
+  date: 2026-12
+  summary: >-
+    Successor to HoloAgent-0: a unified robot-use agent for navigation and manipulation that
+    decides at every step whether to advance, recover or replan, runs heterogeneous robot
+    teams with subagents, and self-improves the harness offline; coordinates five robots
+    through a 15-subtask laundry workflow (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.35204
+  access: closed
+  tags: [agentic-loop, multi-robot, self-improving, navigation]
+  added: 2026-12-23
+
+- id: liverua
+  name: LiveRUA
+  title: 'LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Makes unmodified code-writing robot-use agents interruptible: an asynchronous three-loop
+    framework pairs any frozen planner with a small LoRA telemetry monitor and a 20-30 Hz
+    soft-settle harness; 0.0% false stops and 100% interrupt success over 90 real-robot
+    trials (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.34811
+    code: https://github.com/boss-server-ops/LiveRUA
+    weights: https://huggingface.co/heart666888/LiveRUA-JoyAI-VL-8B-LoRA
+  access: open
+  tags: [agentic-loop, hitl, failure-recovery]
+  added: 2026-12-23
+
+- id: simon-humanoid
+  name: SIMON
+  title: 'Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots'
+  date: 2026-12
+  summary: >-
+    A coding agent writes 50 Hz whole-body humanoid motion programs, runs them through a
+    physical tracker, diagnoses kinematic-dynamic mismatches and distills skills in language
+    only; solves 98.4% of 1,856 simulated scenes from scratch and 48.3% on HumanoidDojo with
+    zero demos (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.35514
+    project: https://simon-agentic-humanoid.github.io/
+  access: closed
+  tags: [humanoid, self-improving, code-as-policy]
+  added: 2026-12-23
+
+- id: wbc-agent
+  name: WBC-Agent
+  title: 'WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control'
+  date: 2026-12
+  summary: >-
+    Skill Development and Exploration agents grow a library of body-part-goal skill programs
+    over a promptable whole-body policy, with agentic grounding to perception and
+    program-to-policy distillation; ~200 skills after 1,300 agent-hours, plus the WBC-Bench
+    benchmark (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.32725
+    code: https://github.com/sihengz02/WBC-Agent
+    project: https://wbc-agent.github.io/
+  access: closed
+  tags: [humanoid, self-improving, skill-library]
+  note: The repository held a release plan but no code on 2026-12-23.
+  added: 2026-12-23
+
+- id: treeharness
+  name: TreeHarness
+  title: >-
+    TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal
+    Data Engine toward Recursive Self-Improvement
+  date: 2026-12
+  summary: >-
+    Casts long-horizon execution as tree search over Task, Subtask, Manipulation and Step
+    layers with failures attributed per layer; trees serve as retrieved experience and a
+    causal data engine to fine-tune the world action model; 78.7% on RoboCasa365 with a
+    frozen model (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.34417
+  access: closed
+  tags: [long-horizon, self-improving, world-model]
+  added: 2026-12-23

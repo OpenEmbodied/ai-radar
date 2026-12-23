@@ -4348,3 +4348,19 @@
   access: closed
   tags: [benchmark, real-world, rl]
   added: 2026-12-22
+
+- id: embodied-studio
+  name: Embodied Studio
+  title: 'Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation'
+  date: 2026-12
+  summary: >-
+    An agent turns text, image and scoring-rule task descriptions into executable simulated
+    tasks, refined by independent critics and editable into harder variants; its RoboCha-40
+    leaderboard tops out at 55.0% overall and 30.0% on multi-robot cooperation.
+  links:
+    paper: https://arxiv.org/abs/2612.33569
+    code: https://github.com/YS-IMTech/EmbodiedStudio
+    project: https://ys-imtech.github.io/projects/EmbodiedStudio/
+  access: open
+  tags: [benchmark, leaderboard, data-generation]
+  added: 2026-12-23

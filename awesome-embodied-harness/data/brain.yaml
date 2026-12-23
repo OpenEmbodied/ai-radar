@@ -1349,3 +1349,39 @@
   access: closed
   tags: [self-improving, tool-use, sim2real]
   added: 2026-12-22
+
+- id: prime-rua
+  name: PRIME
+  title: >-
+    Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds
+  date: 2026-12
+  summary: >-
+    Multi-turn RL for a code-writing robot agent in 512 agent-built procedural environments
+    with binary rewards only; the open 27B model gets 1.8-5.6x its base zero-shot success on
+    four held-out benchmarks and 92% vs 28% on a real xArm7 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.33800
+    code: https://github.com/UMass-Embodied-AGI/PRIME
+    project: https://umass-embodied-agi.github.io/PRIME/
+    weights: https://huggingface.co/zhouqh/PRIME-27B
+  access: open
+  tags: [rl, code-as-policy, sim2real]
+  added: 2026-12-23
+
+- id: datum-rua
+  name: Datum
+  title: 'Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Fixes RL cold-start for small native robot-use agents with SFT on scripted, augmented
+    simulator demonstrations, no human or teacher data; Datum-4B matches a 27B RL agent on
+    LIBERO (74.3% vs 74.4%) at about 1/880 of the compute, reaching 80.6% after RL
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.35146
+    code: https://github.com/bennidict23/Datum-4B
+    project: https://bennidict23.github.io/Datum-4B/
+    weights: https://huggingface.co/benni23/Datum-4B-RL
+  access: open
+  tags: [on-device, rl, failure-recovery]
+  added: 2026-12-23

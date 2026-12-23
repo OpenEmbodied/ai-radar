@@ -1714,3 +1714,35 @@
   access: closed
   tags: [security, benchmark]
   added: 2026-12-22
+
+- id: agents-of-chaos
+  name: Embodied Agents of Chaos
+  title: >-
+    Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in
+    Foundation-Model-Driven Robots through Situated Red Teaming
+  date: 2026-12
+  summary: >-
+    Situated red teaming of deployed foundation-model robots: eight teams over two weeks ran
+    78 adversarial trials on three embodiments and elicited constraint violations in 70.5%,
+    often while the robot stayed fluent; contributes an auditing protocol and dataset (HRI
+    2027).
+  links:
+    paper: https://arxiv.org/abs/2612.35217
+  access: closed
+  tags: [safety, security, real-world]
+  added: 2026-12-23
+
+- id: saferobo
+  name: SafeRobo
+  title: 'SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation'
+  date: 2026-12
+  summary: >-
+    Real-world manipulation safety dataset: 500 hours and 38,148 trajectories on four
+    platforms covering hand and object interference and obstacle avoidance, with
+    stop-and-resume behavior; continued pretraining on it improves safety responses and task
+    success (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.35137
+  access: closed
+  tags: [safety, dataset, real-world]
+  added: 2026-12-23

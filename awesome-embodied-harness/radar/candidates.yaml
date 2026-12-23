@@ -139,3 +139,115 @@
   last_checked: 2026-12-22
   suggested_category: benchmark
   reason: Verified; over the daily cap on 2026-12-22.
+
+- name: EvoDex
+  url: https://arxiv.org/abs/2612.32395
+  title: 'EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: PARIS
+  url: https://arxiv.org/abs/2612.34830
+  title: 'PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: FoCo-WAM
+  url: https://arxiv.org/abs/2612.34891
+  title: 'FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Unisis
+  url: https://arxiv.org/abs/2612.34431
+  title: 'Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: EmbodiGrade
+  url: https://arxiv.org/abs/2612.34004
+  title: 'EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: DexWLA
+  url: https://arxiv.org/abs/2612.35449
+  title: 'DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: MoMaInf
+  url: https://arxiv.org/abs/2612.35350
+  title: 'Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: EmbodiMind
+  url: https://arxiv.org/abs/2612.33875
+  title: 'EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: RING-Nav
+  url: https://arxiv.org/abs/2612.34244
+  title: 'A Recursive Self-Improving Harness for Training-Free Generalist Navigation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Embodied Interaction Harness
+  url: https://arxiv.org/abs/2612.34237
+  title: 'Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: CodeMotion
+  url: https://arxiv.org/abs/2612.32134
+  title: 'CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Think Slow, Act Fast
+  url: https://arxiv.org/abs/2612.32909
+  title: 'Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: VibeArena
+  url: https://arxiv.org/abs/2612.32424
+  title: 'VibeArena: Self-Evolving Executable Worlds for Embodied Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Hidden Solver Dependencies
+  url: https://arxiv.org/abs/2612.32182
+  title: 'Hidden Solver Dependencies in LLM-Generated Manipulation Controllers'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-23.

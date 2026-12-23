@@ -1690,3 +1690,19 @@
   access: open
   tags: [real-world]
   added: 2026-12-10
+
+- id: embodied-harness-anatomy
+  name: Anatomy of Embodied Agent Harnesses
+  title: 'Where Thought Meets the World: Anatomy of Embodied Agent Harnesses'
+  date: 2026-12
+  summary: >-
+    71-page survey treating the embodied agent harness as a first-class research object: a
+    closed-loop framework linking deliberation to control, organized around grounding,
+    continuity and experience gaps, plus evaluation metrics and benchmark coverage; ships a
+    companion paper list.
+  links:
+    paper: https://arxiv.org/abs/2612.33998
+    code: https://github.com/xiarunyang/awesome-Rua-Harness
+  access: open
+  tags: [awesome-list, agentic-loop]
+  added: 2026-12-23

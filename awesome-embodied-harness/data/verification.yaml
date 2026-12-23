@@ -1810,3 +1810,18 @@
   access: closed
   tags: [success-detection, vla]
   added: 2026-12-22
+
+- id: robonemesis
+  name: RoboNemesis
+  title: 'RoboNemesis: Active Testing of Agentic Robotics'
+  date: 2026-12
+  summary: >-
+    Active testing for agent-written robot programs: a nemesis coding agent builds valid
+    task instances that break a program and explains why, while an independent solver
+    confirms each is solvable; breaks most programs that score 100% on LIBERO-Plus and
+    KinDER.
+  links:
+    paper: https://arxiv.org/abs/2612.35259
+  access: closed
+  tags: [code-as-policy, benchmark]
+  added: 2026-12-23
