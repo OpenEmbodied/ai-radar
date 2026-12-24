@@ -6139,3 +6139,99 @@
   access: closed
   tags: [long-horizon, self-improving, world-model]
   added: 2026-12-23
+
+- id: shine-talk2switch
+  name: SHINE (Talk2Switch)
+  title: >-
+    Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving
+    User Intent
+  date: 2026-12
+  summary: >-
+    Talk2Switch benchmarks non-reset task switching and spoken revisions; SHINE is a harness
+    of wording, planning, verification and recovery agents sharing time-indexed scene memory
+    over a VLA executor, with a self-improvement loop that targets demonstration collection
+    at failures.
+  links:
+    paper: https://arxiv.org/abs/2612.37610
+  access: closed
+  tags: [hitl, memory, vla, benchmark]
+  added: 2026-12-24
+
+- id: forceduplex
+  name: ForceDuplex
+  title: >-
+    ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While
+    Acting
+  date: 2026-12
+  summary: >-
+    Full-duplex robot-use agent that takes new instructions and contact evidence during
+    decoding and steers a fast controller through versioned, revocable commands; 90.0%
+    completion on 432 MuJoCo tasks vs 38.9% half-duplex, with 4 ms median command revocation
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.36391
+  access: closed
+  tags: [agentic-loop, hitl, manipulation]
+  added: 2026-12-24
+
+- id: longrua-mech
+  name: LongRua-Mech
+  title: >-
+    LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents
+  date: 2026-12
+  summary: >-
+    Training-free robot-use agent runtime that separates free code-as-policy composition
+    above from deterministic physical accountability below: an observation allowlist, a
+    motion-versioned custody ledger with three-valued evidence and residual-monitored
+    contact servoing; 90.43 on RoboDojo's agent track (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.36158
+  access: closed
+  tags: [code-as-policy, safety, agentic-loop]
+  added: 2026-12-24
+
+- id: vsap
+  name: VSAP
+  title: 'VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation'
+  date: 2026-12
+  summary: >-
+    Moves the agent out of the feedback loop: offline it builds a digital twin and compiles
+    image features, physical limits and phase logic into a declarative spec, which a fixed
+    MPC with a disturbance observer runs in real time; state of the art on LIBERO-Dynamic
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.36946
+    project: https://vsap-robot.github.io
+  access: closed
+  tags: [agentic-loop, manipulation, real-world]
+  added: 2026-12-24
+
+- id: agentic-ultrasound
+  name: Agentic Robotic Ultrasound
+  title: Agentic Robotic Ultrasound with an LLM Coding Agent
+  date: 2026-12
+  summary: >-
+    A general coding agent with only shell access, a device description and safety rules
+    writes its own perception, calibration and force-control code to run ultrasound scans
+    from natural-language instructions; met success criteria in 12 of 15 phantom runs
+    without user guidance.
+  links:
+    paper: https://arxiv.org/abs/2612.37225
+  access: closed
+  tags: [code-as-policy, tool-use, real-world]
+  added: 2026-12-24
+
+- id: agendexgrasp
+  name: AgenDexGrasp
+  title: 'AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills'
+  date: 2026-12
+  summary: >-
+    A coding agent builds and refines a library of closed-loop dexterous grasping code
+    policies on shared perception, control and verification infrastructure, covering
+    functional, dynamic, tiny, bimanual and cluttered grasps; geometry-conditioned policies
+    transfer zero-shot to unseen hands and arms.
+  links:
+    paper: https://arxiv.org/abs/2612.37328
+  access: closed
+  tags: [dexterous, code-as-policy, skill-library, cross-embodiment]
+  added: 2026-12-24

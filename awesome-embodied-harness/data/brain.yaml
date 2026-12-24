@@ -1385,3 +1385,20 @@
   access: open
   tags: [on-device, rl, failure-recovery]
   added: 2026-12-23
+
+- id: flashrobo
+  name: FlashRobo
+  title: 'FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning'
+  date: 2026-12
+  summary: >-
+    Makes open VLM robot policies reason in near real time with efficient-reasoning
+    post-training, a multi-token draft model and a two-GPU decode megakernel; LIBERO
+    thinking time per decision drops from 18.2 s to 1.3 s while success rises 4.4 points
+    (first-party). Full pipeline released.
+  links:
+    paper: https://arxiv.org/abs/2612.36461
+    code: https://github.com/xiyuanyang45/FlashRobo
+    project: https://xiyuanyang45.github.io/FlashRobo/
+  access: open
+  tags: [on-device, vla]
+  added: 2026-12-24

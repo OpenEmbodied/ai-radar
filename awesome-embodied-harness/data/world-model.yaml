@@ -1588,3 +1588,18 @@
     Promoted from the queue. The repository currently holds results only; training code and
     weights are promised.
   added: 2026-12-21
+
+- id: wm-rl-scaling
+  name: World-Model RL Scaling
+  title: Scaling Reinforcement Learning in World Models for Generalist Embodied Agents
+  date: 2026-12
+  summary: >-
+    Fine-tunes a unified multimodal model as a multi-view world model, builds tasks with an
+    agent-driven pipeline, then trains a VLA with PPO inside it using a VLM reward; scaling
+    from 16 to 1,024 tasks lifts success on 228 unseen real-robot tasks from 41.58% to
+    70.70% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.35592
+  access: closed
+  tags: [world-model, rl, vla]
+  added: 2026-12-24

@@ -3,13 +3,14 @@
 # World Models
 
 > Learned world models and simulators used for planning, policy evaluation and data generation.  
-> Layer: L6 · 89 entries · [overview](../README.md#world-model) · [survey](../SURVEY.md)
+> Layer: L6 · 90 entries · [overview](../README.md#world-model) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
 - 🟢 [**WorldMemory**](https://arxiv.org/abs/2612.18403 "WorldMemory: Unifying Recall and Prediction in World Action Models") · 2026-12 — World action model whose single diffusion transformer keeps a fixed-size recurrent memory used both to predict the future and reconstruct the past, so history cost doesn't grow; 86.67% on RMBench, 82.46% on RoboMemArena and +30 points over baselines on real tasks (first-party). [code](https://github.com/liujiahao2077/WorldMemory) · [project](https://worldmemory-anonymous.github.io/) · [weights](https://huggingface.co/liujiahao2077/WorldMemory)
+- ⚪ [**World-Model RL Scaling**](https://arxiv.org/abs/2612.35592 "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents") · 2026-12 — Fine-tunes a unified multimodal model as a multi-view world model, builds tasks with an agent-driven pipeline, then trains a VLA with PPO inside it using a VLM reward; scaling from 16 to 1,024 tasks lifts success on 228 unseen real-robot tasks from 41.58% to 70.70% (first-party).
 - ⚪ [**Pelican-Sim 2.0**](https://arxiv.org/abs/2612.28983 "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction") · 2026-12 — World-model simulator predicting the visual consequences of actions across navigation, driving, manipulation and mobile manipulation, using composable action videos, a three-stream diffusion transformer and agentic keyframe memory; tops WorldOracle and HTEWorld (first-party). _Note: Promoted from the queue. The repository currently holds results only; training code and weights are promised._ [code](https://github.com/Open-X-Humanoid/Pelican-Sim2.0) · [project](https://zoushilong1024.github.io/Pelican-Sim2.0/)
 - ⚪ [**Kairos3.2**](https://arxiv.org/abs/2612.00978 "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents") · 2026-12 — World-action model pretrained for steerability, executing the current instruction across granularities and mid-task updates so an agent can drive it; paired with an agent averaging 1.09 calls per episode it reports 96.5% on LIBERO-Plus, 90.6% on RoboTwin 2.0 and 84.2% on RoboCasa50 (first-party).
 - 🟢 [**WorldReforge**](https://arxiv.org/abs/2611.33925 "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures") · 2026-11 — Finds pretrained action-conditioned world models barely beat a copy-first-frame baseline on failed grasps, then trains them on 62k simulated perturbed-grasp trajectories with contact-focused losses; on Cosmos3 Nano object trajectory error falls 28.2% overall and 35.0% on unseen objects (first-party). [code](https://github.com/aim-uofa/WorldReforge) · [project](https://aim-uofa.github.io/WorldReforge/)

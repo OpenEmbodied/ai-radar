@@ -1825,3 +1825,19 @@
   access: closed
   tags: [code-as-policy, benchmark]
   added: 2026-12-23
+
+- id: streamingrua
+  name: StreamingRUA
+  title: 'StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Theory of streaming robot-use agents that move while the LLM is still deciding: the set
+    of requests a motion keeps achievable bounds guaranteed success, with a separation law
+    that predicts when one motion can serve two requests (92.5% vs 2.4% on either side) and
+    a margin rule.
+  links:
+    paper: https://arxiv.org/abs/2612.37232
+    code: https://github.com/mikamikasuki/StreamingRUA
+  access: open
+  tags: [agentic-loop, uncertainty]
+  added: 2026-12-24

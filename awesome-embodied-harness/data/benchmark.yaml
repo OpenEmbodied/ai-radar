@@ -4364,3 +4364,53 @@
   access: open
   tags: [benchmark, leaderboard, data-generation]
   added: 2026-12-23
+
+- id: rua-arena
+  name: RUA-Arena
+  title: 'RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Harness-centric benchmark for embodied self-improvement: seven harnesses on three base
+    models, four robots and eight scenes (4,410 episodes) under Practice, Freeze, Transfer
+    across five shifts; self-improvement transfers on capable models (best 68.9% held-out)
+    but stalls on weaker ones.
+  links:
+    paper: https://arxiv.org/abs/2612.37516
+    code: https://github.com/xwzhang221/RUA-Arena
+    project: https://xwzhang221.github.io/RUA-Arena/
+  access: open
+  tags: [benchmark, self-improving, leaderboard]
+  added: 2026-12-24
+
+- id: body-of-thought
+  name: Body-of-Thought
+  title: >-
+    Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
+  date: 2026-12
+  summary: >-
+    BoTBench tests coding agents on 20 humanoid domains with coupled geometric and dynamic
+    constraints under varying access to tools, abstractions and simulator source; BoTSys, a
+    ROS2 stack for the Unitree G1, closes the sim-to-real gap by refining from real
+    feedback.
+  links:
+    paper: https://arxiv.org/abs/2612.37604
+  access: closed
+  tags: [benchmark, humanoid, code-as-policy, ros]
+  added: 2026-12-24
+
+- id: comebench
+  name: CoMeBench
+  title: >-
+    CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid
+    Loco-Manipulation
+  date: 2026-12
+  summary: >-
+    Humanoid loco-manipulation benchmark that formalizes skills as contracts composed into
+    task graphs, separating wrong decisions from execution losses; 2.8k G1-Dex1 trajectories
+    (40+ h) over 20 tasks, with 13 VLA and world-action policies evaluated on a real Unitree
+    G1.
+  links:
+    paper: https://arxiv.org/abs/2612.36576
+  access: closed
+  tags: [benchmark, humanoid, memory, dataset]
+  added: 2026-12-24
