@@ -1260,3 +1260,18 @@
   tags: [data-generation, sim2real]
   note: The ExecWorld/execworld repository held only a README on 2026-12-22.
   added: 2026-12-22
+
+- id: litchi
+  name: Litchi
+  title: 'Litchi: A Multiscale Agentic Simulator for Physical AI'
+  date: 2026-12
+  summary: >-
+    Argues for a fourth generation of agentic simulators where coding agents build,
+    calibrate and record worlds; Litchi spans scale and decision rate with Pangea (open
+    indoor-outdoor worlds), Agora (mobile manipulation in malls) and Forge (tool-use
+    workcells).
+  links:
+    paper: https://arxiv.org/abs/2612.38163
+  access: closed
+  tags: [data-generation, mobile-manipulation, navigation]
+  added: 2026-12-25

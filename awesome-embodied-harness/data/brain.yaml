@@ -1402,3 +1402,20 @@
   access: open
   tags: [on-device, vla]
   added: 2026-12-24
+
+- id: jevbot
+  name: JevBot
+  title: 'JevBot: Embodied Decision Models as Efficient Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    A robot-use agent that generates no text: one forward pass answers eight choice
+    questions about the next arm keyframe for a motion planner, trained with SFT then
+    robot-use RL in simulation; 59.1% on RLBench-18 at 0.331 s per round and 100 of 120 real
+    trials with no real data (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.38446
+    code: https://github.com/AIGeeksGroup/JevBot
+    project: https://aigeeksgroup.github.io/JevBot/
+  access: open
+  tags: [rl, on-device, sim2real]
+  added: 2026-12-25

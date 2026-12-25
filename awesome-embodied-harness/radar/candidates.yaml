@@ -20,14 +20,6 @@
   suggested_category: world-model
   reason: Verified; over the daily cap on 2026-12-12.
 
-- name: FoosBench
-  url: https://arxiv.org/abs/2612.15836
-  title: 'FoosBench: A Real-Robot Adversarial Benchmark'
-  first_seen: 2026-12-12
-  last_checked: 2026-12-12
-  suggested_category: benchmark
-  reason: Verified; over the daily cap on 2026-12-12.
-
 - name: RePract
   url: https://arxiv.org/abs/2612.18043
   title: 'Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice'

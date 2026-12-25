@@ -4414,3 +4414,33 @@
   access: closed
   tags: [benchmark, humanoid, memory, dataset]
   added: 2026-12-24
+
+- id: dexgauge
+  name: DexGauge
+  title: 'DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success'
+  date: 2026-12
+  summary: >-
+    Simulation benchmark for vision-tactile-language-action policies on seven dexterous
+    tasks with 700 demos for two hands; an independent evaluator measures forces, motion and
+    deformation, and paired touch-on/touch-off trials show success rates alone can't
+    separate controllers.
+  links:
+    paper: https://arxiv.org/abs/2612.38303
+  access: closed
+  tags: [benchmark, dexterous]
+  added: 2026-12-25
+
+- id: foosbench
+  name: FoosBench
+  title: 'FoosBench: A Real-Robot Adversarial Benchmark'
+  date: 2026-12
+  summary: >-
+    Real foosball table with an independent robot on each side, an automatic referee and
+    ball return, running unattended; ranks VLA policies by Elo from full games and tests
+    language instruction following under real-time, adversarial dynamics.
+  links:
+    paper: https://arxiv.org/abs/2612.15836
+  access: closed
+  tags: [benchmark, real-world, vla]
+  note: Promoted from the queue.
+  added: 2026-12-25

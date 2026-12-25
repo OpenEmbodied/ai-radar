@@ -2233,3 +2233,33 @@
     Promoted from the queue. Training code promised; the linked open-gigaai/giga-brain-r0
     repository returned 404 on 2026-12-21.
   added: 2026-12-21
+
+- id: marple
+  name: MARPLE
+  title: 'MARPLE: Large Language Models Are Scalable Robot Policy Learners'
+  date: 2026-12
+  summary: >-
+    Learns cross-embodiment policies by next-waypoint prediction with poses written as
+    numerical text in the model's native vocabulary, plus training-free speculative decoding
+    that reuses the previous action (up to 8.95x faster); a 27B model reaches 93.5% on
+    LIBERO (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.39169
+  access: closed
+  tags: [vla, cross-embodiment]
+  added: 2026-12-25
+
+- id: agent-guided-rl
+  name: Agent-Guided RL
+  title: Agent-Guided Reinforcement Learning for Robot Policy Improvement
+  date: 2026-12
+  summary: >-
+    When an RL rollout fails, a tool-using reasoning agent diagnoses it asynchronously and
+    proposes better actions at key states, folded in through a soft imitation loss; 6.9x the
+    success throughput of the best pure-RL baseline on ten LIBERO tasks in 400 episodes
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.38679
+  access: closed
+  tags: [rl, failure-recovery, vla]
+  added: 2026-12-25

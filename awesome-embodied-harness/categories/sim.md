@@ -3,7 +3,7 @@
 # Simulators & Environments
 
 > Physics simulators, rendering stacks and environment platforms for building and testing harnesses.  
-> Layer: L6 · 70 entries · [overview](../README.md#sim) · [survey](../SURVEY.md)
+> Layer: L6 · 71 entries · [overview](../README.md#sim) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
@@ -11,6 +11,7 @@
 
 - 🟢 [**USDCraft v2**](https://arxiv.org/abs/2612.03411 "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation") · 2026-12 — A coding agent writes part programs typing each part as rigid body, rod, shell or volume, and a self-improving loop keeps every simulation fix in the harness (stability rules, static validation, in-sim tests) so later objects benefit; NVIDIA adds the DailyAct benchmark and real-robot transfer on deformables. _Note: Promoted from the queue._ [code](https://github.com/NVlabs/USDCraft) · [project](https://nvlabs.github.io/USDCraft/v2/)
 - ⚪ [**Narcissus**](https://arxiv.org/abs/2612.26114 "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution") · 2026-12 — Builds digital twins from ordinary robot video and known geometry, with a unified rigid and deformable solver, hardware stress tests and real-feedback calibration; an unmodified pi0.5 runs zero-shot, and failure-driven rule evolution transfers to hardware with no resets (first-party). _Note: Promoted from the queue._ [project](https://jin-cao-tma.github.io/narcissus/)
+- ⚪ [**Litchi**](https://arxiv.org/abs/2612.38163 "Litchi: A Multiscale Agentic Simulator for Physical AI") · 2026-12 — Argues for a fourth generation of agentic simulators where coding agents build, calibrate and record worlds; Litchi spans scale and decision rate with Pangea (open indoor-outdoor worlds), Agora (mobile manipulation in malls) and Forge (tool-use workcells).
 - ⚪ [**ExecWorld**](https://arxiv.org/abs/2612.31059 "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback") · 2026-12 — Agentic real-to-sim that builds a simulation from a manipulation video, then runs demonstrated and probing tasks to get quantified feedback on visual consistency, physics and task constraints for targeted revisions; V2WScore 68.14 on Video2World (first-party). _Note: The ExecWorld/execworld repository held only a README on 2026-12-22._ [project](https://execworld.github.io/)
 - ⚪ [**EmbodiChain**](https://arxiv.org/abs/2612.18550 "EmbodiChain: Generative Simulation and Model Learning for Physical AI") · 2026-12 — Platform joining Real2Sim and Gen2Sim world building with the DexSim multiphysics renderer (differentiable Gaussian splatting), a rigid/deformable/fluid solver, and a task layer that binds declarative task specs to robots and scenes for imitation, RL and learned dynamics.
 - ⚪ [**γ-Scape**](https://arxiv.org/abs/2611.27306 "$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence") · 2026-11 — Agent-centric simulation and benchmark platform for mobile manipulation in which agents compose motion tools and learned skills in a persistent world, with BenchForge task grounding, an agentic demonstration-collection harness and trace-informed program revision.

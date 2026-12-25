@@ -1841,3 +1841,19 @@
   access: open
   tags: [agentic-loop, uncertainty]
   added: 2026-12-24
+
+- id: wam-guard
+  name: WAM-Guard
+  title: >-
+    WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models
+  date: 2026-12
+  summary: >-
+    Failure monitor that averages three by-products of a world action model (progress rise,
+    imagined change, internal features) on one scale; with a frozen design it beats each
+    signal (AUROC 0.795 vs 0.725) on ten long Cosmos Policy tasks, because the signals err
+    independently.
+  links:
+    paper: https://arxiv.org/abs/2612.38068
+  access: closed
+  tags: [success-detection, world-model]
+  added: 2026-12-25

@@ -6235,3 +6235,84 @@
   access: closed
   tags: [dexterous, code-as-policy, skill-library, cross-embodiment]
   added: 2026-12-24
+
+- id: robo-pi
+  name: Robo-Pi
+  title: What Makes a Good Harness for Robot-Use Agents?
+  date: 2026-12
+  summary: >-
+    Argues the program, not the model, should handle corrections that can't wait for the
+    next reply and check hard-to-undo motions first; Robo-Pi runs model code in a persistent
+    Python workspace with background controllers and collision checks, matching Codex on 481
+    EFE tasks with 48.8% fewer input tokens.
+  links:
+    paper: https://arxiv.org/abs/2612.38661
+  access: closed
+  tags: [agentic-loop, code-as-policy, safety]
+  added: 2026-12-25
+
+- id: worldrua-wuro
+  name: WorldRUA (WURO)
+  title: 'WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model'
+  date: 2026-12
+  summary: >-
+    A robot-use agent that grows its own persistent, foveated world model while acting,
+    rehearses every program in it and runs only steps the rehearsal certifies, moving a
+    camera when a step is in doubt; 90.6% of episodes on RoboTwin 2.0 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.38306
+    code: https://github.com/WURO-AI/WorldRUA
+    project: https://wuro-ai.github.io/WorldRUA/
+  access: open
+  tags: [world-model, memory, agentic-loop]
+  note: Distinct from HERON-WorldRUA-Preview.
+  added: 2026-12-25
+
+- id: openxnav
+  name: OpenXNav
+  title: 'OpenXNav: A Generalist Physical Agent for Any Open-World Navigation'
+  date: 2026-12
+  summary: >-
+    Minimal-harness navigation agent that keeps panoramic history and poses as context,
+    queries digital maps and moves via pixel goals; 16 field trials over 5.27 km included
+    night navigation, metro stations, lifts, a bus ride and a 1.7 km meal delivery, arguing
+    heavy harnesses constrain the model.
+  links:
+    paper: https://arxiv.org/abs/2612.39195
+  access: closed
+  tags: [navigation, real-world, tool-use]
+  added: 2026-12-25
+
+- id: coco-urban-nav
+  name: CoCo (Code of Conduct)
+  title: 'Code of Conduct: Code-Only Policies for Embodied Urban Navigation'
+  date: 2026-12
+  summary: >-
+    An offline coding agent self-improves executable conduct functions (gap occupancy,
+    ground support) that constrain a continuous planner on sidewalks with no online language
+    calls; 2.10x the safe success of the best online VLM agent on the new CityNav benchmark
+    at 27% of its compute (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.38342
+    code: https://github.com/SII-ESILab/CoCo
+    project: https://sii-esilab.github.io/coco
+  access: open
+  tags: [navigation, code-as-policy, safety, self-improving]
+  added: 2026-12-25
+
+- id: skim-context
+  name: SKIM
+  title: >-
+    Selection, Not Compression: Adaptive Context Management for Embodied Agents in
+    Long-Horizon Manipulation
+  date: 2026-12
+  summary: >-
+    Context management for frozen embodied agents that scores observations, plans, feedback
+    and memory and keeps only task-critical records instead of summarizing, with an RL-tuned
+    threshold; cuts input tokens by 53.0% and latency by 24.4% while improving success
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.39037
+  access: closed
+  tags: [memory, long-horizon, agentic-loop]
+  added: 2026-12-25

@@ -3,12 +3,13 @@
 # Verification, Failure Detection & Recovery
 
 > "Exit codes" for robots: success detection, failure reasoning, self-reflection, recovery and knowing when to ask for help.  
-> Layer: L5 · 107 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
+> Layer: L5 · 108 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**WAM-Guard**](https://arxiv.org/abs/2612.38068 "WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models") · 2026-12 — Failure monitor that averages three by-products of a world action model (progress rise, imagined change, internal features) on one scale; with a frozen design it beats each signal (AUROC 0.795 vs 0.725) on ten long Cosmos Policy tasks, because the signals err independently.
 - ⚪ [**VSAS**](https://arxiv.org/abs/2612.16143 "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures") · 2026-12 — Detects VLA failure loops when the policy's visual state and action-related attention stop changing, and breaks them by amplifying small visual differences gated by the stagnation score; training-free, one forward pass, beating trained detectors across four VLAs and improving success on a real robot. _Note: Promoted from the queue._ [project](https://hyeonbeomchoi.github.io/projects/vsas/)
 - ⚪ [**TwinTrial**](https://arxiv.org/abs/2612.26425 "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators") · 2026-12 — Paired protocol on 419 real DROID trials: a world model can rank policies in exactly the real order yet get 46% of verdicts wrong, mostly real successes imagined as clean failures; closed-loop agreement is 48-52% vs 71% between repeated real trials.
 - ⚪ [**TrustIntervene**](https://arxiv.org/abs/2612.26920 "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning") · 2026-12 — Intervention agent for real-robot RL whose corrections are imagined first by a world model over task-role masks and depth, dropping those that would reduce progress; 93.8% success on six real tasks and fewer human interventions (first-party). _Note: Promoted from the queue._
