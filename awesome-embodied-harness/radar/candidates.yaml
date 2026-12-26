@@ -243,3 +243,19 @@
   last_checked: 2026-12-23
   suggested_category: verification
   reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Manicraft
+  url: https://arxiv.org/abs/2612.41040
+  title: 'Manicraft: Agentic Manipulation of Articulated Objects'
+  first_seen: 2026-12-26
+  last_checked: 2026-12-26
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-26.
+
+- name: Spatial Coding First Exam
+  url: https://arxiv.org/abs/2612.39846
+  title: 'Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space'
+  first_seen: 2026-12-26
+  last_checked: 2026-12-26
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-26.

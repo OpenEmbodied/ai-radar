@@ -4444,3 +4444,21 @@
   tags: [benchmark, real-world, vla]
   note: Promoted from the queue.
   added: 2026-12-25
+
+- id: awkn-mark
+  name: AWKN-Mark
+  title: >-
+    AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with
+    Real-to-Sim Validation
+  date: 2026-12
+  summary: >-
+    Diagnostic simulation benchmark for the EngineAI T800 Pro: 18 tasks, 62 scored stages
+    and 1,800 teleoperated demos with automatic stage advancement; stage scores separate 48
+    of 61 method pairs that tie on whole-task success, and the simulator is calibrated
+    against real runs.
+  links:
+    paper: https://arxiv.org/abs/2612.41209
+    project: https://engineai-robotics.github.io/Awaken/
+  access: closed
+  tags: [benchmark, humanoid, real-world]
+  added: 2026-12-26

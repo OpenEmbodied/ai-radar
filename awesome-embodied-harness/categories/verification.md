@@ -3,13 +3,15 @@
 # Verification, Failure Detection & Recovery
 
 > "Exit codes" for robots: success detection, failure reasoning, self-reflection, recovery and knowing when to ask for help.  
-> Layer: L5 · 108 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
+> Layer: L5 · 110 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**WSP4VLA**](https://arxiv.org/abs/2612.41035 "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models") · 2026-12 — Tests whether LLM-written weight-edit programs transfer across tasks: rerunning the editing rule per task restores SmolVLA under camera rotation (59.6% to 77.7%) while reusing a shared update does not, and one X-VLA edit recovers 21 of 32 lost successes under blur.
 - ⚪ [**WAM-Guard**](https://arxiv.org/abs/2612.38068 "WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models") · 2026-12 — Failure monitor that averages three by-products of a world action model (progress rise, imagined change, internal features) on one scale; with a frozen design it beats each signal (AUROC 0.795 vs 0.725) on ten long Cosmos Policy tasks, because the signals err independently.
+- 🟢 [**WAM vs VLA**](https://arxiv.org/abs/2612.41454 "WAM Beats VLA on Most Tasks in a Controlled Comparison") · 2026-12 — Controlled comparison pairing comparable VLM and video backbones with identical action experts, data and schedules: the world action model wins 62 of 114 tasks on LIBERO, RoboTwin and RoboCasa, with its lead growing under perturbation (to 9.08 points on LIBERO-Pro). [code](https://github.com/iPPLab/WAM-vs-VLA)
 - ⚪ [**VSAS**](https://arxiv.org/abs/2612.16143 "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures") · 2026-12 — Detects VLA failure loops when the policy's visual state and action-related attention stop changing, and breaks them by amplifying small visual differences gated by the stagnation score; training-free, one forward pass, beating trained detectors across four VLAs and improving success on a real robot. _Note: Promoted from the queue._ [project](https://hyeonbeomchoi.github.io/projects/vsas/)
 - ⚪ [**TwinTrial**](https://arxiv.org/abs/2612.26425 "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators") · 2026-12 — Paired protocol on 419 real DROID trials: a world model can rank policies in exactly the real order yet get 46% of verdicts wrong, mostly real successes imagined as clean failures; closed-loop agreement is 48-52% vs 71% between repeated real trials.
 - ⚪ [**TrustIntervene**](https://arxiv.org/abs/2612.26920 "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning") · 2026-12 — Intervention agent for real-robot RL whose corrections are imagined first by a world model over task-role masks and depth, dropping those that would reduce progress; 93.8% success on six real tasks and fewer human interventions (first-party). _Note: Promoted from the queue._

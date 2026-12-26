@@ -1419,3 +1419,41 @@
   access: open
   tags: [rl, on-device, sim2real]
   added: 2026-12-25
+
+- id: rua-r1
+  name: RUA-R1
+  title: >-
+    RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use
+    Agents
+  date: 2026-12
+  summary: >-
+    Open 27B robot-use agent trained by online RL alone over 13,890 scenarios across seven
+    simulators, five physics engines and ten embodiments, with a cross-embodiment harness,
+    async rollout infra and DAGPO; finds simulator diversity changes how physical
+    generalization scales (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.41437
+    code: https://github.com/RLinf/RLinf/tree/reproduce/rua-r1
+    project: https://rua-r1.github.io
+    weights: https://huggingface.co/RLinf/RUA-R1
+  access: open
+  tags: [rl, cross-embodiment, sim2real]
+  added: 2026-12-26
+
+- id: eta0
+  name: η0 (ETA0)
+  title: '$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models'
+  date: 2026-12
+  summary: >-
+    Open 27B agentic model that controls simulated and real robots through the shared
+    OpenETA interface, deciding what to measure and how to move; fine-tuning on LIBERO
+    trajectories alone doubles RoboCasa success, and it reaches 81.0% on changed LIBERO-Pro
+    tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.40976
+    code: https://github.com/OpenMOSS/OpenETA
+    project: https://openmoss.ai/OpenETA/index.html
+    weights: https://huggingface.co/collections/OpenMOSS-Team/openeta
+  access: open
+  tags: [tool-use, sim2real, manipulation]
+  added: 2026-12-26

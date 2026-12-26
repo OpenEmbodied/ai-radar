@@ -1672,3 +1672,20 @@
   tags: [memory, world-model]
   note: Promoted from the queue.
   added: 2026-12-20
+
+- id: rua-forget
+  name: When Should RUAs Forget?
+  title: When Should Robot-Use Agents Forget?
+  date: 2026-12
+  summary: >-
+    Counterfactual post-grasp branching shows stale dialogue history cuts both ways:
+    clearing it after a slip gains 44.3 points but costs 42.0 on intact grasps, netting just
+    1.15; traces three mechanisms, including stale plans and biased visual checks, across
+    model scales.
+  links:
+    paper: https://arxiv.org/abs/2612.41181
+  access: closed
+  tags: [memory, failure-recovery]
+  note: >-
+    The linked yikise/RUA-Forget repository was not publicly reachable on 2026-12-26.
+  added: 2026-12-26

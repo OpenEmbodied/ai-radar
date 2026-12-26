@@ -6316,3 +6316,96 @@
   access: closed
   tags: [memory, long-horizon, agentic-loop]
   added: 2026-12-25
+
+- id: open-ended-capability-expansion
+  name: Open-Ended Capability Expansion
+  title: Open-Ended Capability Expansion for Robots with General-Purpose Agents
+  date: 2026-12
+  summary: >-
+    Paradigm where a general-purpose agent given robot access and a goal decides how to
+    reach it: operate the robot, adopt and adapt open-source methods, develop new ones or
+    train models, keeping solutions as reusable programs; solved 24 of 27 diverse simulated
+    tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.40243
+  access: closed
+  tags: [tool-use, self-improving, skill-library]
+  added: 2026-12-26
+
+- id: looprua
+  name: LoopRUA
+  title: >-
+    LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
+  date: 2026-12
+  summary: >-
+    A fixed-weight coding agent improves a program, its tools and memory by recursive
+    self-improvement under human supervision so two mobile manipulators dress a seated
+    manikin in a T-shirt; won Phase 1 of the ICRA 2027 PhyRC challenge with full points at
+    0.39 points per second (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.40549
+  access: closed
+  tags: [self-improving, multi-robot, mobile-manipulation]
+  added: 2026-12-26
+
+- id: groundedrua
+  name: GroundedRUA
+  title: 'GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    Equips a frozen model with light deterministic physical computation from onboard data:
+    feasibility grounding before acting, deviation diagnosis after, and progress continuity
+    across steps, with no training, privileged state or scripted recovery; evaluated on 300
+    BEHAVIOR-1K episodes.
+  links:
+    paper: https://arxiv.org/abs/2612.41331
+  access: closed
+  tags: [mobile-manipulation, failure-recovery, long-horizon]
+  added: 2026-12-26
+
+- id: prodigi
+  name: ProDigi
+  title: 'ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies'
+  date: 2026-12
+  summary: >-
+    Agentic policy for bimanual dexterous manipulation that first writes and tests its own
+    perception, planning and grasping code, then plans each second for all 57 joints of a
+    Proception 1 robot from images; solves 110 of 120 tasks on its RoboLab-Dex benchmark
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.41434
+  access: closed
+  tags: [dexterous, code-as-policy, benchmark]
+  added: 2026-12-26
+
+- id: obs2act
+  name: Obs2Act
+  title: >-
+    Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution
+    Feedback
+  date: 2026-12
+  summary: >-
+    Splits execution experience by function: text memory for task strategy and validated,
+    self-checking executable perception tools across vision, touch and force; a shared
+    Blackboard forwards compact subtask records instead of image histories, and
+    retrospective review drives tool-making.
+  links:
+    paper: https://arxiv.org/abs/2612.40783
+  access: closed
+  tags: [self-improving, memory, tool-use]
+  added: 2026-12-26
+
+- id: stars-disassembly
+  name: STARS*
+  title: >-
+    STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model
+  date: 2026-12
+  summary: >-
+    Brings self-improvement to precise industrial manipulation on a real robot with no
+    simulation: a frontier model practicing on one motherboard writes and revises notes and
+    code routines for staged disassembly, then generalizes to unseen boards (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.40330
+  access: closed
+  tags: [self-improving, real-world, code-as-policy]
+  added: 2026-12-26

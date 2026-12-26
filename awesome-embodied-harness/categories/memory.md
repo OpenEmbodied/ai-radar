@@ -3,12 +3,13 @@
 # World State, Memory & Spatial Context
 
 > Scene graphs, semantic maps, spatial and episodic memory; the harness's context window onto the world.  
-> Layer: L3 · 97 entries · [overview](../README.md#memory) · [survey](../SURVEY.md)
+> Layer: L3 · 98 entries · [overview](../README.md#memory) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
+- ⚪ [**When Should RUAs Forget?**](https://arxiv.org/abs/2612.41181 "When Should Robot-Use Agents Forget?") · 2026-12 — Counterfactual post-grasp branching shows stale dialogue history cuts both ways: clearing it after a slip gains 44.3 points but costs 42.0 on intact grasps, netting just 1.15; traces three mechanisms, including stale plans and biased visual checks, across model scales. _Note: The linked yikise/RUA-Forget repository was not publicly reachable on 2026-12-26._
 - ⚪ [**TouchMem**](https://arxiv.org/abs/2612.01109 "TouchMem: Improving Embodied Coding Agents with Tactile Memory") · 2026-12 — Lets VLM coding agents on CaP-X acquire, store and reuse tactile records and skills verified against online sensor feedback for contact-rich manipulation, with the eight-task TouchMem-Bench; 86.3% and 77.5% average success in representation and memory evaluations (first-party).
 - ⚪ [**SnowBall**](https://arxiv.org/abs/2612.05284 "Robots Should Not Start Over") · 2026-12 — A memory agent turns past robot executions into conditional cases and reusable knowledge for a frozen VLM, which decides how they apply; feedback revises the memory in a loop. 56.50% average success on RoboDojo, and fixed libraries lift held-out success from 27.3% to 35.5% (first-party).
 - ⚪ [**S2Mem**](https://arxiv.org/abs/2612.06133 "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models") · 2026-12 — Memory framework for VLAs combining multi-scale event memory with a keyframe bank, representation-preserving adaptation and masked past-event reconstruction; 96.3% on RoboTwin-MeM (21.1 points above EventVLA), 85.3% on RMBench and 80.9% across seven real bimanual settings (first-party). _Note: Promoted from the queue._ [project](https://jiahangbai.github.io/S2Mem/)
