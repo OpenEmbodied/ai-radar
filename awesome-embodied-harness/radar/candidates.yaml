@@ -1,0 +1,261 @@
+# Items the radar has seen but not added yet (see CONTRIBUTING.md and radar/PLAYBOOK.md).
+# Two kinds: announcements that cannot be verified yet, and verified items that were over
+# a run's daily cap. The next run re-triages over-cap items first.
+
+- name: AgiBot GO-3 Preview
+  url: https://roboticsandautomationnews.com/2026/11/05/agibot-unveils-go-3-preview-and-takes-top-spot-on-three-embodied-ai-benchmarks/106711/
+  title: GO-3 Preview embodied foundation model (WRAM architecture)
+  first_seen: 2026-11-13
+  last_checked: 2026-12-04
+  suggested_category: policy
+  reason: >-
+    News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
+    full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
+
+- name: Equations, Not Networks
+  url: https://arxiv.org/abs/2612.16265
+  title: 'Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video'
+  first_seen: 2026-12-12
+  last_checked: 2026-12-12
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-12.
+
+- name: RePract
+  url: https://arxiv.org/abs/2612.18043
+  title: 'Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: Sim-to-Real Policy Repair (WSP)
+  url: https://arxiv.org/abs/2612.17806
+  title: 'Sim-to-Real Policy Repair using Weight-Space Programming'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: NetVLA
+  url: https://arxiv.org/abs/2612.17748
+  title: 'NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: multi-agent
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: Visual Thought Action Model
+  url: https://arxiv.org/abs/2612.19032
+  title: 'Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: CollaParte
+  url: https://arxiv.org/abs/2612.17541
+  title: 'Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: Echo-RoboWorld
+  url: https://arxiv.org/abs/2612.18985
+  title: 'Action-Conditioned Video World Model as a Generalist Robotic Data Platform'
+  first_seen: 2026-12-15
+  last_checked: 2026-12-15
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-15.
+
+- name: LOGIC
+  url: https://arxiv.org/abs/2612.30258
+  title: 'Code as Policies via Geometry-Conditioned Branching and Evolution'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: DexSkydive
+  url: https://arxiv.org/abs/2612.30130
+  title: 'DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: interface
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: RDUA
+  url: https://arxiv.org/abs/2612.30328
+  title: 'Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: EdgeRunner
+  url: https://arxiv.org/abs/2612.29497
+  title: 'Targeted Reinforcement Learning via Agentic Programmatic Exploration'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: ResetBot
+  url: https://arxiv.org/abs/2612.31359
+  title: 'Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: Solis
+  url: https://arxiv.org/abs/2612.30630
+  title: 'Solis: Streaming Unified World Models for Robotic Interaction'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: Executable but Not Composable
+  url: https://arxiv.org/abs/2612.30380
+  title: 'Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: ESQA
+  url: https://arxiv.org/abs/2612.30012
+  title: 'Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning'
+  first_seen: 2026-12-22
+  last_checked: 2026-12-22
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-22.
+
+- name: EvoDex
+  url: https://arxiv.org/abs/2612.32395
+  title: 'EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: PARIS
+  url: https://arxiv.org/abs/2612.34830
+  title: 'PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: FoCo-WAM
+  url: https://arxiv.org/abs/2612.34891
+  title: 'FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: world-model
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Unisis
+  url: https://arxiv.org/abs/2612.34431
+  title: 'Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: EmbodiGrade
+  url: https://arxiv.org/abs/2612.34004
+  title: 'EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: DexWLA
+  url: https://arxiv.org/abs/2612.35449
+  title: 'DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: policy
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: MoMaInf
+  url: https://arxiv.org/abs/2612.35350
+  title: 'Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: EmbodiMind
+  url: https://arxiv.org/abs/2612.33875
+  title: 'EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: RING-Nav
+  url: https://arxiv.org/abs/2612.34244
+  title: 'A Recursive Self-Improving Harness for Training-Free Generalist Navigation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Embodied Interaction Harness
+  url: https://arxiv.org/abs/2612.34237
+  title: 'Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: CodeMotion
+  url: https://arxiv.org/abs/2612.32134
+  title: 'CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Think Slow, Act Fast
+  url: https://arxiv.org/abs/2612.32909
+  title: 'Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: VibeArena
+  url: https://arxiv.org/abs/2612.32424
+  title: 'VibeArena: Self-Evolving Executable Worlds for Embodied Agents'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Hidden Solver Dependencies
+  url: https://arxiv.org/abs/2612.32182
+  title: 'Hidden Solver Dependencies in LLM-Generated Manipulation Controllers'
+  first_seen: 2026-12-23
+  last_checked: 2026-12-23
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-23.
+
+- name: Manicraft
+  url: https://arxiv.org/abs/2612.41040
+  title: 'Manicraft: Agentic Manipulation of Articulated Objects'
+  first_seen: 2026-12-26
+  last_checked: 2026-12-26
+  suggested_category: data
+  reason: Verified; over the daily cap on 2026-12-26.
+
+- name: Spatial Coding First Exam
+  url: https://arxiv.org/abs/2612.39846
+  title: 'Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space'
+  first_seen: 2026-12-26
+  last_checked: 2026-12-26
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2026-12-26.
