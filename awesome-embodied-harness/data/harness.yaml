@@ -6409,3 +6409,88 @@
   access: closed
   tags: [self-improving, real-world, code-as-policy]
   added: 2026-12-26
+
+- id: ora-harness
+  name: ORA
+  title: >-
+    ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents
+  date: 2026-12
+  summary: >-
+    Open, modular robot-use harness used to study what open-weight models need: calibrated
+    3D measurements, and short programs over tools rather than raw actions; success tracks
+    agentic coding ability, not visual QA. An open model solves 40% on RoboDojo, 80% on
+    RoboTwin 2.0 (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.45193
+    code: https://github.com/fast-rua/ORA
+    project: https://fastrua.ai/ora
+  access: open
+  tags: [agentic-loop, code-as-policy, tool-use]
+  added: 2026-12-31
+
+- id: rua-rsi
+  name: RUA-RSI
+  title: 'RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves'
+  date: 2026-12
+  summary: >-
+    The agent turns its first frames into a physics simulation, rehearses the task there and
+    in perturbed copies, and writes a playbook of steps, checks and repairs for a fresh
+    agent on the real robot; lifts a frontier model from 63.3% to 79.7% on 640 held-out
+    LIBERO robustness scenes (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.43061
+    code: https://github.com/RUA-RSI/RUA-RSI
+    project: https://RUA-RSI.github.io
+  access: closed
+  tags: [self-improving, world-model, sim2real]
+  note: The repository said code is coming soon on 2026-12-31.
+  added: 2026-12-31
+
+- id: dexharness
+  name: DexHarness
+  title: 'DexHarness: Harness Learning for Dexterous Manipulation'
+  date: 2026-12
+  summary: >-
+    Harness learning instead of weight updates: a coding agent pre-trains shared
+    manipulation principles and tools from traces across tasks, then post-trains task
+    strategies in parallel and merges them into one skill library; raises a frontier model's
+    mean success across all 15 DexBench tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.42300
+    blog: https://krafton.ai/blog/dexharness/
+  access: closed
+  tags: [dexterous, skill-library, self-improving]
+  added: 2026-12-31
+
+- id: instant-rua
+  name: Instant-RUA
+  title: 'Instant-RUA: Less Reasoning through Skill and Program Reuse'
+  date: 2026-12
+  summary: >-
+    Shifts from faster to less reasoning: reuses successful programs by aligning each
+    contact independently and calls the model only when transfer or local repair fails;
+    8.44x pooled speedup over Fast-RUA* across six suites while success rises from 82.6% to
+    95.9% (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.46283
+    code: https://github.com/chenkangjie1123/Instant-RUA
+    project: https://chenkangjie1123.github.io/Instant-RUA/
+  access: open
+  tags: [skill-library, code-as-policy, agentic-loop]
+  added: 2026-12-31
+
+- id: rosta
+  name: RoSTA-0.1
+  title: >-
+    RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated
+    Suturing Without Task Training
+  date: 2026-12
+  summary: >-
+    A frozen multimodal model given a surgical console and both arms of a simulated surgical
+    robot performs complete needle passes with no suturing training, measuring by pointing
+    on stereo endoscope images and writing its own 6-DoF trajectories as functions of time.
+  links:
+    paper: https://arxiv.org/abs/2612.46256
+  access: closed
+  tags: [code-as-policy, tool-use]
+  added: 2026-12-31

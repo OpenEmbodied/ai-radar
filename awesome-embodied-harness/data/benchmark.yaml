@@ -4462,3 +4462,22 @@
   access: closed
   tags: [benchmark, humanoid, real-world]
   added: 2026-12-26
+
+- id: behavior-humanoid
+  name: BEHAVIOR Humanoid
+  title: >-
+    BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body
+    Intelligence
+  date: 2026-12
+  summary: >-
+    Large humanoid simulation benchmark: 50 multi-stage daily tasks across five scenes
+    defined in a BEHAVIOR domain language, with whole-body human demonstrations, filling the
+    gap left by tabletop and wheeled-base benchmarks.
+  links:
+    paper: https://arxiv.org/abs/2612.44088
+    code: https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid
+    project: https://behavior-humanoid.stanford.edu/
+    data: https://huggingface.co/datasets/Stanford-Behavior-Humanoid
+  access: open
+  tags: [benchmark, humanoid, dataset]
+  added: 2026-12-31

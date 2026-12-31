@@ -2,16 +2,6 @@
 # Two kinds: announcements that cannot be verified yet, and verified items that were over
 # a run's daily cap. The next run re-triages over-cap items first.
 
-- name: AgiBot GO-3 Preview
-  url: https://roboticsandautomationnews.com/2026/11/05/agibot-unveils-go-3-preview-and-takes-top-spot-on-three-embodied-ai-benchmarks/106711/
-  title: GO-3 Preview embodied foundation model (WRAM architecture)
-  first_seen: 2026-11-13
-  last_checked: 2026-12-04
-  suggested_category: policy
-  reason: >-
-    News report only (2026-11-05): claims first place on RoboDojo, RoboTwin and RoboColiseum and
-    full open-sourcing by the end of 2026. No official AgiBot page, paper or repository found yet.
-
 - name: Equations, Not Networks
   url: https://arxiv.org/abs/2612.16265
   title: 'Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video'
@@ -259,3 +249,99 @@
   last_checked: 2026-12-26
   suggested_category: benchmark
   reason: Verified; over the daily cap on 2026-12-26.
+
+- name: MidRobo
+  url: https://arxiv.org/abs/2612.43021
+  title: 'MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: E5prit
+  url: https://arxiv.org/abs/2612.43366
+  title: 'E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: PhAIL reporting standard
+  url: https://arxiv.org/abs/2612.41997
+  title: 'From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: Narua-0
+  url: https://arxiv.org/abs/2612.42510
+  title: 'Narua-0: An Agentic-Native Model for Embodied Navigation'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: PodeRUA
+  url: https://arxiv.org/abs/2612.45377
+  title: 'PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: GoodRUA
+  url: https://arxiv.org/abs/2612.44628
+  title: 'GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: ActBridge Agent
+  url: https://arxiv.org/abs/2612.44558
+  title: 'ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: Robota-PD
+  url: https://arxiv.org/abs/2612.46308
+  title: 'Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: brain
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: SchemaRUA
+  url: https://arxiv.org/abs/2612.45878
+  title: 'SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: HomeHazard3D
+  url: https://arxiv.org/abs/2612.46049
+  title: 'HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: safety
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: Agentic Interactive Real-to-Sim
+  url: https://arxiv.org/abs/2612.45572
+  title: 'Agentic Interactive Real-to-Sim for Robotic Manipulation'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: sim
+  reason: Verified; over the daily cap on 2026-12-31.
+
+- name: LAW (LLM Authors Weights)
+  url: https://arxiv.org/abs/2612.45610
+  title: 'Can Large Language Models Directly Construct Neural Robot Policies?'
+  first_seen: 2026-12-31
+  last_checked: 2026-12-31
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2026-12-31.

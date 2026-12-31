@@ -1275,3 +1275,21 @@
   access: closed
   tags: [data-generation, mobile-manipulation, navigation]
   added: 2026-12-25
+
+- id: recursive-sim-to-real
+  name: Recursive Sim-to-Real
+  title: >-
+    Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical
+    Self-Improvement
+  date: 2026-12
+  summary: >-
+    Alternates safe residual RL in the current simulator with re-fitting the simulator's
+    physics to what the robot actually did, restarting from the best real behavior; a
+    54-joint bimanual robot with two 20-DoF hands learns piano pieces from human video on a
+    self-resetting piano (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.46234
+    blog: https://persimlabs.ai/blog/announcement/
+  access: closed
+  tags: [sim2real, rl, dexterous]
+  added: 2026-12-31

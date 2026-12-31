@@ -1890,3 +1890,19 @@
   access: closed
   tags: [vla, sim2real]
   added: 2026-12-26
+
+- id: regain
+  name: REGAIN
+  title: 'REGAIN: Understanding Failure Handling in Robot Foundation Models'
+  date: 2026-12
+  summary: >-
+    12,368 Y-shaped records pairing a policy-induced failure with a correction from the same
+    state (nine policies, 38 tasks, four simulators, 11 failure types) to test streaming
+    detection, stage recovery and online rescue; finds high episode accuracy doesn't mean
+    timely alarms.
+  links:
+    paper: https://arxiv.org/abs/2612.43849
+    project: https://regain-robotics.github.io/
+  access: closed
+  tags: [failure-recovery, success-detection, benchmark]
+  added: 2026-12-31

@@ -1457,3 +1457,40 @@
   access: open
   tags: [tool-use, sim2real, manipulation]
   added: 2026-12-26
+
+- id: omnirua
+  name: OmniRUA
+  title: 'OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents'
+  date: 2026-12
+  summary: >-
+    One hybrid VLM that monitors continuously, takes native speech interruptions and keeps
+    bounded memory: a speech bridge with token-gated adapters, mid-depth early exit with
+    async KV backfill, and O(1) tiered memory with interruption rollback; 9B and 27B weights
+    released (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.45239
+    code: https://github.com/boss-server-ops/OmniRUA
+    project: https://boss-server-ops.github.io/OmniRUA-Page/
+    weights: https://huggingface.co/heart666888/OmniRUA-27B
+  access: open
+  tags: [hitl, memory, agentic-loop]
+  added: 2026-12-31
+
+- id: worv-0
+  name: WoRV-0
+  title: >-
+    WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+  date: 2026-12
+  summary: >-
+    Compact 9B VLM trained only on simulated demos to remember unseen evidence, infer rules
+    from outcomes and act through Adaptive Keypose text actions that say when to ask for
+    feedback; closes much of the RoboMME gap where open robot VLMs score 2.6-18.5% zero-shot
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.47164
+    code: https://github.com/worv-ai/WoRV-0
+    project: https://worv-ai.github.io/worv-0
+    weights: https://huggingface.co/worv-ai/WoRV-0-9B
+  access: open
+  tags: [memory, on-device, sim2real]
+  added: 2026-12-31

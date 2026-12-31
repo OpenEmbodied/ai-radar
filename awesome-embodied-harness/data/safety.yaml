@@ -1746,3 +1746,19 @@
   access: closed
   tags: [safety, dataset, real-world]
   added: 2026-12-23
+
+- id: safety-doesnt-translate
+  name: SDT-Bench
+  title: >-
+    Safety Doesnt Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots
+  date: 2026-12
+  summary: >-
+    Image-grounded benchmark of 321 harmful robot instructions in 12 languages that scores
+    verbal refusals and action plans separately; across ten VLMs, harmful action plans rise
+    from 7% in high-resource to 12% in low-resource languages, and words and plans disagree
+    more.
+  links:
+    paper: https://arxiv.org/abs/2612.44887
+  access: closed
+  tags: [safety, benchmark]
+  added: 2026-12-31

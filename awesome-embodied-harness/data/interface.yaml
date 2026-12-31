@@ -980,3 +980,18 @@
   access: open
   tags: [protocol, agentic-loop, cross-embodiment, hitl]
   added: 2026-12-19
+
+- id: agent2body
+  name: Agent2Body
+  title: 'Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots'
+  date: 2026-12
+  summary: >-
+    Platform between an off-the-shelf CLI coding agent and a whole-body controller: short
+    whole-body commands, images and distances on demand, and a receipt after every motion;
+    the agent solves 163 of 234 LocoManiLab tasks vs 129 for the best VLA and holds 70% on
+    unseen tasks (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.43096
+  access: closed
+  tags: [humanoid, tool-use, protocol]
+  added: 2026-12-31
