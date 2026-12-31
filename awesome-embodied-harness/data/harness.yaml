@@ -3690,12 +3690,11 @@
   links:
     paper: https://arxiv.org/abs/2610.40799
     code: https://github.com/waltstephen/CaPtain
-    project: https://waltstephen.github.io/captain/
     weights: https://huggingface.co/YijiaFan/CaPtain-4B
   access: open
   tags: [code-as-policy, rl, agentic-loop, manipulation]
   added: 2026-11-03
-  updated: 2026-12-07
+  updated: 2026-12-31
 
 - id: rea-runtime
   name: REA

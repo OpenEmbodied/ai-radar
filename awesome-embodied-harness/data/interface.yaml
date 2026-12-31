@@ -708,11 +708,11 @@
     impedance-adaptation policy then executes in closed loop.
   links:
     paper: https://arxiv.org/abs/2312.16217
-    code: https://github.com/clorislili/ManipLLM
     project: https://sites.google.com/view/manipllm
-  access: open
+  access: closed
   tags: [manipulation, spatial-reasoning]
   added: 2026-09-29
+  updated: 2026-12-31
 
 - id: codebotler
   name: CodeBotler / RoboEval

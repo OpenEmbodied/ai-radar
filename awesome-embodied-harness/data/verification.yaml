@@ -1093,11 +1093,11 @@
   links:
     paper: https://arxiv.org/abs/2610.31569
     code: https://github.com/lyfeng001/Echo-Sim
-    project: https://lyfeng001.github.io/Echo/
   access: partial
   tags: [success-detection, failure-recovery, vla, manipulation]
   note: Simulation code (pi0.5, LIBERO-Recovery) released. Promoted from the queue.
   added: 2026-10-25
+  updated: 2026-12-31
 
 - id: backtrack-vla
   name: Backtrack

@@ -275,7 +275,7 @@ Counts by category and year of first release, generated from `data/`.
 | [Surveys & Position Papers](categories/survey.md) | meta | 112 | 1 | 1 | 8 | 10 | 30 | 62 | 34 |
 | [Embodied Harnesses](categories/harness.md) | L4 | 380 | 0 | 10 | 30 | 23 | 14 | 303 | 111 |
 | [Open-Source Frameworks & Runtimes](categories/framework.md) | L0-L4 | 33 | 0 | 1 | 5 | 11 | 5 | 11 | 27 |
-| [Action Interfaces, Skills & Tool Protocols](categories/interface.md) | L2 | 54 | 0 | 0 | 5 | 10 | 11 | 28 | 24 |
+| [Action Interfaces, Skills & Tool Protocols](categories/interface.md) | L2 | 54 | 0 | 0 | 5 | 10 | 11 | 28 | 23 |
 | [World State, Memory & Spatial Context](categories/memory.md) | L3 | 98 | 0 | 4 | 6 | 15 | 10 | 63 | 35 |
 | [Embodied Reasoning Models & Planners](categories/brain.md) | L4 | 84 | 0 | 0 | 5 | 4 | 18 | 57 | 43 |
 | [VLA Models & Skill Policies](categories/policy.md) | L1 | 125 | 0 | 1 | 5 | 7 | 42 | 70 | 61 |
@@ -286,7 +286,7 @@ Counts by category and year of first release, generated from `data/`.
 | [Simulators & Environments](categories/sim.md) | L6 | 72 | 12 | 1 | 6 | 5 | 10 | 38 | 48 |
 | [Benchmarks & Evaluation](categories/benchmark.md) | L6 | 253 | 5 | 1 | 4 | 19 | 31 | 193 | 128 |
 | [Data, Teleoperation & Training Infrastructure](categories/data.md) | L6 | 118 | 5 | 0 | 9 | 18 | 35 | 51 | 72 |
-| **Total** |  | **1697** | 23 | 20 | 96 | 153 | 274 | 1131 | 713 |
+| **Total** |  | **1697** | 23 | 20 | 96 | 153 | 274 | 1131 | 712 |
 <!-- END GENERATED: stats -->
 
 ---
