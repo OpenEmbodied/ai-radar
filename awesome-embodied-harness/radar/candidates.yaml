@@ -2,30 +2,6 @@
 # Two kinds: announcements that cannot be verified yet, and verified items that were over
 # a run's daily cap. The next run re-triages over-cap items first.
 
-- name: Equations, Not Networks
-  url: https://arxiv.org/abs/2612.16265
-  title: 'Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video'
-  first_seen: 2026-12-12
-  last_checked: 2026-12-12
-  suggested_category: world-model
-  reason: Verified; over the daily cap on 2026-12-12.
-
-- name: RePract
-  url: https://arxiv.org/abs/2612.18043
-  title: 'Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice'
-  first_seen: 2026-12-15
-  last_checked: 2026-12-15
-  suggested_category: harness
-  reason: Verified; over the daily cap on 2026-12-15.
-
-- name: Sim-to-Real Policy Repair (WSP)
-  url: https://arxiv.org/abs/2612.17806
-  title: 'Sim-to-Real Policy Repair using Weight-Space Programming'
-  first_seen: 2026-12-15
-  last_checked: 2026-12-15
-  suggested_category: verification
-  reason: Verified; over the daily cap on 2026-12-15.
-
 - name: NetVLA
   url: https://arxiv.org/abs/2612.17748
   title: 'NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation'

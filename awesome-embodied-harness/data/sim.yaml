@@ -1293,3 +1293,20 @@
   access: closed
   tags: [sim2real, rl, dexterous]
   added: 2026-12-31
+
+- id: openmotion
+  name: OpenMotion
+  title: 'OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers'
+  date: 2026-12
+  summary: >-
+    Open framework specifying what analytical, optimization, RL and motion-imitation legged
+    controllers observe and output, so they can be swapped on the same robot and compared
+    from matched initial states; evaluated walking policies in 4,500 trials across 6 tasks
+    and 8 bipeds.
+  links:
+    paper: https://arxiv.org/abs/2612.47947
+    code: https://github.com/Philip-Niu/OpenMotion
+    blog: https://fortuneailab.com/blog/openmotion/
+  access: open
+  tags: [benchmark, legged, rl]
+  added: 2027-01-01

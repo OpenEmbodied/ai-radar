@@ -3,13 +3,15 @@
 # Verification, Failure Detection & Recovery
 
 > "Exit codes" for robots: success detection, failure reasoning, self-reflection, recovery and knowing when to ask for help.  
-> Layer: L5 · 111 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
+> Layer: L5 · 113 entries · [overview](../README.md#verification) · [survey](../SURVEY.md)
 
 **Legend:** 🟢 open · 🟡 partial · 🔵 api · ⚪ closed. Hover a name for the full paper title. Newest first within each year.
 
 **2026**
 
 - ⚪ [**WSP4VLA**](https://arxiv.org/abs/2612.41035 "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models") · 2026-12 — Tests whether LLM-written weight-edit programs transfer across tasks: rerunning the editing rule per task restores SmolVLA under camera rotation (59.6% to 77.7%) while reusing a shared update does not, and one X-VLA edit recovers 21 of 32 lost successes under blur.
+- ⚪ [**WSP Sim-to-Real Repair**](https://arxiv.org/abs/2612.17806 "Sim-to-Real Policy Repair using Weight-Space Programming") · 2026-12 — Given a few logged sim and real rollouts, an LLM infers what changed and repairs an RL policy by editing its weights directly, with no gradient updates; the edits also localize which pathways broke, and edited policies beat fine-tuned ones under the shift (first-party). _Note: Promoted from the queue._
+- ⚪ [**WM Rollout Replay Study**](https://arxiv.org/abs/2612.47436 "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO") · 2026-12 — Replays 4,500 VLA action sequences chosen under world-model feedback: 27.0% of rollouts a visual reward model judged successful fail when replayed in the simulator, though the policy succeeds 71.3% of the time from those states with real feedback, and humans are fooled too.
 - ⚪ [**WAM-Guard**](https://arxiv.org/abs/2612.38068 "WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models") · 2026-12 — Failure monitor that averages three by-products of a world action model (progress rise, imagined change, internal features) on one scale; with a frozen design it beats each signal (AUROC 0.795 vs 0.725) on ten long Cosmos Policy tasks, because the signals err independently.
 - 🟢 [**WAM vs VLA**](https://arxiv.org/abs/2612.41454 "WAM Beats VLA on Most Tasks in a Controlled Comparison") · 2026-12 — Controlled comparison pairing comparable VLM and video backbones with identical action experts, data and schedules: the world action model wins 62 of 114 tasks on LIBERO, RoboTwin and RoboCasa, with its lead growing under perturbation (to 9.08 points on LIBERO-Pro). [code](https://github.com/iPPLab/WAM-vs-VLA)
 - ⚪ [**VSAS**](https://arxiv.org/abs/2612.16143 "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures") · 2026-12 — Detects VLA failure loops when the policy's visual state and action-related attention stop changing, and breaks them by amplifying small visual differences gated by the stagnation score; training-free, one forward pass, beating trained detectors across four VLAs and improving success on a real robot. _Note: Promoted from the queue._ [project](https://hyeonbeomchoi.github.io/projects/vsas/)

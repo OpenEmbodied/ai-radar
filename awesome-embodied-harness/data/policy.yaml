@@ -2263,3 +2263,19 @@
   access: closed
   tags: [rl, failure-recovery, vla]
   added: 2026-12-25
+
+- id: anthrovla
+  name: AnthroVLA
+  title: 'AnthroVLA: Towards Human-Like Whole-Body Intelligence'
+  date: 2026-12
+  summary: >-
+    Humanoid loco-manipulation aimed at smooth, continuous whole-body motion: a high-level
+    policy predicts only wrist and ankle poses, pretrained on about 50,000 hours of
+    egocentric human video, over a whole-body tracker trained on 4,000+ hours of human
+    motion (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.49157
+    project: https://galaxygeneralrobotics.github.io/anthrovla/
+  access: closed
+  tags: [humanoid, vla, dual-system]
+  added: 2027-01-01

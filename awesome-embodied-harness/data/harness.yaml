@@ -6493,3 +6493,90 @@
   access: closed
   tags: [code-as-policy, tool-use]
   added: 2026-12-31
+
+- id: a2g-vln
+  name: A2G
+  title: >-
+    Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
+  date: 2026-12
+  summary: >-
+    Moves agentic reasoning offline: multi-agent collaboration compiles navigation
+    experience into a reusable executable policy graph, tracing failures along graph
+    dependencies to revise skill interfaces, completion criteria and recovery branches, so
+    no planning agent runs at test time.
+  links:
+    paper: https://arxiv.org/abs/2612.49133
+    project: https://Liwei-Zhu.github.io/A2G/
+  access: closed
+  tags: [navigation, skill-library, self-improving]
+  added: 2027-01-01
+
+- id: phaserua
+  name: PhaseRUA
+  title: >-
+    Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use
+    Agents
+  date: 2026-12
+  summary: >-
+    The VLM writes an action-phase plan and intervenes only at critical decisions such as
+    whether to release, while local controllers handle motion corrections; phase objectives
+    and tool constraints keep its reasoning focused on the current operation.
+  links:
+    paper: https://arxiv.org/abs/2612.48877
+  access: closed
+  tags: [agentic-loop, manipulation]
+  added: 2027-01-01
+
+- id: reflex-rua
+  name: Reflex-RUA
+  title: >-
+    Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and
+    Mixture-of-Policies
+  date: 2026-12
+  summary: >-
+    Hierarchical robot-use agent whose fast-slow mixture of policies routes routine
+    manipulation to ReflexWAM, a world action model trained on 1.56M fine-grained subtasks,
+    and switches to a slow VLM-driven 3D-grounded branch for recovery, stalls and
+    precision-critical steps.
+  links:
+    paper: https://arxiv.org/abs/2612.47935
+  access: closed
+  tags: [dual-system, world-model, failure-recovery]
+  added: 2027-01-01
+
+- id: second-nature
+  name: Second Nature
+  title: >-
+    Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use
+    Agent
+  date: 2026-12
+  summary: >-
+    One model with two modes: the agent practices while reasoning, consolidates its
+    successes into a fast habitual mode, and at deployment acts by habit until a behavioral
+    monitor flags trouble and it switches to deliberation; rescued episodes feed the next
+    consolidation round (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.47702
+  access: closed
+  tags: [self-improving, dual-system, agentic-loop]
+  note: The linked repository held only a placeholder README on 2027-01-01.
+  added: 2027-01-01
+
+- id: repract
+  name: RePract
+  title: >-
+    Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery
+    through Real-to-Sim Practice
+  date: 2026-12
+  summary: >-
+    Real-to-sim-to-real recovery learning for precision assembly: laser inspection logs
+    deployment failures, simulation models that reproduce them generate practice states, and
+    coding agents refine recovery programs while the practice generator adapts to what still
+    fails.
+  links:
+    paper: https://arxiv.org/abs/2612.18043
+    project: https://repract.github.io/
+  access: closed
+  tags: [self-improving, failure-recovery, sim2real]
+  note: Promoted from the queue.
+  added: 2027-01-01

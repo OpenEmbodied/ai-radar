@@ -1603,3 +1603,21 @@
   access: closed
   tags: [world-model, rl, vla]
   added: 2026-12-24
+
+- id: equations-not-networks
+  name: Equations, Not Networks
+  title: >-
+    Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One
+    Video
+  date: 2026-12
+  summary: >-
+    An LLM watches a short demo video and writes a compact differentiable physics model of
+    the robot as code, with constants fit from a few trajectories; standard RL or sampling
+    planners then run inside this surrogate, and equations carry over to new tasks described
+    in one sentence.
+  links:
+    paper: https://arxiv.org/abs/2612.16265
+  access: closed
+  tags: [world-model, code-as-policy, sim2real]
+  note: Promoted from the queue.
+  added: 2027-01-01

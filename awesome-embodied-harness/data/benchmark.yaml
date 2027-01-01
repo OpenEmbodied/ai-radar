@@ -4481,3 +4481,38 @@
   access: open
   tags: [benchmark, humanoid, dataset]
   added: 2026-12-31
+
+- id: robomurphy
+  name: RoboMurphy
+  title: >-
+    RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical
+    Traps
+  date: 2026-12
+  summary: >-
+    101 bimanual Isaac Sim tasks and 202 scenes that hide one to four chained physical traps
+    (too-heavy payloads, locked drawers, pinned lids, unpowered appliances) beside trap-free
+    twins, testing whether robot-use agents detect failures, infer causes and recover
+    through continuous control.
+  links:
+    paper: https://arxiv.org/abs/2612.47970
+  access: closed
+  tags: [benchmark, failure-recovery]
+  added: 2027-01-01
+
+- id: tower-bench
+  name: TOWER
+  title: >-
+    TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual
+    Manipulation
+  date: 2026-12
+  summary: >-
+    Jenga-based benchmark where actions change contacts, stability and the feasibility of
+    later moves: six bimanual and tool-use task families over twelve configurations, with
+    6,000 real teleoperated and 6,000 simulated demos and a measurement-calibrated
+    real-to-sim pipeline.
+  links:
+    paper: https://arxiv.org/abs/2612.47800
+    project: https://tower-benchmark.com
+  access: closed
+  tags: [benchmark, long-horizon, real-world]
+  added: 2027-01-01

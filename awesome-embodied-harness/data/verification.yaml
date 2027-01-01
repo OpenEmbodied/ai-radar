@@ -1906,3 +1906,36 @@
   access: closed
   tags: [failure-recovery, success-detection, benchmark]
   added: 2026-12-31
+
+- id: wm-rollout-replay
+  name: WM Rollout Replay Study
+  title: >-
+    Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of
+    Vision-Language-Action Policies in LIBERO
+  date: 2026-12
+  summary: >-
+    Replays 4,500 VLA action sequences chosen under world-model feedback: 27.0% of rollouts
+    a visual reward model judged successful fail when replayed in the simulator, though the
+    policy succeeds 71.3% of the time from those states with real feedback, and humans are
+    fooled too.
+  links:
+    paper: https://arxiv.org/abs/2612.47436
+  access: closed
+  tags: [world-model, success-detection]
+  added: 2027-01-01
+
+- id: sim2real-wsp-repair
+  name: WSP Sim-to-Real Repair
+  title: Sim-to-Real Policy Repair using Weight-Space Programming
+  date: 2026-12
+  summary: >-
+    Given a few logged sim and real rollouts, an LLM infers what changed and repairs an RL
+    policy by editing its weights directly, with no gradient updates; the edits also
+    localize which pathways broke, and edited policies beat fine-tuned ones under the shift
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.17806
+  access: closed
+  tags: [sim2real, rl]
+  note: Promoted from the queue.
+  added: 2027-01-01
