@@ -995,3 +995,35 @@
   access: closed
   tags: [humanoid, tool-use, protocol]
   added: 2026-12-31
+
+- id: auto-adapter
+  name: Auto-Adapter
+  title: 'Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents'
+  date: 2026-12
+  summary: >-
+    An LLM-agent pipeline reads a robot's MJCF/URDF and writes its Python tool driver,
+    revising against simulator state until a fixed harness passes, at about $3 and 8 minutes
+    per robot across eight robots; all seven LLMs tested can use a synthesized API, but only
+    three can write one.
+  links:
+    paper: https://arxiv.org/abs/2612.49914
+  access: closed
+  tags: [tool-use, code-as-policy]
+  added: 2027-01-02
+
+- id: insertharness
+  name: InsertHarness
+  title: >-
+    InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly
+    with a Frozen Robot-Use Agent
+  date: 2026-12
+  summary: >-
+    Tool interface that lets a frozen VLM agent probe opposite directions and re-touch an
+    apparent stop to tell a wedged peg from a seated one; recovery rises from 0/9 with a
+    wrench interface to 9/9 with structured probe responses, and 14 of 18 randomized starts
+    succeed.
+  links:
+    paper: https://arxiv.org/abs/2612.49932
+  access: closed
+  tags: [tool-use, failure-recovery, success-detection]
+  added: 2027-01-02

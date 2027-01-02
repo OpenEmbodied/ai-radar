@@ -1621,3 +1621,20 @@
   tags: [world-model, code-as-policy, sim2real]
   note: Promoted from the queue.
   added: 2027-01-01
+
+- id: dreamone
+  name: DreamOne
+  title: 'DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models'
+  date: 2026-12
+  summary: >-
+    Test-time self-improvement for unified world action models: imagine future videos for an
+    unseen task, judge them with the model's own video understanding, and fine-tune on the
+    successful dreams, with no new action data or physical trials; improves unseen-task
+    generalization in sim and on a Franka.
+  links:
+    paper: https://arxiv.org/abs/2612.51192
+    code: https://github.com/jyzhang1208/DreamOne
+    project: https://projects.thelabone.org/dreamone/
+  access: open
+  tags: [world-model, self-improving]
+  added: 2027-01-02

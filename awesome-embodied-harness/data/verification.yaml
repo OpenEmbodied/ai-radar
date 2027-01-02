@@ -1939,3 +1939,18 @@
   tags: [sim2real, rl]
   note: Promoted from the queue.
   added: 2027-01-01
+
+- id: taskjev
+  name: TaskJev
+  title: 'TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents'
+  date: 2026-12
+  summary: >-
+    Streaming verifier that scores continue, subgoal-complete and intervene from visual
+    history with bounded attention plus recurrent compression, replacing periodic VLM
+    checks; fewer VLM calls across three benchmarks and 58.3% relative success gain on a
+    real AgileX arm (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.50648
+  access: closed
+  tags: [success-detection, failure-recovery]
+  added: 2027-01-02

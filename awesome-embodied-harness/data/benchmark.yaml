@@ -4516,3 +4516,49 @@
   access: closed
   tags: [benchmark, long-horizon, real-world]
   added: 2027-01-01
+
+- id: physical-rsi-gym
+  name: Physical RSI Gym
+  title: >-
+    Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement
+  date: 2026-12
+  summary: >-
+    Decouples seven physical self-improvement methods from their infrastructure and runs
+    them on three benchmarks under one protocol measuring gain, sustainability and
+    instability; 66.7% of multi-update trajectories regress, and agents with similar gains
+    differ sharply in sustaining progress.
+  links:
+    paper: https://arxiv.org/abs/2612.50975
+  access: closed
+  tags: [benchmark, self-improving]
+  added: 2027-01-02
+
+- id: robometrics
+  name: Robometrics
+  title: 'Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots'
+  date: 2026-12
+  summary: >-
+    150 simulated humanoid tasks covering 50 capabilities in five domains drawn from an
+    established early-childhood development assessment, scored by partial-credit rubrics and
+    run in real time, including situated demonstrations by an embodied administrator; a
+    frontier model scores only 54.0%.
+  links:
+    paper: https://arxiv.org/abs/2612.50307
+  access: closed
+  tags: [benchmark, humanoid]
+  added: 2027-01-02
+
+- id: roge-bench
+  name: RoGE
+  title: 'RoGE: Benchmarking Robot Adaptation in a Changing World'
+  date: 2026-12
+  summary: >-
+    System-level benchmark that crosses original and revised goals with changed environments
+    from a shared prefix of each robot's own execution; frontier VLAs and world action
+    models struggle to follow revisions and fail when changes invalidate previously
+    successful actions.
+  links:
+    paper: https://arxiv.org/abs/2612.49708
+  access: closed
+  tags: [benchmark, failure-recovery, vla]
+  added: 2027-01-02

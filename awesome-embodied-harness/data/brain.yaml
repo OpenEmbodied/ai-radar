@@ -1494,3 +1494,18 @@
   access: open
   tags: [memory, on-device, sim2real]
   added: 2026-12-31
+
+- id: neso-flash
+  name: Neso-Flash
+  title: 'Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent'
+  date: 2026-12
+  summary: >-
+    One multimodal policy in which a Thinker plans and spawns an Actor subagent per subtask
+    that acts without thinking on fresh feedback, trained end to end with hierarchical RL;
+    4.17x the action throughput of its 27B base with 79.1% fewer tokens per action on LIBERO
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.49170
+  access: closed
+  tags: [dual-system, rl]
+  added: 2027-01-02

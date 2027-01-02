@@ -321,3 +321,51 @@
   last_checked: 2026-12-31
   suggested_category: harness
   reason: Verified; over the daily cap on 2026-12-31.
+
+- name: RoboMME-Tempo
+  url: https://arxiv.org/abs/2612.50651
+  title: 'RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory'
+  first_seen: 2027-01-02
+  last_checked: 2027-01-02
+  suggested_category: benchmark
+  reason: Verified; over the daily cap on 2027-01-02.
+
+- name: RoboLesson
+  url: https://arxiv.org/abs/2612.50057
+  title: 'RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula'
+  first_seen: 2027-01-02
+  last_checked: 2027-01-02
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2027-01-02.
+
+- name: RecoverScope
+  url: https://arxiv.org/abs/2612.49571
+  title: 'RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents'
+  first_seen: 2027-01-02
+  last_checked: 2027-01-02
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2027-01-02.
+
+- name: SafeRuna
+  url: https://arxiv.org/abs/2612.50642
+  title: 'SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions'
+  first_seen: 2027-01-02
+  last_checked: 2027-01-02
+  suggested_category: safety
+  reason: Verified; over the daily cap on 2027-01-02.
+
+- name: Teach Itself in Simulation
+  url: https://arxiv.org/abs/2612.49850
+  title: 'What Can a Robot Teach Itself in Simulation Between Real-World Trials?'
+  first_seen: 2027-01-02
+  last_checked: 2027-01-02
+  suggested_category: harness
+  reason: Verified; over the daily cap on 2027-01-02.
+
+- name: Imperfect Geometry Study
+  url: https://arxiv.org/abs/2612.51095
+  title: 'Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents'
+  first_seen: 2027-01-02
+  last_checked: 2027-01-02
+  suggested_category: verification
+  reason: Verified; over the daily cap on 2027-01-02.

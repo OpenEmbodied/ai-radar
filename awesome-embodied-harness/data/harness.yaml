@@ -6580,3 +6580,52 @@
   tags: [self-improving, failure-recovery, sim2real]
   note: Promoted from the queue.
   added: 2027-01-01
+
+- id: graspprog
+  name: GraspProg
+  title: 'Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models'
+  date: 2026-12
+  summary: >-
+    A coding agent rewrites geometry-based grasping: GraspProg fits superquadrics to a point
+    cloud and ranks antipodal grasps with about 140 readable parameters and no neural
+    network, matching or beating the learned state of the art on its own benchmarks, ACRONYM
+    and FetchBench.
+  links:
+    paper: https://arxiv.org/abs/2612.50692
+    code: https://github.com/sri299792458/GraspProg
+    project: https://rpm-lab-umn.github.io/graspprog/
+  access: open
+  tags: [code-as-policy, manipulation]
+  added: 2027-01-02
+
+- id: termiagent-rsi
+  name: TermiAgent-RSI
+  title: >-
+    Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human
+    Demonstrations
+  date: 2026-12
+  summary: >-
+    A code-writing mobile-manipulation agent that reads teleoperation demos once into a text
+    knowledge base, adds a task-agnostic embodiment prior, and stops code at the first slip
+    via proprioception; with a frontier model it reaches 93.2% on the RoboCasa365
+    leaderboard, top of the board (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.49828
+  access: closed
+  tags: [code-as-policy, memory, mobile-manipulation]
+  added: 2027-01-02
+
+- id: dextactile-harness
+  name: DexTactile-Harness
+  title: 'DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation'
+  date: 2026-12
+  summary: >-
+    An offline agent links tactile patterns in synchronized demos to task stages and
+    packages instructions, references and tools that an online agent consults to interpret
+    live touch; 88.5% on 78 Bench2Dex episodes and 90.5% on contact-rich DexJoCo2 tasks
+    (first-party).
+  links:
+    paper: https://arxiv.org/abs/2612.50100
+  access: closed
+  tags: [dexterous, memory, tool-use]
+  added: 2027-01-02
